@@ -1,0 +1,3398 @@
+loan_id,customer_id,loan_type,loan_amount,interest_rate,loan_term_months,loan_status
+1,3,Personal Loan,1752630.08,10.97,12,Active
+2,15,Personal Loan,1588748.05,12.65,180,Active
+3,23,Mortgage,1392213.13,12.34,120,Active
+4,24,Car Loan,882705.4,20.89,12,Approved
+5,27,Personal Loan,712467.18,11.79,60,Closed
+6,35,Personal Loan,57332.92,7.3,12,Rejected
+7,37,Personal Loan,1571852.85,9.06,180,Approved
+8,39,Car Loan,1167367.92,17.84,60,Active
+9,43,Mortgage,804586.49,8.13,24,Closed
+10,44,Personal Loan,1625010.26,18.08,36,Approved
+11,45,Business Loan,205463.65,10.16,84,Active
+12,48,Car Loan,1570308.14,20.33,120,Approved
+13,52,Car Loan,506411.46,5.49,120,Closed
+14,54,Business Loan,753938.15,17.38,60,Closed
+15,55,Mortgage,597618.29,18.59,120,Approved
+16,56,Mortgage,236737.83,14.58,120,Approved
+17,62,Business Loan,1042695.26,7.15,36,Rejected
+18,63,Personal Loan,830904.75,11.7,60,Closed
+19,68,Car Loan,476548.0,18.45,120,Rejected
+20,69,Car Loan,1518467.19,17.03,36,Rejected
+21,72,Business Loan,1040292.55,12.46,120,Closed
+22,73,Business Loan,1373391.4,18.36,120,Active
+23,76,Mortgage,131140.61,11.81,24,Closed
+24,78,Car Loan,868941.19,5.84,120,Approved
+25,79,Personal Loan,1603336.74,14.43,180,Closed
+26,87,Business Loan,1927469.27,20.85,36,Rejected
+27,88,Personal Loan,1230052.98,7.26,36,Active
+28,92,Mortgage,1659796.6,6.55,24,Rejected
+29,95,Mortgage,966097.44,12.47,84,Active
+30,96,Personal Loan,1737736.89,14.05,48,Rejected
+31,97,Car Loan,301629.09,6.91,60,Rejected
+32,99,Car Loan,426136.94,14.89,180,Closed
+33,102,Business Loan,1542759.08,19.68,48,Closed
+34,103,Business Loan,1615758.36,9.55,36,Closed
+35,104,Mortgage,1966041.99,11.53,240,Rejected
+36,113,Personal Loan,1018162.83,13.25,12,Approved
+37,116,Personal Loan,945413.17,5.87,60,Rejected
+38,118,Business Loan,1054124.55,17.26,36,Approved
+39,122,Personal Loan,199719.8,9.93,24,Approved
+40,128,Car Loan,1241388.11,10.44,48,Active
+41,130,Personal Loan,662086.61,16.19,36,Active
+42,131,Car Loan,521848.01,10.69,24,Active
+43,134,Mortgage,1665913.63,20.71,12,Rejected
+44,137,Mortgage,931523.84,8.69,36,Active
+45,142,Mortgage,1959124.51,8.14,120,Rejected
+46,144,Car Loan,1586059.26,20.62,240,Approved
+47,148,Business Loan,1302140.22,15.17,36,Approved
+48,152,Mortgage,1210519.99,5.72,36,Active
+49,154,Mortgage,41970.68,9.63,60,Closed
+50,160,Personal Loan,290577.98,5.2,60,Closed
+51,165,Personal Loan,882520.43,13.02,180,Approved
+52,167,Car Loan,487002.91,9.63,180,Approved
+53,168,Mortgage,1077355.61,11.42,12,Rejected
+54,179,Business Loan,1441183.01,19.34,60,Rejected
+55,182,Car Loan,811731.55,20.82,240,Rejected
+56,183,Car Loan,808045.43,12.42,60,Approved
+57,187,Mortgage,984498.38,9.36,48,Approved
+58,189,Car Loan,1914441.88,21.76,120,Rejected
+59,191,Mortgage,1401740.13,18.84,60,Approved
+60,193,Car Loan,309943.01,16.26,120,Approved
+61,199,Mortgage,1763954.96,16.43,12,Approved
+62,203,Personal Loan,1046651.39,14.61,84,Closed
+63,207,Business Loan,862535.48,17.86,120,Approved
+64,209,Personal Loan,443933.39,11.85,84,Rejected
+65,211,Personal Loan,1175996.87,18.18,180,Rejected
+66,213,Business Loan,817397.65,6.29,120,Closed
+67,216,Personal Loan,1573027.59,16.39,240,Closed
+68,218,Personal Loan,822253.68,21.58,24,Rejected
+69,229,Car Loan,827118.34,8.19,84,Rejected
+70,232,Business Loan,73615.92,19.91,24,Closed
+71,233,Car Loan,1490896.88,19.2,48,Active
+72,234,Business Loan,265437.88,10.8,240,Active
+73,235,Car Loan,1201162.31,15.73,84,Rejected
+74,237,Personal Loan,204658.33,14.58,60,Approved
+75,238,Personal Loan,269418.78,15.1,240,Closed
+76,239,Personal Loan,619290.57,11.73,240,Closed
+77,249,Mortgage,1706426.47,21.57,48,Rejected
+78,253,Business Loan,1604748.68,20.66,120,Closed
+79,255,Personal Loan,15458.1,11.99,24,Approved
+80,256,Mortgage,826610.02,9.42,240,Approved
+81,257,Business Loan,689628.21,11.29,24,Approved
+82,262,Personal Loan,1806717.65,12.22,120,Active
+83,266,Personal Loan,215742.36,18.2,180,Approved
+84,269,Personal Loan,1894956.01,15.9,60,Closed
+85,271,Business Loan,85745.75,6.24,240,Closed
+86,274,Car Loan,1551967.21,15.17,240,Approved
+87,276,Mortgage,1955338.69,14.2,120,Active
+88,277,Business Loan,1979388.93,13.81,180,Approved
+89,280,Personal Loan,1853476.38,20.93,60,Closed
+90,288,Car Loan,1512183.93,10.46,84,Closed
+91,290,Personal Loan,724231.52,13.93,36,Rejected
+92,291,Car Loan,689227.79,7.21,120,Active
+93,294,Personal Loan,1570703.68,18.8,60,Active
+94,295,Business Loan,1671942.59,9.63,60,Rejected
+95,298,Business Loan,1897799.84,17.14,60,Active
+96,303,Car Loan,958497.66,17.42,60,Closed
+97,305,Personal Loan,1692332.31,7.88,12,Closed
+98,307,Personal Loan,1307460.08,16.76,240,Active
+99,312,Personal Loan,1527369.64,12.65,240,Approved
+100,315,Personal Loan,873395.83,16.31,240,Approved
+101,316,Business Loan,398312.6,17.87,12,Closed
+102,319,Personal Loan,671284.54,6.08,84,Rejected
+103,323,Mortgage,1205185.6,15.22,84,Approved
+104,324,Car Loan,189027.99,12.27,120,Closed
+105,325,Car Loan,1031022.26,21.46,48,Closed
+106,327,Mortgage,1907654.74,7.28,12,Closed
+107,330,Business Loan,1989284.02,9.5,240,Active
+108,331,Personal Loan,845777.0,21.31,24,Closed
+109,332,Personal Loan,501387.57,21.27,36,Closed
+110,340,Car Loan,1295352.77,5.66,180,Closed
+111,344,Personal Loan,150806.28,10.33,60,Active
+112,351,Business Loan,1443933.35,8.07,48,Rejected
+113,353,Personal Loan,944755.94,9.11,24,Active
+114,358,Car Loan,313362.53,11.55,48,Approved
+115,361,Car Loan,452252.88,21.38,36,Closed
+116,362,Business Loan,489001.02,20.63,84,Approved
+117,364,Mortgage,1475616.88,10.73,12,Rejected
+118,369,Mortgage,1742800.98,5.38,24,Rejected
+119,370,Car Loan,608943.01,20.51,120,Active
+120,373,Car Loan,1889202.05,20.35,60,Closed
+121,374,Car Loan,1986273.32,15.04,60,Rejected
+122,377,Mortgage,1669113.07,20.14,12,Rejected
+123,379,Business Loan,1292451.8,5.93,24,Closed
+124,380,Car Loan,1476230.31,20.04,180,Closed
+125,381,Mortgage,1875506.48,11.31,60,Approved
+126,383,Mortgage,1981279.76,10.67,36,Active
+127,384,Personal Loan,623374.59,6.83,180,Approved
+128,387,Business Loan,1768235.5,14.98,84,Closed
+129,388,Car Loan,1718832.14,12.48,180,Approved
+130,390,Business Loan,245227.2,11.0,84,Closed
+131,393,Car Loan,1741623.64,15.71,84,Active
+132,394,Business Loan,62687.71,21.75,36,Rejected
+133,395,Business Loan,1513122.47,8.36,84,Rejected
+134,397,Business Loan,731819.57,9.95,48,Active
+135,399,Business Loan,112704.66,6.27,36,Rejected
+136,402,Personal Loan,1252520.7,21.17,36,Approved
+137,403,Car Loan,1582312.85,13.43,24,Rejected
+138,405,Car Loan,1694219.19,6.52,120,Closed
+139,406,Mortgage,29638.28,21.78,60,Approved
+140,407,Business Loan,1082331.3,8.89,180,Approved
+141,408,Mortgage,1492375.67,5.88,240,Closed
+142,410,Personal Loan,1549821.28,10.72,48,Closed
+143,411,Business Loan,209391.24,11.81,36,Rejected
+144,412,Mortgage,410334.2,8.67,240,Approved
+145,413,Personal Loan,1336652.29,21.87,24,Approved
+146,414,Mortgage,814781.61,13.81,84,Closed
+147,415,Business Loan,464167.98,15.09,60,Rejected
+148,416,Mortgage,468850.19,9.91,36,Rejected
+149,417,Business Loan,1054672.49,7.47,12,Rejected
+150,419,Business Loan,837945.59,18.15,12,Approved
+151,420,Personal Loan,1167180.75,6.21,12,Approved
+152,422,Car Loan,950864.99,18.52,48,Rejected
+153,427,Car Loan,1680559.18,11.47,36,Active
+154,428,Mortgage,1068040.79,12.21,120,Active
+155,435,Car Loan,126533.4,8.22,60,Active
+156,439,Mortgage,1392029.93,15.55,12,Active
+157,440,Business Loan,1121213.0,6.31,84,Active
+158,442,Business Loan,883855.71,15.09,60,Closed
+159,444,Business Loan,644560.09,14.34,12,Rejected
+160,447,Personal Loan,1038688.2,15.28,240,Approved
+161,449,Personal Loan,932981.21,18.32,84,Rejected
+162,451,Business Loan,902749.84,10.39,60,Rejected
+163,452,Personal Loan,757886.84,14.94,180,Rejected
+164,453,Mortgage,1489497.56,14.19,36,Approved
+165,454,Personal Loan,446031.78,6.58,24,Rejected
+166,455,Car Loan,609643.07,12.13,180,Closed
+167,460,Personal Loan,1094559.04,11.61,48,Closed
+168,466,Car Loan,1055659.32,14.71,12,Rejected
+169,467,Car Loan,1132225.91,15.26,48,Active
+170,472,Personal Loan,1586450.72,10.31,180,Closed
+171,475,Personal Loan,1724355.01,9.79,12,Approved
+172,480,Car Loan,1408543.55,19.5,240,Closed
+173,481,Business Loan,1245045.24,20.1,24,Active
+174,492,Business Loan,967374.64,18.07,240,Active
+175,493,Personal Loan,1215598.19,13.05,60,Approved
+176,496,Business Loan,1726603.03,9.27,24,Closed
+177,500,Business Loan,870073.23,13.48,36,Rejected
+178,504,Mortgage,296187.59,21.93,60,Closed
+179,505,Business Loan,1462025.65,7.88,36,Rejected
+180,508,Mortgage,76256.29,13.4,12,Active
+181,509,Car Loan,507816.7,8.73,120,Closed
+182,511,Car Loan,1632728.12,12.8,36,Active
+183,514,Car Loan,555272.53,7.47,24,Active
+184,518,Mortgage,1288234.69,18.46,180,Closed
+185,523,Mortgage,1116820.54,12.41,120,Closed
+186,525,Business Loan,1994105.4,16.92,12,Rejected
+187,530,Mortgage,936043.83,5.01,84,Closed
+188,531,Personal Loan,306011.42,16.49,60,Closed
+189,533,Personal Loan,1615687.73,19.0,84,Rejected
+190,538,Car Loan,570067.11,7.27,240,Closed
+191,542,Mortgage,1043357.47,15.6,60,Closed
+192,543,Business Loan,1392577.33,15.29,60,Approved
+193,544,Business Loan,11495.93,5.07,36,Approved
+194,545,Personal Loan,1414611.22,13.64,24,Active
+195,547,Business Loan,697292.4,8.44,240,Active
+196,549,Car Loan,813226.92,5.73,60,Active
+197,552,Business Loan,1293454.24,6.58,240,Closed
+198,554,Business Loan,1058644.54,8.36,180,Approved
+199,558,Personal Loan,895319.91,7.35,12,Rejected
+200,559,Car Loan,592566.76,13.26,36,Approved
+201,562,Mortgage,1290396.44,15.56,120,Active
+202,563,Mortgage,219996.27,7.05,120,Rejected
+203,565,Mortgage,457144.22,17.8,120,Rejected
+204,568,Business Loan,834751.04,6.31,48,Closed
+205,573,Personal Loan,1667131.31,15.65,48,Closed
+206,576,Car Loan,1179255.22,12.67,48,Rejected
+207,581,Mortgage,1271752.81,18.98,60,Approved
+208,582,Car Loan,757907.82,19.51,48,Active
+209,583,Car Loan,1177841.99,16.83,48,Closed
+210,587,Car Loan,878656.71,19.88,48,Rejected
+211,593,Mortgage,1397762.33,13.97,240,Approved
+212,598,Mortgage,460198.27,19.55,180,Rejected
+213,601,Personal Loan,502052.6,15.54,180,Rejected
+214,604,Mortgage,1885302.3,15.3,36,Rejected
+215,605,Car Loan,1406003.18,10.16,84,Closed
+216,607,Business Loan,591150.24,6.43,24,Active
+217,619,Business Loan,900386.96,15.71,240,Approved
+218,624,Car Loan,943561.07,6.54,84,Closed
+219,626,Personal Loan,1500137.31,8.36,36,Closed
+220,632,Business Loan,285483.38,18.23,36,Rejected
+221,633,Mortgage,31997.62,5.69,36,Closed
+222,637,Mortgage,474462.87,7.23,12,Approved
+223,638,Personal Loan,1674354.3,7.26,24,Active
+224,643,Car Loan,1637730.34,17.53,240,Active
+225,650,Personal Loan,1994567.6,14.67,240,Closed
+226,656,Business Loan,541051.78,12.98,180,Rejected
+227,660,Mortgage,256713.54,20.24,36,Closed
+228,663,Personal Loan,865641.13,15.41,36,Closed
+229,667,Personal Loan,424746.16,5.66,60,Active
+230,671,Personal Loan,801908.81,16.02,240,Approved
+231,673,Business Loan,1083521.86,12.06,120,Closed
+232,675,Personal Loan,1433453.63,5.52,12,Rejected
+233,676,Personal Loan,15526.62,5.88,12,Closed
+234,678,Mortgage,1198680.41,17.19,60,Rejected
+235,684,Car Loan,198544.56,11.91,240,Closed
+236,685,Business Loan,1945012.62,7.49,120,Closed
+237,691,Car Loan,1438219.35,11.72,120,Active
+238,692,Car Loan,1171665.38,21.32,180,Approved
+239,693,Mortgage,1054432.31,8.82,180,Rejected
+240,694,Car Loan,1055340.57,16.59,60,Rejected
+241,696,Personal Loan,486093.16,5.71,24,Rejected
+242,697,Mortgage,85259.87,17.03,12,Active
+243,703,Business Loan,1435021.99,19.14,24,Closed
+244,705,Personal Loan,1343788.32,18.77,60,Approved
+245,707,Car Loan,1147838.21,7.77,48,Rejected
+246,709,Mortgage,1626022.75,17.3,60,Rejected
+247,711,Mortgage,454911.77,21.67,24,Closed
+248,715,Personal Loan,1799784.96,8.3,36,Closed
+249,718,Mortgage,1150916.87,16.91,60,Closed
+250,719,Car Loan,1264474.14,5.18,48,Closed
+251,720,Car Loan,691812.25,19.28,12,Rejected
+252,722,Car Loan,330127.23,16.35,180,Rejected
+253,723,Mortgage,1345262.8,6.22,24,Active
+254,725,Mortgage,114979.23,14.09,60,Approved
+255,727,Personal Loan,33948.47,13.12,24,Active
+256,728,Business Loan,1642883.24,21.96,84,Rejected
+257,730,Car Loan,1191431.7,6.29,24,Active
+258,738,Personal Loan,1844826.86,14.57,36,Rejected
+259,743,Business Loan,588896.19,16.36,180,Closed
+260,745,Mortgage,323504.69,13.3,120,Active
+261,749,Mortgage,1092574.12,8.09,24,Approved
+262,750,Personal Loan,1965860.3,21.35,120,Approved
+263,751,Business Loan,587405.66,12.79,84,Active
+264,752,Car Loan,1532504.69,9.4,24,Approved
+265,754,Car Loan,199973.19,11.53,240,Rejected
+266,756,Business Loan,334924.31,8.68,120,Rejected
+267,757,Personal Loan,951310.69,11.78,60,Closed
+268,763,Mortgage,837472.65,11.81,240,Rejected
+269,765,Mortgage,238285.28,21.9,240,Approved
+270,767,Mortgage,1918212.66,12.02,120,Rejected
+271,769,Car Loan,1352196.31,17.16,240,Rejected
+272,770,Business Loan,116686.56,17.52,84,Closed
+273,771,Personal Loan,227564.55,5.99,120,Active
+274,777,Personal Loan,1971078.13,5.11,84,Approved
+275,778,Business Loan,1632803.15,7.38,48,Active
+276,779,Car Loan,915008.7,18.71,240,Approved
+277,786,Personal Loan,414523.05,8.28,12,Approved
+278,787,Business Loan,641559.03,17.67,180,Active
+279,788,Mortgage,796003.03,8.97,36,Approved
+280,796,Car Loan,1248201.56,9.57,60,Active
+281,797,Car Loan,1528217.68,11.14,36,Closed
+282,800,Business Loan,1086732.35,15.97,120,Approved
+283,804,Personal Loan,394011.53,9.86,84,Approved
+284,806,Car Loan,1908184.93,18.8,36,Closed
+285,810,Personal Loan,1272167.55,11.61,48,Approved
+286,812,Personal Loan,216129.24,9.18,120,Closed
+287,814,Car Loan,139475.91,11.72,240,Active
+288,815,Mortgage,1299208.34,20.97,48,Approved
+289,817,Mortgage,1954264.69,20.92,84,Closed
+290,818,Business Loan,1881543.69,15.5,240,Active
+291,819,Car Loan,1618181.17,15.15,180,Rejected
+292,821,Business Loan,867311.12,15.61,36,Approved
+293,822,Business Loan,571206.39,21.42,24,Approved
+294,826,Mortgage,1071342.69,17.62,48,Active
+295,831,Personal Loan,295180.23,21.29,24,Rejected
+296,833,Business Loan,1321240.56,7.92,240,Active
+297,837,Mortgage,294481.46,14.67,60,Rejected
+298,838,Personal Loan,1726596.2,5.35,36,Approved
+299,849,Business Loan,1354945.54,18.07,84,Approved
+300,850,Personal Loan,828738.95,9.53,24,Active
+301,861,Business Loan,347004.28,18.17,60,Rejected
+302,863,Mortgage,202764.37,17.64,240,Closed
+303,865,Car Loan,1596729.12,13.01,180,Closed
+304,870,Personal Loan,1251792.78,7.24,36,Closed
+305,872,Mortgage,1413852.3,13.48,36,Closed
+306,873,Mortgage,232401.54,21.78,84,Rejected
+307,874,Business Loan,1553901.04,21.26,24,Active
+308,879,Car Loan,1977070.83,10.0,84,Approved
+309,880,Mortgage,1362884.66,8.11,12,Approved
+310,881,Car Loan,1885860.92,10.9,24,Active
+311,883,Business Loan,522296.85,7.14,240,Active
+312,884,Business Loan,963246.06,16.97,48,Rejected
+313,893,Car Loan,1379570.27,8.36,24,Active
+314,898,Mortgage,1013209.48,13.18,12,Active
+315,899,Business Loan,1176763.03,19.42,36,Closed
+316,903,Mortgage,1062731.38,7.9,180,Closed
+317,904,Mortgage,1204530.44,6.99,240,Active
+318,905,Business Loan,111318.26,18.75,60,Active
+319,910,Personal Loan,996301.87,7.0,240,Active
+320,916,Car Loan,894646.15,17.59,120,Active
+321,918,Personal Loan,1926041.79,8.12,12,Closed
+322,920,Business Loan,1517919.79,19.49,180,Closed
+323,923,Car Loan,1932737.69,14.28,240,Active
+324,925,Business Loan,1586465.26,17.9,36,Approved
+325,926,Mortgage,1279197.41,8.01,24,Closed
+326,927,Personal Loan,585046.32,14.98,12,Rejected
+327,928,Business Loan,748138.65,13.23,24,Closed
+328,933,Mortgage,682987.55,8.18,48,Active
+329,937,Business Loan,915040.54,6.16,120,Rejected
+330,939,Car Loan,701858.09,20.69,48,Active
+331,941,Mortgage,630393.95,13.68,240,Active
+332,943,Mortgage,1317738.83,16.13,84,Rejected
+333,944,Mortgage,1459845.98,15.51,24,Closed
+334,946,Business Loan,435481.93,17.65,120,Closed
+335,949,Business Loan,390694.29,9.03,180,Closed
+336,953,Personal Loan,405892.43,11.41,36,Closed
+337,956,Car Loan,236063.15,7.21,12,Rejected
+338,961,Car Loan,1448294.58,16.61,24,Approved
+339,965,Business Loan,584534.09,15.77,24,Closed
+340,967,Business Loan,237005.03,10.27,12,Closed
+341,973,Car Loan,1130095.18,20.23,12,Closed
+342,975,Personal Loan,1444986.29,14.33,24,Closed
+343,986,Car Loan,140760.29,19.93,180,Rejected
+344,987,Car Loan,966754.39,8.06,24,Closed
+345,995,Business Loan,412091.55,7.02,24,Closed
+346,997,Business Loan,528940.91,5.11,36,Rejected
+347,999,Mortgage,466688.85,19.97,240,Rejected
+348,1002,Personal Loan,1965031.28,20.19,120,Active
+349,1009,Personal Loan,909888.86,19.83,84,Closed
+350,1010,Business Loan,1233065.1,11.51,12,Approved
+351,1016,Mortgage,1452141.01,8.17,36,Rejected
+352,1018,Personal Loan,460934.68,10.64,180,Closed
+353,1020,Business Loan,1738501.21,6.61,60,Approved
+354,1021,Business Loan,103353.98,20.16,12,Approved
+355,1022,Car Loan,1874281.73,12.1,48,Approved
+356,1023,Personal Loan,917293.02,14.94,12,Closed
+357,1025,Mortgage,1635543.3,6.1,60,Rejected
+358,1027,Business Loan,1300856.79,12.92,48,Approved
+359,1028,Business Loan,1965985.35,13.55,60,Rejected
+360,1029,Business Loan,390868.42,10.44,180,Rejected
+361,1030,Mortgage,201333.0,17.17,12,Active
+362,1038,Mortgage,1623921.43,13.17,60,Approved
+363,1041,Business Loan,1572623.85,10.48,120,Closed
+364,1044,Car Loan,1559359.62,17.74,240,Rejected
+365,1045,Car Loan,125082.18,13.6,36,Rejected
+366,1046,Mortgage,797044.3,13.67,12,Closed
+367,1048,Business Loan,1225849.37,13.45,36,Rejected
+368,1050,Car Loan,150467.47,12.55,36,Rejected
+369,1051,Personal Loan,774736.92,5.96,60,Active
+370,1052,Car Loan,1396335.49,11.98,48,Approved
+371,1055,Personal Loan,920456.11,21.49,48,Closed
+372,1056,Car Loan,184303.82,11.76,180,Approved
+373,1057,Mortgage,1402246.95,7.25,36,Rejected
+374,1058,Personal Loan,1313020.25,19.3,24,Active
+375,1071,Personal Loan,153825.58,20.33,240,Active
+376,1074,Business Loan,56044.15,18.28,36,Active
+377,1076,Mortgage,1447375.22,6.75,12,Active
+378,1077,Mortgage,261053.13,20.03,240,Closed
+379,1079,Personal Loan,614092.69,17.06,36,Closed
+380,1080,Personal Loan,599636.96,5.47,12,Active
+381,1082,Car Loan,147220.14,19.79,36,Closed
+382,1084,Business Loan,392628.89,21.79,120,Active
+383,1085,Car Loan,972749.89,6.56,180,Approved
+384,1086,Personal Loan,1381812.67,13.6,48,Approved
+385,1093,Mortgage,484941.18,5.74,84,Closed
+386,1100,Personal Loan,825910.27,19.28,36,Closed
+387,1101,Business Loan,452415.2,11.79,84,Closed
+388,1105,Car Loan,531865.81,20.16,120,Rejected
+389,1108,Car Loan,728745.89,16.1,180,Rejected
+390,1111,Mortgage,794419.61,6.57,240,Approved
+391,1114,Business Loan,1585953.29,10.62,36,Rejected
+392,1116,Mortgage,1810942.97,21.56,24,Closed
+393,1117,Mortgage,1248574.64,13.12,180,Approved
+394,1122,Car Loan,1591585.81,14.12,12,Approved
+395,1127,Business Loan,1481661.27,20.31,240,Approved
+396,1129,Car Loan,727907.07,16.29,12,Approved
+397,1136,Business Loan,1691907.28,7.99,12,Rejected
+398,1140,Car Loan,961148.7,13.38,84,Rejected
+399,1141,Mortgage,1734957.61,11.59,120,Approved
+400,1142,Personal Loan,265589.59,8.0,36,Approved
+401,1143,Car Loan,1146817.34,15.1,60,Closed
+402,1147,Business Loan,1478707.27,21.15,60,Approved
+403,1152,Car Loan,1295909.89,10.48,120,Rejected
+404,1153,Business Loan,1435451.64,14.97,240,Active
+405,1158,Business Loan,873468.3,11.11,48,Closed
+406,1165,Car Loan,1847130.54,21.74,24,Active
+407,1166,Car Loan,1110803.45,19.11,12,Approved
+408,1170,Personal Loan,1537317.57,14.09,240,Active
+409,1172,Mortgage,1183149.32,17.82,60,Active
+410,1173,Mortgage,957931.89,13.39,24,Approved
+411,1179,Personal Loan,1256638.81,21.56,180,Approved
+412,1180,Business Loan,1140081.19,11.67,36,Approved
+413,1181,Business Loan,300087.05,14.47,12,Approved
+414,1186,Business Loan,690011.4,10.55,60,Active
+415,1189,Business Loan,1654733.85,16.91,48,Rejected
+416,1197,Car Loan,1989808.83,15.05,60,Rejected
+417,1198,Car Loan,447380.66,16.95,24,Closed
+418,1207,Mortgage,150631.52,12.48,120,Approved
+419,1209,Car Loan,199943.8,15.32,60,Approved
+420,1211,Business Loan,283194.06,15.33,84,Rejected
+421,1214,Business Loan,716585.82,15.96,120,Active
+422,1218,Personal Loan,971971.08,7.2,48,Approved
+423,1220,Business Loan,1759257.25,11.59,36,Rejected
+424,1221,Personal Loan,500692.85,20.48,60,Closed
+425,1229,Mortgage,340507.06,21.12,240,Approved
+426,1230,Personal Loan,1319480.47,11.68,120,Rejected
+427,1234,Personal Loan,1691801.4,10.73,12,Rejected
+428,1238,Personal Loan,1563493.37,9.12,36,Closed
+429,1239,Business Loan,960347.31,11.07,60,Rejected
+430,1248,Business Loan,1647359.55,7.14,24,Active
+431,1249,Business Loan,1276066.81,7.35,24,Active
+432,1256,Car Loan,1034728.22,15.38,180,Approved
+433,1258,Business Loan,81877.72,16.39,240,Rejected
+434,1260,Mortgage,1885891.57,17.3,12,Closed
+435,1263,Car Loan,127340.31,7.89,240,Rejected
+436,1265,Personal Loan,1367626.21,17.73,180,Closed
+437,1266,Mortgage,1470119.72,5.82,12,Approved
+438,1274,Business Loan,1648033.06,18.21,60,Closed
+439,1275,Business Loan,680649.1,13.34,180,Closed
+440,1276,Personal Loan,784973.23,13.83,84,Approved
+441,1284,Business Loan,925673.5,16.52,60,Rejected
+442,1288,Business Loan,1215499.04,14.81,36,Rejected
+443,1290,Personal Loan,1131142.39,16.4,12,Closed
+444,1292,Business Loan,1833028.42,15.67,24,Active
+445,1295,Mortgage,173425.44,15.87,24,Closed
+446,1296,Personal Loan,1976036.4,17.07,36,Closed
+447,1303,Mortgage,573684.18,18.15,120,Approved
+448,1310,Personal Loan,1918137.89,16.76,84,Approved
+449,1316,Personal Loan,952397.0,19.24,48,Rejected
+450,1319,Personal Loan,1040453.85,12.09,120,Closed
+451,1322,Mortgage,243952.12,9.67,120,Active
+452,1328,Mortgage,1952348.09,12.2,240,Approved
+453,1330,Mortgage,289164.1,12.37,24,Approved
+454,1333,Business Loan,510988.08,7.64,180,Active
+455,1335,Mortgage,1113897.59,16.4,12,Closed
+456,1336,Mortgage,1597449.1,13.41,240,Rejected
+457,1340,Personal Loan,515697.45,12.8,120,Closed
+458,1343,Mortgage,165873.75,14.6,24,Rejected
+459,1348,Business Loan,1853301.48,19.78,24,Rejected
+460,1350,Personal Loan,555772.69,11.81,240,Active
+461,1352,Mortgage,170620.72,10.65,84,Closed
+462,1355,Car Loan,547115.71,16.85,240,Closed
+463,1357,Car Loan,1732448.29,14.74,48,Approved
+464,1361,Business Loan,1983842.77,18.16,48,Rejected
+465,1363,Business Loan,1659327.93,19.41,24,Approved
+466,1364,Personal Loan,115808.18,8.32,48,Approved
+467,1365,Business Loan,1077423.29,18.87,120,Rejected
+468,1366,Car Loan,1799165.63,12.33,120,Approved
+469,1370,Car Loan,551371.32,13.54,60,Closed
+470,1376,Business Loan,582274.27,5.62,12,Approved
+471,1377,Mortgage,666962.07,9.46,48,Closed
+472,1378,Mortgage,844328.29,12.16,120,Active
+473,1379,Personal Loan,487271.21,11.83,12,Rejected
+474,1382,Personal Loan,548699.13,9.71,24,Approved
+475,1383,Mortgage,1334207.13,13.99,120,Active
+476,1384,Business Loan,722715.22,20.58,36,Approved
+477,1385,Personal Loan,1287146.79,15.78,60,Approved
+478,1391,Personal Loan,603648.55,20.97,48,Approved
+479,1395,Car Loan,1276579.97,5.02,24,Closed
+480,1397,Personal Loan,1008919.55,10.3,12,Approved
+481,1398,Personal Loan,1782961.55,13.71,120,Approved
+482,1400,Personal Loan,1697226.55,8.02,12,Closed
+483,1413,Mortgage,604009.89,14.02,120,Closed
+484,1420,Mortgage,1104583.49,14.85,12,Closed
+485,1429,Business Loan,496641.12,14.4,240,Closed
+486,1433,Mortgage,1488650.46,10.15,48,Rejected
+487,1439,Personal Loan,658930.59,6.84,48,Closed
+488,1449,Business Loan,193044.41,15.73,84,Approved
+489,1451,Personal Loan,1450164.26,18.18,12,Active
+490,1452,Mortgage,972909.78,21.46,48,Closed
+491,1455,Mortgage,779290.79,11.13,180,Active
+492,1466,Car Loan,1396285.35,6.32,120,Active
+493,1469,Car Loan,109246.06,15.29,24,Closed
+494,1473,Mortgage,276986.43,10.06,36,Active
+495,1474,Personal Loan,1636596.35,19.61,120,Approved
+496,1479,Car Loan,708610.91,10.56,12,Rejected
+497,1484,Mortgage,1840358.89,16.38,180,Active
+498,1485,Personal Loan,541727.12,7.46,36,Closed
+499,1486,Personal Loan,1202220.19,6.02,60,Approved
+500,1491,Personal Loan,422099.63,16.24,120,Closed
+501,1496,Business Loan,1169292.53,19.45,12,Rejected
+502,1497,Car Loan,1008223.1,5.49,36,Closed
+503,1509,Car Loan,837327.43,13.59,84,Active
+504,1510,Business Loan,569624.15,9.6,48,Closed
+505,1514,Personal Loan,767092.72,10.6,240,Approved
+506,1515,Business Loan,1200993.85,7.43,48,Closed
+507,1520,Mortgage,1004120.82,19.28,12,Approved
+508,1521,Personal Loan,1740923.25,15.24,24,Rejected
+509,1528,Personal Loan,1439825.11,10.62,84,Approved
+510,1532,Mortgage,269321.26,19.52,180,Approved
+511,1533,Mortgage,1463349.99,20.55,36,Approved
+512,1534,Mortgage,364372.04,16.62,36,Approved
+513,1535,Personal Loan,289517.17,5.02,84,Closed
+514,1537,Business Loan,129374.26,6.2,120,Rejected
+515,1538,Personal Loan,1834100.23,20.55,240,Active
+516,1539,Car Loan,1200938.3,20.69,24,Closed
+517,1540,Business Loan,1376958.56,10.16,180,Rejected
+518,1545,Business Loan,254917.7,6.74,180,Active
+519,1553,Car Loan,456819.87,5.35,60,Approved
+520,1554,Car Loan,345529.91,15.73,180,Active
+521,1560,Car Loan,834723.89,9.62,24,Rejected
+522,1563,Mortgage,1311289.45,11.78,84,Approved
+523,1566,Personal Loan,1978591.79,20.47,24,Rejected
+524,1567,Personal Loan,858907.22,17.82,240,Closed
+525,1573,Business Loan,392878.06,20.7,24,Active
+526,1575,Personal Loan,884197.98,10.82,24,Active
+527,1577,Business Loan,516415.37,15.83,84,Approved
+528,1578,Personal Loan,403520.8,8.83,120,Rejected
+529,1586,Car Loan,1191280.95,13.84,240,Active
+530,1587,Business Loan,1108339.59,20.08,24,Closed
+531,1589,Business Loan,223717.89,12.29,24,Active
+532,1591,Personal Loan,1644955.01,11.16,120,Closed
+533,1595,Mortgage,413916.69,9.91,36,Closed
+534,1596,Business Loan,1148275.02,7.71,84,Active
+535,1601,Personal Loan,774180.05,9.18,48,Closed
+536,1605,Business Loan,1901050.66,15.44,12,Closed
+537,1606,Business Loan,496528.96,12.03,60,Rejected
+538,1609,Personal Loan,306686.89,14.96,48,Active
+539,1610,Car Loan,613312.26,5.71,48,Rejected
+540,1611,Business Loan,78432.63,7.74,24,Rejected
+541,1613,Car Loan,575534.76,17.15,36,Rejected
+542,1615,Personal Loan,1130242.23,6.06,180,Rejected
+543,1616,Business Loan,179974.27,20.4,60,Closed
+544,1620,Business Loan,1012516.59,10.69,48,Active
+545,1623,Mortgage,1742440.49,9.87,48,Active
+546,1624,Personal Loan,1054196.07,8.86,240,Approved
+547,1629,Personal Loan,738842.2,7.42,60,Closed
+548,1634,Business Loan,617783.83,19.86,36,Approved
+549,1635,Mortgage,524095.81,8.21,12,Approved
+550,1641,Personal Loan,206989.64,14.97,240,Approved
+551,1647,Personal Loan,1095613.82,15.86,12,Approved
+552,1649,Personal Loan,394344.61,9.96,36,Approved
+553,1653,Personal Loan,1308658.47,12.82,48,Closed
+554,1656,Personal Loan,1750531.79,20.37,180,Closed
+555,1662,Business Loan,347720.21,15.1,60,Closed
+556,1663,Business Loan,1032193.42,8.92,240,Rejected
+557,1667,Personal Loan,144822.9,10.01,84,Closed
+558,1669,Business Loan,370415.49,16.92,12,Approved
+559,1672,Personal Loan,1456485.31,11.42,120,Active
+560,1676,Personal Loan,410065.16,19.99,84,Closed
+561,1678,Mortgage,556863.24,19.59,24,Approved
+562,1680,Business Loan,470053.76,11.17,84,Active
+563,1682,Car Loan,1634456.34,5.77,24,Active
+564,1687,Mortgage,1441029.17,9.12,12,Active
+565,1688,Car Loan,971803.02,19.94,120,Closed
+566,1690,Car Loan,224215.76,16.29,48,Approved
+567,1695,Personal Loan,760704.0,12.35,12,Closed
+568,1704,Business Loan,1071254.2,21.44,120,Approved
+569,1705,Business Loan,649172.38,17.85,180,Closed
+570,1706,Mortgage,1608815.62,19.47,180,Rejected
+571,1711,Mortgage,13481.62,20.62,120,Active
+572,1715,Car Loan,1584035.53,9.69,48,Approved
+573,1717,Mortgage,1423474.41,19.97,84,Rejected
+574,1719,Car Loan,591403.57,20.38,36,Approved
+575,1722,Mortgage,1063843.17,14.97,48,Rejected
+576,1724,Mortgage,1562695.45,21.31,48,Active
+577,1727,Mortgage,678390.06,6.93,180,Approved
+578,1728,Car Loan,1631049.75,19.68,12,Rejected
+579,1731,Mortgage,1526046.71,7.98,60,Approved
+580,1732,Business Loan,891632.92,6.09,240,Active
+581,1736,Car Loan,1929265.59,15.36,36,Active
+582,1737,Car Loan,883909.14,18.68,180,Closed
+583,1739,Mortgage,1861088.26,5.24,12,Active
+584,1747,Mortgage,468714.54,6.89,180,Approved
+585,1750,Car Loan,54468.36,13.25,240,Active
+586,1762,Business Loan,757411.13,13.22,36,Active
+587,1763,Mortgage,848121.43,21.21,120,Closed
+588,1764,Car Loan,1467475.92,5.23,12,Approved
+589,1770,Business Loan,1179521.3,7.34,24,Rejected
+590,1780,Mortgage,928846.53,9.3,84,Rejected
+591,1783,Mortgage,1508225.75,16.51,120,Rejected
+592,1787,Business Loan,1377516.57,20.04,36,Closed
+593,1790,Business Loan,586323.05,6.23,12,Closed
+594,1793,Business Loan,1624707.6,19.56,48,Closed
+595,1802,Personal Loan,1036337.34,14.83,84,Active
+596,1804,Business Loan,1145338.7,6.23,84,Closed
+597,1806,Car Loan,1000714.63,7.11,48,Active
+598,1807,Mortgage,627829.23,19.89,180,Closed
+599,1812,Business Loan,1551176.12,6.11,240,Active
+600,1815,Mortgage,1013072.81,7.43,84,Rejected
+601,1819,Business Loan,232029.22,17.39,36,Rejected
+602,1820,Business Loan,1088735.91,7.68,36,Active
+603,1822,Business Loan,624110.6,12.95,36,Closed
+604,1824,Mortgage,1174397.79,19.78,24,Rejected
+605,1829,Car Loan,1917844.97,6.66,120,Rejected
+606,1830,Personal Loan,391630.34,8.95,48,Rejected
+607,1832,Business Loan,1352682.51,10.85,24,Closed
+608,1833,Mortgage,397710.74,7.01,36,Closed
+609,1835,Personal Loan,1711834.7,10.52,84,Closed
+610,1836,Business Loan,1257659.55,13.34,240,Rejected
+611,1837,Car Loan,1396015.71,5.32,12,Active
+612,1838,Car Loan,1437394.9,21.5,240,Approved
+613,1840,Business Loan,764949.56,9.12,180,Closed
+614,1842,Car Loan,1748251.54,13.67,180,Rejected
+615,1847,Car Loan,892740.98,15.01,36,Rejected
+616,1848,Car Loan,1557651.94,18.16,12,Rejected
+617,1851,Personal Loan,1115739.31,15.46,12,Approved
+618,1859,Mortgage,785328.06,8.94,60,Closed
+619,1860,Personal Loan,1961281.96,13.69,60,Rejected
+620,1861,Car Loan,960217.18,18.15,84,Closed
+621,1862,Car Loan,205303.89,19.66,48,Closed
+622,1863,Mortgage,592869.3,11.32,240,Rejected
+623,1869,Mortgage,1677469.59,14.7,60,Rejected
+624,1873,Mortgage,718690.52,15.41,240,Closed
+625,1874,Car Loan,686988.76,16.49,36,Active
+626,1877,Business Loan,266688.33,8.79,48,Approved
+627,1878,Mortgage,1332750.97,15.49,120,Approved
+628,1879,Car Loan,1661155.24,21.42,36,Active
+629,1882,Personal Loan,846890.15,20.54,12,Approved
+630,1885,Business Loan,1468747.25,14.3,60,Approved
+631,1889,Personal Loan,1182254.45,13.32,60,Approved
+632,1890,Car Loan,594335.3,8.01,60,Closed
+633,1894,Personal Loan,170128.13,14.81,48,Approved
+634,1898,Car Loan,716993.01,7.16,120,Closed
+635,1899,Personal Loan,1436832.76,7.48,240,Closed
+636,1901,Mortgage,51519.86,21.3,12,Closed
+637,1902,Business Loan,1164092.14,18.06,60,Closed
+638,1903,Business Loan,435166.94,8.21,60,Approved
+639,1905,Business Loan,1391127.16,5.19,60,Active
+640,1906,Business Loan,1370076.18,16.14,12,Approved
+641,1907,Personal Loan,706535.7,12.74,180,Closed
+642,1909,Mortgage,704675.3,5.01,84,Active
+643,1910,Car Loan,1752331.55,8.89,120,Closed
+644,1912,Business Loan,1015096.18,20.9,60,Approved
+645,1913,Personal Loan,251221.13,10.38,36,Rejected
+646,1917,Business Loan,1073145.57,15.38,24,Approved
+647,1921,Car Loan,1901257.21,11.01,180,Closed
+648,1927,Personal Loan,1963580.25,16.59,240,Active
+649,1930,Personal Loan,1336571.14,18.83,12,Active
+650,1931,Business Loan,826179.28,13.98,180,Active
+651,1933,Personal Loan,700031.16,19.37,48,Closed
+652,1934,Car Loan,1324259.73,5.77,36,Rejected
+653,1940,Car Loan,681775.26,18.19,120,Closed
+654,1942,Personal Loan,997609.61,19.27,36,Rejected
+655,1944,Personal Loan,486152.1,12.27,12,Rejected
+656,1945,Mortgage,93548.19,11.78,84,Approved
+657,1947,Business Loan,1157629.33,14.62,60,Rejected
+658,1950,Mortgage,435751.17,13.14,24,Rejected
+659,1954,Business Loan,577108.08,17.28,84,Active
+660,1957,Mortgage,918550.76,7.86,84,Rejected
+661,1960,Car Loan,935076.55,8.41,84,Rejected
+662,1962,Business Loan,1747251.45,8.73,12,Rejected
+663,1964,Business Loan,273633.84,12.83,12,Rejected
+664,1966,Mortgage,827943.22,12.73,36,Approved
+665,1967,Mortgage,953509.24,7.74,180,Approved
+666,1972,Car Loan,1723432.45,13.88,12,Rejected
+667,1974,Business Loan,721801.99,9.74,120,Rejected
+668,1981,Business Loan,1061664.39,12.8,24,Closed
+669,1984,Personal Loan,1236959.11,16.68,24,Rejected
+670,1990,Mortgage,1899544.91,11.92,240,Rejected
+671,1991,Business Loan,1567006.2,7.02,12,Rejected
+672,1993,Mortgage,859134.09,11.61,12,Closed
+673,1994,Business Loan,1841505.97,5.49,240,Active
+674,1997,Personal Loan,1461420.21,17.23,48,Closed
+675,2002,Business Loan,1009973.3,16.46,60,Active
+676,2009,Personal Loan,584030.08,8.31,36,Approved
+677,2012,Business Loan,1661867.79,10.92,48,Rejected
+678,2014,Personal Loan,195988.0,20.57,48,Closed
+679,2016,Car Loan,1693772.27,21.74,180,Approved
+680,2025,Car Loan,1083617.39,20.6,24,Closed
+681,2028,Business Loan,147809.02,17.64,24,Rejected
+682,2029,Mortgage,1493542.63,21.45,12,Rejected
+683,2031,Business Loan,688508.99,11.36,60,Approved
+684,2033,Car Loan,802227.35,7.42,240,Approved
+685,2037,Mortgage,149415.46,21.21,240,Closed
+686,2038,Business Loan,1295272.94,17.43,240,Approved
+687,2042,Car Loan,1563247.25,14.99,60,Active
+688,2043,Mortgage,597604.08,14.39,24,Approved
+689,2047,Business Loan,1601416.76,20.45,180,Rejected
+690,2049,Personal Loan,501414.5,15.86,36,Rejected
+691,2055,Personal Loan,1085328.65,5.52,48,Rejected
+692,2064,Mortgage,1725802.0,13.46,24,Approved
+693,2065,Business Loan,1577390.76,12.63,180,Rejected
+694,2066,Personal Loan,1433893.58,17.41,48,Approved
+695,2072,Personal Loan,394740.19,8.41,48,Rejected
+696,2074,Business Loan,143619.63,7.84,48,Closed
+697,2077,Car Loan,858289.33,17.02,12,Closed
+698,2078,Car Loan,1350601.91,13.16,120,Closed
+699,2083,Business Loan,1272436.11,21.32,36,Closed
+700,2085,Business Loan,962207.48,19.55,120,Approved
+701,2086,Car Loan,1563127.02,16.02,180,Active
+702,2090,Car Loan,366176.1,8.77,12,Approved
+703,2094,Business Loan,398475.66,11.83,120,Rejected
+704,2098,Mortgage,438951.27,20.26,36,Approved
+705,2099,Personal Loan,1861878.55,7.76,240,Approved
+706,2101,Personal Loan,511022.08,16.53,84,Active
+707,2103,Car Loan,1315025.34,13.92,48,Approved
+708,2105,Business Loan,1593270.02,14.14,60,Closed
+709,2108,Mortgage,587803.3,8.86,36,Rejected
+710,2110,Car Loan,538939.3,15.14,180,Rejected
+711,2112,Mortgage,1806447.74,10.7,240,Approved
+712,2113,Personal Loan,615808.84,13.25,12,Approved
+713,2114,Personal Loan,1179675.39,6.14,24,Closed
+714,2119,Car Loan,1718138.4,5.47,84,Active
+715,2126,Car Loan,1931913.08,21.64,84,Approved
+716,2128,Business Loan,321877.95,19.4,120,Closed
+717,2130,Personal Loan,876045.15,7.16,84,Rejected
+718,2131,Mortgage,975008.85,8.19,120,Approved
+719,2132,Mortgage,487768.37,5.9,12,Active
+720,2134,Business Loan,1351363.16,9.72,180,Active
+721,2135,Business Loan,1533774.91,9.93,12,Approved
+722,2139,Personal Loan,1431297.06,9.51,120,Closed
+723,2144,Mortgage,1726846.77,12.8,12,Closed
+724,2146,Business Loan,1941632.79,7.05,240,Rejected
+725,2147,Car Loan,554282.5,8.23,36,Rejected
+726,2148,Car Loan,966350.66,19.2,36,Active
+727,2149,Car Loan,1410828.48,20.24,84,Closed
+728,2151,Personal Loan,642856.01,8.51,36,Approved
+729,2154,Business Loan,90213.25,10.76,180,Approved
+730,2155,Car Loan,1731260.17,5.84,48,Active
+731,2159,Business Loan,376022.88,14.57,120,Active
+732,2161,Personal Loan,1588857.07,10.71,84,Active
+733,2169,Mortgage,519979.84,7.84,60,Rejected
+734,2171,Mortgage,1884633.71,18.15,84,Active
+735,2172,Mortgage,564042.76,17.32,120,Active
+736,2173,Personal Loan,1317987.36,11.89,48,Rejected
+737,2177,Personal Loan,883789.08,6.48,36,Closed
+738,2183,Personal Loan,1503506.49,18.4,36,Rejected
+739,2186,Mortgage,943268.29,13.6,60,Active
+740,2187,Car Loan,812987.21,18.56,12,Active
+741,2191,Business Loan,957015.18,21.33,240,Approved
+742,2192,Personal Loan,1499024.29,5.86,60,Closed
+743,2198,Personal Loan,834127.38,12.85,180,Approved
+744,2199,Car Loan,1374457.34,6.72,12,Rejected
+745,2201,Personal Loan,185602.71,17.35,180,Active
+746,2209,Car Loan,38936.69,21.43,12,Active
+747,2211,Car Loan,842057.61,14.66,240,Active
+748,2212,Car Loan,1493175.07,7.59,180,Closed
+749,2213,Car Loan,206121.87,6.71,24,Closed
+750,2214,Mortgage,1771816.2,14.9,12,Rejected
+751,2215,Car Loan,1301218.91,17.65,48,Approved
+752,2218,Mortgage,1966961.99,13.14,60,Rejected
+753,2219,Mortgage,1035081.82,10.05,48,Closed
+754,2221,Car Loan,1111329.15,17.3,12,Active
+755,2231,Mortgage,1105201.12,11.7,60,Rejected
+756,2238,Mortgage,483862.71,14.27,84,Closed
+757,2244,Business Loan,1051319.77,20.73,180,Approved
+758,2247,Business Loan,776889.74,6.18,84,Rejected
+759,2252,Mortgage,1359276.15,7.09,240,Rejected
+760,2255,Business Loan,1960660.83,16.1,12,Active
+761,2256,Personal Loan,677730.08,5.33,60,Closed
+762,2257,Personal Loan,1306806.98,5.65,120,Closed
+763,2259,Mortgage,1029462.2,18.93,120,Rejected
+764,2263,Personal Loan,1632553.94,20.44,48,Approved
+765,2270,Car Loan,543157.41,17.05,24,Approved
+766,2274,Car Loan,1384854.56,5.72,180,Closed
+767,2276,Personal Loan,1850830.79,21.63,48,Approved
+768,2277,Mortgage,496896.28,14.13,120,Approved
+769,2286,Mortgage,1369657.88,15.3,36,Approved
+770,2288,Mortgage,702573.74,10.5,84,Active
+771,2292,Personal Loan,542000.04,15.37,120,Closed
+772,2293,Business Loan,379560.43,21.3,60,Active
+773,2294,Car Loan,1910600.81,7.15,48,Closed
+774,2296,Business Loan,1729927.92,6.51,12,Active
+775,2299,Mortgage,941986.9,14.78,84,Closed
+776,2307,Personal Loan,1718718.29,5.39,24,Closed
+777,2309,Mortgage,1630463.14,19.21,12,Closed
+778,2310,Mortgage,1945498.89,21.67,36,Active
+779,2314,Mortgage,1408436.52,15.54,60,Closed
+780,2315,Mortgage,1634756.91,6.29,12,Closed
+781,2318,Personal Loan,1843307.17,6.67,60,Active
+782,2320,Personal Loan,1057628.66,9.47,84,Approved
+783,2321,Business Loan,466164.55,7.57,24,Rejected
+784,2326,Personal Loan,1427495.97,13.79,240,Active
+785,2327,Mortgage,1970983.51,6.2,84,Active
+786,2328,Business Loan,1224033.06,16.37,36,Approved
+787,2329,Mortgage,1711307.0,15.95,60,Active
+788,2331,Car Loan,443843.49,9.34,180,Rejected
+789,2332,Business Loan,1557273.59,21.82,36,Closed
+790,2333,Personal Loan,1022281.92,21.92,60,Closed
+791,2335,Mortgage,1046916.62,17.59,24,Rejected
+792,2338,Business Loan,1547556.55,18.09,12,Rejected
+793,2342,Business Loan,1454643.4,16.6,36,Active
+794,2343,Business Loan,408773.18,17.82,48,Rejected
+795,2344,Mortgage,1923893.08,10.17,84,Approved
+796,2348,Car Loan,1447578.69,9.54,240,Active
+797,2353,Personal Loan,1155923.05,12.78,84,Rejected
+798,2356,Mortgage,122052.79,20.41,240,Approved
+799,2359,Car Loan,1547643.77,8.38,24,Active
+800,2360,Mortgage,717752.12,11.39,12,Approved
+801,2363,Car Loan,1468445.84,16.04,36,Closed
+802,2367,Car Loan,544298.78,11.22,36,Closed
+803,2369,Personal Loan,1194434.61,10.35,60,Closed
+804,2370,Car Loan,1727176.76,7.88,84,Approved
+805,2373,Car Loan,270572.42,10.33,120,Active
+806,2374,Mortgage,1148682.23,14.02,240,Rejected
+807,2375,Business Loan,1542194.98,7.04,240,Rejected
+808,2380,Car Loan,566326.93,12.05,24,Approved
+809,2383,Personal Loan,1418791.38,6.41,180,Approved
+810,2392,Car Loan,350394.46,18.34,24,Rejected
+811,2397,Car Loan,579055.03,13.95,12,Active
+812,2398,Mortgage,1999054.78,20.63,84,Rejected
+813,2400,Car Loan,905859.96,18.6,60,Rejected
+814,2402,Mortgage,1622385.79,19.48,60,Active
+815,2405,Car Loan,887104.0,12.7,120,Rejected
+816,2410,Car Loan,860792.27,9.18,84,Active
+817,2412,Business Loan,1052246.64,20.19,240,Approved
+818,2414,Mortgage,1182422.04,15.44,36,Approved
+819,2415,Mortgage,1277065.65,16.37,60,Rejected
+820,2417,Personal Loan,1467977.89,10.91,84,Closed
+821,2418,Personal Loan,1670434.44,18.05,84,Approved
+822,2421,Personal Loan,305147.41,18.75,120,Active
+823,2422,Personal Loan,223009.16,13.79,120,Approved
+824,2426,Car Loan,908435.0,10.78,24,Rejected
+825,2430,Car Loan,1275702.74,8.71,24,Closed
+826,2438,Personal Loan,1244410.12,15.49,84,Rejected
+827,2439,Mortgage,1868594.59,12.71,240,Rejected
+828,2443,Car Loan,1885020.17,15.04,120,Active
+829,2453,Business Loan,1669309.87,18.03,60,Active
+830,2454,Car Loan,949138.3,8.17,240,Closed
+831,2459,Business Loan,1770408.1,10.59,48,Approved
+832,2464,Car Loan,1795158.84,16.54,12,Closed
+833,2465,Car Loan,1061725.33,8.28,48,Closed
+834,2468,Business Loan,1734354.58,18.71,240,Closed
+835,2469,Personal Loan,461064.17,11.36,120,Active
+836,2470,Business Loan,1766746.42,15.25,180,Closed
+837,2475,Personal Loan,1099997.11,12.64,60,Closed
+838,2476,Car Loan,1810513.25,20.54,36,Rejected
+839,2477,Business Loan,893153.7,12.26,84,Active
+840,2480,Mortgage,1604581.1,17.33,120,Active
+841,2482,Personal Loan,1071287.22,15.14,120,Closed
+842,2485,Business Loan,1476917.14,7.82,120,Approved
+843,2487,Mortgage,299801.3,9.55,60,Active
+844,2488,Mortgage,1991906.05,11.39,180,Approved
+845,2490,Car Loan,375580.75,11.64,180,Closed
+846,2492,Mortgage,88461.01,11.36,12,Approved
+847,2493,Personal Loan,735777.53,5.35,180,Approved
+848,2494,Car Loan,1270337.18,13.68,240,Active
+849,2497,Personal Loan,1223529.52,17.34,180,Approved
+850,2498,Business Loan,1774464.8,7.12,60,Approved
+851,2501,Business Loan,1416246.23,10.94,60,Closed
+852,2502,Personal Loan,629856.76,11.19,24,Closed
+853,2506,Personal Loan,121087.86,13.42,60,Rejected
+854,2512,Mortgage,1580578.75,17.89,120,Rejected
+855,2514,Car Loan,886030.8,6.59,12,Rejected
+856,2518,Mortgage,1592419.1,6.2,180,Approved
+857,2523,Mortgage,535436.7,15.58,240,Rejected
+858,2524,Car Loan,262751.41,12.19,12,Approved
+859,2525,Mortgage,789747.5,20.54,84,Rejected
+860,2527,Personal Loan,1144785.05,20.36,120,Rejected
+861,2532,Personal Loan,1349441.81,13.72,12,Rejected
+862,2538,Personal Loan,1030844.62,6.91,60,Rejected
+863,2539,Business Loan,611069.61,16.76,180,Approved
+864,2541,Personal Loan,659568.57,17.42,48,Approved
+865,2543,Business Loan,1269066.88,16.69,24,Closed
+866,2544,Personal Loan,563538.84,14.71,60,Active
+867,2547,Business Loan,891850.03,5.37,24,Active
+868,2548,Mortgage,1086059.68,18.63,180,Closed
+869,2553,Mortgage,1371029.91,20.65,36,Rejected
+870,2554,Mortgage,1561610.84,18.54,24,Approved
+871,2557,Business Loan,674506.96,18.88,120,Active
+872,2559,Car Loan,1508031.55,7.09,120,Active
+873,2565,Personal Loan,1747335.11,20.09,36,Rejected
+874,2566,Personal Loan,576860.55,20.86,60,Approved
+875,2567,Personal Loan,598951.98,16.14,84,Rejected
+876,2569,Business Loan,423719.49,7.1,240,Rejected
+877,2573,Mortgage,1155471.72,18.31,48,Rejected
+878,2574,Personal Loan,1683088.97,9.09,120,Closed
+879,2577,Personal Loan,787271.19,6.49,48,Approved
+880,2578,Personal Loan,330332.17,6.44,84,Active
+881,2581,Personal Loan,939209.27,6.48,12,Rejected
+882,2592,Mortgage,1811503.52,12.47,60,Closed
+883,2600,Mortgage,1030373.83,16.49,84,Rejected
+884,2601,Car Loan,1544713.34,19.42,60,Rejected
+885,2602,Business Loan,233690.71,11.39,48,Closed
+886,2610,Mortgage,155514.96,7.01,36,Rejected
+887,2611,Business Loan,1944851.22,7.66,60,Rejected
+888,2616,Personal Loan,1461736.63,9.13,48,Active
+889,2620,Car Loan,326195.01,19.96,48,Approved
+890,2622,Car Loan,499800.66,13.35,24,Closed
+891,2624,Car Loan,1024472.84,13.65,36,Approved
+892,2625,Personal Loan,687911.77,17.34,36,Rejected
+893,2626,Mortgage,328014.56,11.28,84,Active
+894,2630,Car Loan,984878.3,7.79,24,Rejected
+895,2631,Mortgage,840281.41,17.8,60,Approved
+896,2632,Personal Loan,624408.63,21.84,36,Rejected
+897,2635,Car Loan,630099.02,19.42,60,Rejected
+898,2640,Personal Loan,604720.47,19.37,24,Active
+899,2641,Car Loan,155827.43,10.84,240,Approved
+900,2642,Car Loan,1388138.87,18.88,120,Closed
+901,2649,Personal Loan,1038769.08,6.16,180,Active
+902,2650,Personal Loan,1468550.61,8.86,24,Approved
+903,2652,Business Loan,1394040.55,13.3,240,Closed
+904,2654,Personal Loan,1071427.75,16.83,36,Approved
+905,2656,Business Loan,1383985.69,21.19,60,Approved
+906,2660,Business Loan,824884.9,18.56,36,Active
+907,2661,Car Loan,1106904.22,12.95,48,Rejected
+908,2670,Car Loan,1264933.14,12.13,12,Approved
+909,2672,Car Loan,1469563.81,16.09,24,Closed
+910,2673,Personal Loan,1204243.98,15.9,180,Approved
+911,2674,Business Loan,1111234.16,15.55,36,Rejected
+912,2676,Car Loan,1373268.82,6.38,36,Closed
+913,2681,Business Loan,1439025.09,9.96,84,Closed
+914,2682,Business Loan,1252715.48,6.39,12,Closed
+915,2684,Personal Loan,295061.49,19.26,12,Approved
+916,2687,Mortgage,1616679.83,21.54,120,Closed
+917,2688,Car Loan,618742.3,11.85,240,Approved
+918,2689,Business Loan,1572301.89,15.2,180,Active
+919,2693,Personal Loan,1528508.02,5.44,240,Rejected
+920,2698,Car Loan,1453983.96,15.1,36,Rejected
+921,2699,Car Loan,670582.64,19.25,48,Active
+922,2701,Car Loan,48434.21,18.5,36,Rejected
+923,2707,Business Loan,133673.98,12.18,12,Active
+924,2721,Mortgage,1882791.81,10.36,60,Active
+925,2722,Business Loan,1462165.69,20.14,36,Approved
+926,2723,Car Loan,1894438.62,12.83,12,Rejected
+927,2725,Business Loan,1227462.65,16.82,240,Approved
+928,2727,Business Loan,710157.37,16.59,12,Active
+929,2728,Personal Loan,856130.11,21.67,120,Active
+930,2731,Personal Loan,1928116.6,14.38,12,Closed
+931,2733,Business Loan,424729.52,10.54,120,Closed
+932,2734,Business Loan,1672505.15,15.79,84,Active
+933,2736,Personal Loan,1972587.24,17.52,48,Closed
+934,2738,Personal Loan,713358.53,19.0,180,Active
+935,2740,Personal Loan,1328236.38,21.02,84,Approved
+936,2743,Car Loan,1161831.4,10.9,60,Rejected
+937,2745,Business Loan,821200.37,19.49,36,Closed
+938,2749,Mortgage,1233601.07,9.33,120,Closed
+939,2753,Mortgage,667437.58,21.18,36,Active
+940,2758,Personal Loan,857407.73,16.59,12,Rejected
+941,2766,Business Loan,926850.78,5.35,48,Closed
+942,2769,Personal Loan,621197.39,8.32,12,Approved
+943,2770,Personal Loan,781154.4,16.97,180,Rejected
+944,2773,Business Loan,1146766.73,7.04,180,Approved
+945,2776,Mortgage,1013899.33,7.03,36,Approved
+946,2779,Personal Loan,1800175.85,7.05,12,Rejected
+947,2780,Car Loan,96824.57,18.74,60,Rejected
+948,2782,Personal Loan,222550.75,9.3,60,Closed
+949,2783,Car Loan,611011.03,9.83,24,Approved
+950,2785,Personal Loan,389070.16,11.88,24,Rejected
+951,2788,Business Loan,1867973.53,14.25,240,Closed
+952,2789,Personal Loan,869576.98,9.68,240,Active
+953,2791,Car Loan,1790152.18,20.35,120,Rejected
+954,2796,Mortgage,1303513.84,14.82,240,Rejected
+955,2801,Business Loan,1719435.1,13.04,240,Active
+956,2803,Mortgage,138903.25,14.87,12,Rejected
+957,2804,Car Loan,1294746.46,10.23,60,Approved
+958,2805,Car Loan,522888.59,9.89,84,Approved
+959,2809,Mortgage,1422241.19,10.38,60,Approved
+960,2813,Car Loan,1303489.28,16.66,36,Active
+961,2817,Personal Loan,1338217.56,21.24,12,Rejected
+962,2823,Car Loan,1461417.59,16.92,240,Active
+963,2828,Mortgage,1066991.71,18.1,60,Rejected
+964,2829,Personal Loan,1497610.79,19.44,84,Active
+965,2832,Car Loan,903929.26,16.69,48,Approved
+966,2834,Personal Loan,1241300.44,11.45,48,Approved
+967,2835,Business Loan,594782.73,15.76,240,Approved
+968,2838,Personal Loan,724853.17,20.34,120,Closed
+969,2849,Business Loan,565188.25,5.92,60,Approved
+970,2855,Personal Loan,13442.3,12.95,12,Rejected
+971,2856,Business Loan,650200.2,19.42,36,Approved
+972,2860,Mortgage,1752188.98,13.8,180,Closed
+973,2863,Business Loan,1805668.61,19.02,24,Rejected
+974,2866,Personal Loan,1020703.32,12.11,84,Approved
+975,2867,Business Loan,426493.53,8.27,180,Approved
+976,2873,Business Loan,1882451.48,9.89,240,Closed
+977,2877,Personal Loan,1225861.81,19.62,24,Approved
+978,2880,Business Loan,1829973.03,7.71,24,Closed
+979,2881,Business Loan,1930846.46,9.24,84,Active
+980,2885,Mortgage,1016023.55,14.67,240,Rejected
+981,2890,Business Loan,820430.85,20.46,180,Active
+982,2892,Car Loan,1955163.54,19.8,240,Closed
+983,2894,Car Loan,132677.06,19.51,60,Closed
+984,2895,Business Loan,1413219.24,13.12,84,Active
+985,2898,Personal Loan,636240.65,14.11,180,Active
+986,2900,Business Loan,563396.14,20.23,24,Rejected
+987,2905,Mortgage,1482940.05,6.82,240,Approved
+988,2907,Mortgage,643793.95,5.3,120,Active
+989,2910,Personal Loan,1283821.97,10.19,48,Rejected
+990,2911,Car Loan,127561.85,10.63,36,Rejected
+991,2914,Car Loan,952988.63,9.09,84,Rejected
+992,2916,Personal Loan,454994.68,6.0,240,Closed
+993,2922,Personal Loan,1391922.44,12.48,120,Approved
+994,2927,Business Loan,1982917.36,6.2,120,Closed
+995,2931,Business Loan,1958296.57,10.67,60,Closed
+996,2933,Business Loan,485346.58,21.67,180,Active
+997,2934,Business Loan,370142.28,5.94,24,Closed
+998,2937,Mortgage,1944565.18,15.47,12,Active
+999,2941,Mortgage,489670.41,6.05,48,Rejected
+1000,2942,Mortgage,292323.89,10.05,60,Rejected
+1001,2944,Car Loan,217486.31,8.58,36,Approved
+1002,2945,Mortgage,1338754.5,20.15,24,Closed
+1003,2947,Mortgage,1212113.0,15.38,48,Closed
+1004,2950,Business Loan,1963187.21,8.51,240,Rejected
+1005,2951,Mortgage,805858.3,10.67,12,Rejected
+1006,2952,Car Loan,1475661.77,17.76,180,Closed
+1007,2959,Mortgage,1217753.86,13.67,84,Rejected
+1008,2960,Mortgage,203815.55,8.98,36,Closed
+1009,2962,Personal Loan,1217593.96,11.72,24,Approved
+1010,2963,Mortgage,665928.66,9.48,24,Active
+1011,2964,Mortgage,1960143.69,8.22,240,Rejected
+1012,2969,Personal Loan,1743215.77,9.94,60,Rejected
+1013,2972,Car Loan,252255.58,20.93,120,Closed
+1014,2974,Business Loan,1168853.9,21.24,24,Active
+1015,2975,Car Loan,251188.46,20.66,48,Active
+1016,2976,Mortgage,1209783.59,10.7,120,Closed
+1017,2979,Mortgage,270321.23,14.73,60,Approved
+1018,2980,Mortgage,1882105.68,11.64,180,Approved
+1019,2986,Mortgage,948829.46,9.83,24,Closed
+1020,2989,Personal Loan,793924.2,8.53,84,Closed
+1021,2990,Personal Loan,1662554.26,5.65,180,Closed
+1022,2992,Mortgage,1478020.48,8.35,12,Rejected
+1023,2995,Personal Loan,1051606.23,18.36,84,Approved
+1024,2998,Business Loan,1690694.21,16.18,36,Rejected
+1025,3000,Personal Loan,764666.86,20.4,12,Approved
+1026,3002,Car Loan,287273.03,12.31,180,Rejected
+1027,3008,Car Loan,640804.16,17.58,24,Active
+1028,3010,Personal Loan,1220195.71,14.96,48,Closed
+1029,3013,Personal Loan,509217.72,13.67,12,Approved
+1030,3014,Business Loan,487025.7,6.75,180,Active
+1031,3018,Personal Loan,14767.25,8.83,180,Active
+1032,3021,Mortgage,22806.7,14.06,48,Approved
+1033,3022,Personal Loan,228742.15,20.8,24,Active
+1034,3023,Mortgage,97606.7,19.89,48,Approved
+1035,3024,Mortgage,1855814.2,12.33,12,Rejected
+1036,3029,Personal Loan,957861.46,15.87,36,Rejected
+1037,3039,Business Loan,157834.51,9.17,12,Closed
+1038,3040,Mortgage,808383.84,21.8,12,Rejected
+1039,3043,Mortgage,1796731.19,16.55,240,Closed
+1040,3045,Business Loan,178206.57,16.84,120,Active
+1041,3047,Mortgage,216841.73,13.64,36,Closed
+1042,3048,Mortgage,1790607.25,8.75,60,Rejected
+1043,3058,Mortgage,1917517.34,17.77,84,Rejected
+1044,3059,Mortgage,1267301.75,10.12,60,Rejected
+1045,3062,Business Loan,879685.73,8.92,24,Active
+1046,3070,Business Loan,1135707.76,5.12,48,Active
+1047,3072,Mortgage,1334872.96,18.98,84,Approved
+1048,3074,Car Loan,1285610.29,20.99,120,Approved
+1049,3075,Business Loan,1334083.31,5.63,84,Rejected
+1050,3079,Car Loan,1238711.44,19.03,240,Rejected
+1051,3081,Mortgage,1112455.52,9.65,12,Rejected
+1052,3087,Mortgage,1864789.35,21.84,180,Active
+1053,3092,Business Loan,1163222.45,12.78,12,Closed
+1054,3094,Business Loan,1283526.26,15.45,84,Closed
+1055,3095,Car Loan,1240041.62,11.63,84,Active
+1056,3099,Car Loan,1752460.01,21.34,36,Active
+1057,3101,Car Loan,418953.32,14.13,60,Rejected
+1058,3103,Business Loan,1604494.89,9.0,120,Closed
+1059,3106,Mortgage,960712.31,7.06,240,Approved
+1060,3107,Mortgage,1713479.38,10.48,48,Closed
+1061,3108,Business Loan,749673.54,11.54,24,Closed
+1062,3109,Business Loan,397040.39,11.89,48,Rejected
+1063,3110,Personal Loan,860221.08,17.87,84,Rejected
+1064,3111,Mortgage,1182466.7,10.49,36,Rejected
+1065,3114,Car Loan,1178984.51,8.35,48,Approved
+1066,3128,Business Loan,1823689.46,9.81,48,Active
+1067,3129,Mortgage,1145905.69,19.94,180,Approved
+1068,3131,Mortgage,1661856.19,10.18,48,Approved
+1069,3133,Personal Loan,1152326.48,10.0,24,Active
+1070,3134,Business Loan,594731.64,13.93,240,Approved
+1071,3142,Mortgage,139057.52,20.16,60,Active
+1072,3144,Car Loan,374909.56,21.43,180,Rejected
+1073,3146,Personal Loan,1741708.03,14.49,60,Closed
+1074,3147,Personal Loan,1577418.46,19.5,120,Approved
+1075,3148,Personal Loan,1647418.88,18.12,12,Rejected
+1076,3151,Business Loan,1000164.27,6.05,60,Approved
+1077,3154,Business Loan,1301296.0,14.57,12,Closed
+1078,3155,Personal Loan,1653984.82,12.97,24,Rejected
+1079,3158,Car Loan,1339760.44,17.96,36,Active
+1080,3167,Mortgage,1361055.9,13.92,36,Active
+1081,3169,Business Loan,355312.74,16.37,24,Rejected
+1082,3177,Personal Loan,490031.19,12.53,12,Active
+1083,3188,Business Loan,1505853.07,15.0,60,Active
+1084,3191,Mortgage,328411.32,12.56,180,Approved
+1085,3192,Mortgage,1080473.74,7.41,36,Approved
+1086,3195,Car Loan,1885283.83,13.78,240,Rejected
+1087,3198,Business Loan,408554.56,18.56,120,Active
+1088,3200,Mortgage,1666175.54,13.85,60,Active
+1089,3203,Car Loan,828324.99,6.54,240,Approved
+1090,3207,Business Loan,1609174.84,20.3,24,Active
+1091,3208,Business Loan,423322.44,7.06,12,Rejected
+1092,3215,Business Loan,1095271.18,11.26,180,Approved
+1093,3216,Personal Loan,1682215.78,10.25,48,Closed
+1094,3222,Personal Loan,1653143.15,11.97,12,Approved
+1095,3223,Business Loan,859641.28,17.07,84,Closed
+1096,3224,Mortgage,1030337.92,6.22,12,Closed
+1097,3227,Car Loan,1365890.96,9.16,36,Approved
+1098,3230,Business Loan,191713.97,16.28,60,Active
+1099,3231,Personal Loan,859251.13,8.22,180,Approved
+1100,3232,Car Loan,1121952.92,20.89,12,Active
+1101,3235,Business Loan,335239.52,7.18,12,Active
+1102,3236,Car Loan,186272.11,11.49,180,Approved
+1103,3241,Personal Loan,841245.55,12.77,180,Active
+1104,3244,Personal Loan,1896904.82,9.51,180,Closed
+1105,3249,Business Loan,65387.74,21.43,36,Active
+1106,3250,Mortgage,94802.32,16.17,12,Closed
+1107,3254,Business Loan,519125.41,9.85,240,Closed
+1108,3256,Personal Loan,1926600.43,17.38,12,Active
+1109,3258,Mortgage,115788.36,13.79,120,Active
+1110,3260,Personal Loan,751915.2,20.78,36,Closed
+1111,3261,Business Loan,982034.6,8.58,48,Closed
+1112,3262,Personal Loan,1034859.23,21.72,48,Approved
+1113,3264,Mortgage,1542750.18,10.32,120,Closed
+1114,3265,Car Loan,1532556.21,16.0,240,Rejected
+1115,3266,Personal Loan,950636.3,18.81,84,Closed
+1116,3267,Mortgage,269367.43,11.54,36,Approved
+1117,3270,Mortgage,1547296.08,8.04,120,Approved
+1118,3271,Business Loan,1158827.29,18.77,180,Rejected
+1119,3272,Personal Loan,1845418.53,10.86,36,Active
+1120,3273,Car Loan,1948285.24,6.72,84,Approved
+1121,3276,Personal Loan,289792.19,19.26,180,Approved
+1122,3277,Business Loan,441315.35,17.96,12,Active
+1123,3279,Car Loan,141513.45,16.76,240,Rejected
+1124,3281,Business Loan,1004757.39,19.58,120,Closed
+1125,3282,Car Loan,483080.93,21.86,24,Active
+1126,3284,Car Loan,1385885.86,8.87,84,Active
+1127,3295,Car Loan,557872.09,14.85,84,Closed
+1128,3299,Mortgage,379812.47,5.34,36,Closed
+1129,3305,Business Loan,1358918.47,9.58,48,Rejected
+1130,3309,Car Loan,504775.04,7.67,12,Active
+1131,3311,Car Loan,332185.07,18.99,12,Active
+1132,3318,Business Loan,151997.68,10.24,180,Active
+1133,3319,Business Loan,1360481.51,20.89,12,Approved
+1134,3320,Mortgage,799897.08,10.79,240,Rejected
+1135,3328,Business Loan,1106972.09,16.02,120,Active
+1136,3330,Business Loan,226255.57,9.68,12,Rejected
+1137,3331,Car Loan,561645.75,21.56,36,Closed
+1138,3337,Business Loan,1410926.71,15.28,180,Approved
+1139,3338,Business Loan,647615.72,16.39,84,Rejected
+1140,3339,Business Loan,243078.36,16.41,60,Rejected
+1141,3344,Business Loan,20706.25,6.62,24,Active
+1142,3345,Business Loan,800980.97,20.59,84,Closed
+1143,3346,Car Loan,656290.88,16.79,12,Closed
+1144,3347,Personal Loan,879298.39,18.52,84,Active
+1145,3348,Personal Loan,38607.02,16.37,24,Rejected
+1146,3349,Business Loan,434669.2,12.07,36,Active
+1147,3350,Personal Loan,1202894.86,13.27,36,Closed
+1148,3351,Mortgage,182819.29,5.67,240,Rejected
+1149,3352,Car Loan,1173734.3,6.23,180,Active
+1150,3353,Mortgage,1715320.31,6.96,60,Approved
+1151,3355,Car Loan,1784821.49,10.11,48,Active
+1152,3356,Mortgage,1180096.27,9.79,60,Approved
+1153,3358,Business Loan,822561.83,15.7,36,Rejected
+1154,3361,Personal Loan,1797253.53,11.95,240,Rejected
+1155,3362,Business Loan,1875090.97,12.44,24,Approved
+1156,3366,Mortgage,425788.16,21.89,84,Approved
+1157,3374,Car Loan,425759.13,14.11,240,Approved
+1158,3381,Car Loan,639039.35,15.05,48,Closed
+1159,3384,Mortgage,576379.54,15.11,180,Closed
+1160,3385,Personal Loan,66543.55,18.44,48,Active
+1161,3388,Personal Loan,50157.8,13.27,60,Closed
+1162,3389,Personal Loan,456300.6,8.23,36,Active
+1163,3390,Car Loan,270152.28,19.0,240,Approved
+1164,3394,Personal Loan,1971990.52,17.46,24,Closed
+1165,3397,Mortgage,47051.67,20.62,120,Approved
+1166,3401,Personal Loan,666940.92,7.72,120,Rejected
+1167,3402,Personal Loan,1608860.34,20.65,84,Closed
+1168,3412,Personal Loan,1767769.43,17.7,180,Active
+1169,3415,Mortgage,424290.17,9.7,60,Closed
+1170,3417,Car Loan,18979.32,20.29,180,Approved
+1171,3420,Business Loan,1154073.26,13.25,24,Active
+1172,3427,Personal Loan,935864.48,9.4,48,Closed
+1173,3429,Mortgage,1286713.29,18.05,180,Rejected
+1174,3430,Car Loan,1991946.24,16.44,120,Approved
+1175,3434,Mortgage,1168511.4,6.53,240,Approved
+1176,3435,Personal Loan,815432.26,19.48,12,Rejected
+1177,3436,Personal Loan,1961356.18,18.06,180,Active
+1178,3441,Car Loan,329654.89,20.4,24,Active
+1179,3444,Car Loan,228887.25,14.27,120,Approved
+1180,3445,Business Loan,230497.36,19.37,120,Rejected
+1181,3446,Mortgage,1558746.84,7.88,180,Closed
+1182,3448,Personal Loan,1538723.68,18.0,36,Active
+1183,3451,Mortgage,72691.14,14.0,240,Approved
+1184,3461,Personal Loan,536807.32,21.3,240,Rejected
+1185,3463,Personal Loan,1475824.97,20.49,48,Active
+1186,3464,Business Loan,603610.8,21.09,120,Active
+1187,3470,Mortgage,246552.36,9.38,120,Approved
+1188,3471,Personal Loan,493038.36,10.85,180,Active
+1189,3474,Mortgage,238246.57,20.05,60,Approved
+1190,3475,Car Loan,1202100.83,7.61,36,Closed
+1191,3477,Car Loan,1749562.41,17.17,84,Rejected
+1192,3478,Mortgage,593699.51,16.67,36,Approved
+1193,3480,Car Loan,1725011.36,14.52,12,Rejected
+1194,3482,Car Loan,383332.93,21.04,48,Approved
+1195,3483,Business Loan,802791.16,12.51,180,Closed
+1196,3485,Mortgage,1170454.34,9.02,24,Rejected
+1197,3489,Mortgage,78612.74,9.02,48,Closed
+1198,3490,Business Loan,318911.42,7.59,36,Approved
+1199,3498,Personal Loan,1141353.18,16.64,240,Rejected
+1200,3499,Mortgage,499556.03,9.3,12,Rejected
+1201,3500,Personal Loan,1450094.04,10.35,12,Rejected
+1202,3517,Mortgage,992542.99,6.11,48,Approved
+1203,3518,Car Loan,595975.69,11.73,36,Active
+1204,3521,Business Loan,233864.04,18.74,12,Rejected
+1205,3526,Car Loan,144323.09,16.92,36,Active
+1206,3531,Mortgage,232461.02,12.51,84,Rejected
+1207,3532,Business Loan,660946.56,16.15,84,Approved
+1208,3533,Business Loan,1275448.48,20.76,180,Approved
+1209,3535,Mortgage,1810952.27,11.95,84,Approved
+1210,3538,Business Loan,1839671.46,18.58,48,Active
+1211,3540,Personal Loan,405766.99,18.38,84,Active
+1212,3545,Business Loan,1412699.49,19.87,240,Approved
+1213,3546,Mortgage,1505903.49,6.02,240,Rejected
+1214,3549,Car Loan,418637.76,20.24,180,Closed
+1215,3553,Personal Loan,1377586.32,11.18,60,Closed
+1216,3554,Mortgage,1682956.01,19.34,180,Active
+1217,3555,Mortgage,368496.9,18.09,36,Approved
+1218,3556,Business Loan,1248511.38,21.03,180,Rejected
+1219,3558,Business Loan,1733225.26,20.54,240,Closed
+1220,3562,Personal Loan,1446749.91,18.5,12,Closed
+1221,3566,Mortgage,131469.84,14.13,12,Approved
+1222,3567,Business Loan,1261590.94,17.43,120,Active
+1223,3568,Car Loan,1483323.21,16.75,60,Active
+1224,3569,Car Loan,298175.85,17.14,48,Closed
+1225,3573,Car Loan,865984.17,17.11,48,Rejected
+1226,3578,Car Loan,681354.23,14.31,24,Approved
+1227,3579,Personal Loan,579745.57,10.07,24,Closed
+1228,3580,Mortgage,416526.13,9.22,36,Closed
+1229,3582,Personal Loan,1018810.71,13.52,120,Rejected
+1230,3595,Personal Loan,373044.83,16.86,180,Closed
+1231,3596,Car Loan,348315.37,16.69,240,Active
+1232,3599,Business Loan,1380828.43,13.17,240,Active
+1233,3602,Car Loan,1820450.4,6.89,180,Rejected
+1234,3603,Business Loan,695621.19,5.61,36,Active
+1235,3605,Mortgage,324497.81,11.12,36,Active
+1236,3611,Business Loan,732419.5,21.35,120,Active
+1237,3613,Business Loan,584966.69,10.1,12,Closed
+1238,3615,Personal Loan,538160.54,14.46,180,Approved
+1239,3619,Car Loan,1505736.48,13.52,240,Approved
+1240,3620,Car Loan,1947678.98,14.25,24,Rejected
+1241,3622,Personal Loan,1822765.99,6.25,120,Closed
+1242,3624,Car Loan,966932.64,12.2,48,Rejected
+1243,3625,Personal Loan,30309.61,18.16,36,Rejected
+1244,3633,Business Loan,1899378.28,11.0,36,Active
+1245,3635,Mortgage,854737.97,11.98,12,Rejected
+1246,3640,Personal Loan,1652065.03,12.56,36,Active
+1247,3641,Mortgage,328185.56,14.46,48,Rejected
+1248,3642,Mortgage,1157853.4,19.1,180,Approved
+1249,3643,Car Loan,1532375.61,6.09,12,Closed
+1250,3644,Mortgage,1710363.27,19.2,180,Active
+1251,3645,Business Loan,137492.55,5.43,84,Closed
+1252,3647,Business Loan,1562718.57,19.13,48,Closed
+1253,3653,Mortgage,1497027.5,16.2,60,Approved
+1254,3654,Mortgage,53835.29,6.81,120,Active
+1255,3658,Mortgage,1454484.98,17.58,24,Approved
+1256,3659,Personal Loan,1229926.47,17.31,36,Approved
+1257,3660,Mortgage,651229.8,13.29,24,Active
+1258,3668,Mortgage,682918.24,15.14,240,Approved
+1259,3669,Car Loan,1455672.94,11.03,84,Rejected
+1260,3673,Business Loan,1070339.59,21.58,180,Rejected
+1261,3675,Personal Loan,602619.59,16.16,24,Rejected
+1262,3677,Car Loan,1601516.26,7.88,24,Approved
+1263,3678,Business Loan,249758.28,13.02,180,Approved
+1264,3679,Personal Loan,173551.15,9.4,120,Closed
+1265,3681,Mortgage,301828.08,7.06,60,Approved
+1266,3685,Mortgage,1277209.98,7.71,180,Approved
+1267,3687,Car Loan,1158886.42,19.44,36,Approved
+1268,3697,Mortgage,590118.18,10.79,180,Rejected
+1269,3699,Car Loan,367801.74,11.78,84,Approved
+1270,3703,Business Loan,1539876.04,14.54,240,Closed
+1271,3706,Personal Loan,502209.06,13.87,84,Active
+1272,3708,Business Loan,1189060.15,8.12,12,Closed
+1273,3712,Personal Loan,1869792.76,21.49,48,Closed
+1274,3714,Business Loan,497987.09,6.03,180,Rejected
+1275,3716,Personal Loan,1108020.25,16.02,36,Approved
+1276,3721,Mortgage,1389501.37,14.94,60,Closed
+1277,3725,Personal Loan,1448313.64,16.79,120,Approved
+1278,3729,Mortgage,167169.27,18.33,12,Approved
+1279,3732,Mortgage,44319.27,7.64,60,Closed
+1280,3735,Personal Loan,899911.24,17.84,12,Rejected
+1281,3740,Personal Loan,1619752.24,18.12,120,Rejected
+1282,3744,Business Loan,356426.35,21.84,60,Active
+1283,3752,Mortgage,1641272.4,8.15,84,Closed
+1284,3758,Car Loan,355713.88,5.35,60,Closed
+1285,3762,Personal Loan,624617.65,21.16,180,Rejected
+1286,3765,Car Loan,150895.73,6.86,12,Closed
+1287,3767,Business Loan,630581.38,14.23,60,Approved
+1288,3769,Mortgage,1433311.57,18.52,48,Active
+1289,3770,Mortgage,681717.89,15.61,60,Approved
+1290,3772,Business Loan,1156439.76,13.55,180,Closed
+1291,3773,Business Loan,1564063.69,10.19,180,Rejected
+1292,3777,Business Loan,1018935.45,12.09,120,Closed
+1293,3780,Mortgage,842714.61,8.42,240,Rejected
+1294,3781,Mortgage,765478.0,20.58,240,Approved
+1295,3788,Car Loan,1656903.36,8.53,48,Rejected
+1296,3790,Mortgage,955521.09,12.48,24,Rejected
+1297,3793,Business Loan,1912443.07,12.51,60,Approved
+1298,3796,Personal Loan,1812313.48,12.07,240,Closed
+1299,3797,Business Loan,182995.9,10.91,240,Rejected
+1300,3799,Car Loan,1394397.63,18.98,12,Approved
+1301,3803,Car Loan,1211869.69,19.84,240,Closed
+1302,3806,Business Loan,926667.26,8.11,84,Approved
+1303,3810,Personal Loan,772369.7,19.03,84,Active
+1304,3811,Business Loan,1707706.97,21.71,120,Closed
+1305,3812,Personal Loan,1257469.69,13.08,36,Approved
+1306,3814,Personal Loan,1290156.35,5.33,60,Closed
+1307,3816,Mortgage,1566581.45,10.68,180,Active
+1308,3818,Business Loan,1393916.55,6.67,12,Closed
+1309,3819,Mortgage,255398.08,12.01,12,Approved
+1310,3820,Business Loan,160370.69,8.77,60,Rejected
+1311,3822,Personal Loan,1991018.36,9.66,48,Closed
+1312,3833,Mortgage,554516.64,11.32,240,Rejected
+1313,3835,Personal Loan,1940411.46,22.0,60,Active
+1314,3836,Business Loan,1787641.25,15.54,12,Active
+1315,3837,Personal Loan,535093.71,11.58,24,Rejected
+1316,3842,Personal Loan,1976968.41,20.54,12,Rejected
+1317,3847,Business Loan,1108484.68,7.45,180,Rejected
+1318,3848,Car Loan,910579.28,19.82,240,Rejected
+1319,3849,Personal Loan,422609.65,15.75,120,Approved
+1320,3850,Personal Loan,150350.72,9.75,36,Rejected
+1321,3851,Car Loan,865237.34,12.72,60,Rejected
+1322,3857,Business Loan,1849306.45,7.25,48,Active
+1323,3858,Car Loan,1987779.14,6.79,180,Approved
+1324,3868,Mortgage,1702819.78,5.97,240,Approved
+1325,3873,Mortgage,185837.82,11.92,36,Rejected
+1326,3876,Car Loan,114512.29,19.21,240,Active
+1327,3879,Car Loan,928666.1,13.44,12,Rejected
+1328,3885,Mortgage,389656.47,14.49,36,Active
+1329,3890,Personal Loan,1354873.83,14.41,48,Rejected
+1330,3891,Personal Loan,177241.27,19.53,84,Active
+1331,3893,Personal Loan,104448.34,19.8,120,Approved
+1332,3903,Mortgage,1244436.58,7.55,84,Approved
+1333,3910,Mortgage,1273960.31,9.62,120,Approved
+1334,3914,Business Loan,43652.98,19.77,84,Approved
+1335,3918,Mortgage,1880083.58,15.86,12,Approved
+1336,3920,Business Loan,583629.87,21.4,48,Approved
+1337,3922,Personal Loan,970956.07,21.04,120,Approved
+1338,3924,Car Loan,1450509.4,21.94,240,Closed
+1339,3930,Business Loan,487595.39,21.96,120,Approved
+1340,3931,Mortgage,403734.71,13.26,84,Closed
+1341,3935,Car Loan,1173513.53,16.69,240,Approved
+1342,3938,Car Loan,842837.16,7.81,120,Closed
+1343,3939,Car Loan,163955.36,20.99,84,Approved
+1344,3940,Mortgage,892581.6,18.64,240,Closed
+1345,3944,Mortgage,1397890.52,14.19,24,Active
+1346,3946,Car Loan,1293625.37,7.44,36,Closed
+1347,3949,Business Loan,1735667.67,9.52,84,Approved
+1348,3951,Personal Loan,780900.47,20.01,180,Active
+1349,3952,Personal Loan,520372.7,12.9,60,Active
+1350,3954,Business Loan,586774.05,8.57,24,Rejected
+1351,3955,Car Loan,1747893.65,18.49,120,Rejected
+1352,3956,Business Loan,1189293.65,15.83,24,Closed
+1353,3957,Business Loan,1599688.55,10.31,180,Rejected
+1354,3959,Car Loan,1776092.09,19.1,240,Approved
+1355,3961,Mortgage,1323921.69,19.02,24,Closed
+1356,3963,Mortgage,87905.89,11.21,48,Active
+1357,3964,Personal Loan,1395103.32,7.27,120,Rejected
+1358,3965,Mortgage,720632.44,9.4,120,Approved
+1359,3966,Personal Loan,27087.32,9.4,12,Approved
+1360,3968,Personal Loan,1544647.98,6.59,36,Approved
+1361,3971,Mortgage,1269385.33,19.49,12,Active
+1362,3973,Car Loan,1375269.01,6.37,60,Rejected
+1363,3975,Personal Loan,1818517.68,21.37,12,Active
+1364,3976,Mortgage,1307437.85,20.7,24,Active
+1365,3979,Mortgage,459848.21,10.74,84,Approved
+1366,3981,Car Loan,1654295.95,17.72,84,Active
+1367,3983,Car Loan,205119.25,16.24,84,Closed
+1368,3985,Mortgage,795974.3,18.87,12,Approved
+1369,3987,Business Loan,1078308.71,18.97,84,Closed
+1370,3988,Business Loan,447394.65,14.27,240,Rejected
+1371,3994,Personal Loan,1545235.76,17.8,36,Approved
+1372,3995,Car Loan,1246356.9,9.21,48,Closed
+1373,3996,Personal Loan,324524.7,6.19,120,Closed
+1374,4005,Business Loan,1918855.39,12.77,84,Active
+1375,4007,Mortgage,1081846.11,16.85,180,Closed
+1376,4009,Car Loan,1350986.51,18.73,36,Rejected
+1377,4011,Personal Loan,559727.71,6.39,60,Approved
+1378,4014,Car Loan,1415528.99,17.06,60,Approved
+1379,4015,Personal Loan,459359.36,19.63,120,Approved
+1380,4017,Personal Loan,1277301.81,21.38,240,Active
+1381,4018,Personal Loan,579166.1,9.92,84,Closed
+1382,4019,Mortgage,471255.39,20.2,48,Rejected
+1383,4031,Car Loan,241555.52,10.08,180,Rejected
+1384,4032,Business Loan,1166188.55,8.67,24,Active
+1385,4037,Mortgage,1350598.93,13.24,24,Active
+1386,4041,Car Loan,112759.24,21.52,60,Approved
+1387,4043,Personal Loan,873237.73,16.83,12,Active
+1388,4044,Personal Loan,1940044.23,14.83,60,Active
+1389,4046,Car Loan,206152.83,17.62,48,Active
+1390,4056,Mortgage,1622358.98,12.74,36,Approved
+1391,4057,Mortgage,665483.36,8.07,120,Rejected
+1392,4061,Mortgage,57429.0,5.11,120,Approved
+1393,4064,Personal Loan,1150050.57,21.42,180,Closed
+1394,4066,Business Loan,1404696.5,16.53,12,Approved
+1395,4067,Personal Loan,826281.66,10.66,120,Rejected
+1396,4074,Mortgage,1226746.72,7.41,180,Approved
+1397,4075,Business Loan,742554.41,21.32,12,Rejected
+1398,4078,Mortgage,1080248.9,16.45,60,Active
+1399,4080,Mortgage,1627926.74,16.92,180,Closed
+1400,4081,Business Loan,1519370.71,19.2,180,Rejected
+1401,4082,Mortgage,1321351.69,13.33,240,Active
+1402,4083,Car Loan,531652.72,15.09,60,Rejected
+1403,4086,Business Loan,1094690.29,6.8,48,Closed
+1404,4089,Car Loan,1062251.63,14.02,48,Rejected
+1405,4091,Mortgage,1454346.31,20.66,48,Closed
+1406,4098,Business Loan,712353.83,16.25,84,Approved
+1407,4103,Business Loan,994745.21,16.93,36,Approved
+1408,4106,Business Loan,1774147.65,11.1,48,Closed
+1409,4110,Business Loan,817596.81,16.83,48,Approved
+1410,4112,Personal Loan,904836.34,9.96,180,Approved
+1411,4113,Business Loan,385838.04,20.9,120,Rejected
+1412,4114,Personal Loan,779620.43,10.59,12,Rejected
+1413,4115,Personal Loan,1351348.32,10.67,36,Closed
+1414,4117,Personal Loan,1961438.95,12.11,240,Closed
+1415,4119,Personal Loan,1701178.54,12.08,240,Rejected
+1416,4120,Business Loan,951043.71,6.26,48,Closed
+1417,4121,Business Loan,1172691.24,9.35,84,Rejected
+1418,4122,Business Loan,1447654.07,19.97,120,Closed
+1419,4125,Business Loan,1959358.77,10.64,84,Closed
+1420,4131,Personal Loan,1483527.51,12.78,12,Approved
+1421,4132,Car Loan,1034896.9,15.57,180,Active
+1422,4135,Personal Loan,1935048.72,14.11,240,Approved
+1423,4138,Mortgage,1180664.08,6.86,84,Approved
+1424,4140,Business Loan,1693844.46,20.31,120,Closed
+1425,4145,Personal Loan,1397530.09,10.31,240,Closed
+1426,4146,Car Loan,1411980.03,10.74,12,Active
+1427,4152,Mortgage,169209.85,19.73,12,Active
+1428,4154,Mortgage,1919553.9,10.63,24,Closed
+1429,4155,Car Loan,1799350.14,11.11,120,Rejected
+1430,4156,Business Loan,1635792.03,11.24,12,Closed
+1431,4157,Business Loan,248816.82,13.45,24,Approved
+1432,4160,Personal Loan,1514216.44,17.92,36,Approved
+1433,4162,Mortgage,1187264.92,16.3,12,Approved
+1434,4163,Personal Loan,1983647.65,5.45,180,Approved
+1435,4166,Mortgage,521296.4,21.34,36,Approved
+1436,4168,Mortgage,1116803.37,7.42,60,Approved
+1437,4170,Business Loan,24291.4,6.41,240,Active
+1438,4173,Car Loan,1651082.84,15.24,120,Rejected
+1439,4179,Car Loan,496186.68,11.46,180,Closed
+1440,4183,Business Loan,959712.38,15.8,60,Active
+1441,4186,Business Loan,1557944.88,12.58,36,Approved
+1442,4191,Car Loan,1862751.65,15.08,48,Rejected
+1443,4193,Car Loan,1899976.05,14.32,12,Closed
+1444,4203,Business Loan,132049.92,6.0,120,Closed
+1445,4205,Personal Loan,1762467.71,12.07,12,Approved
+1446,4209,Personal Loan,112890.65,17.51,60,Active
+1447,4212,Car Loan,105353.84,6.21,120,Rejected
+1448,4214,Car Loan,771807.09,20.62,24,Closed
+1449,4215,Business Loan,699220.71,21.72,240,Approved
+1450,4216,Business Loan,133158.81,6.06,12,Approved
+1451,4221,Personal Loan,355604.2,7.28,180,Closed
+1452,4225,Personal Loan,147772.5,7.79,84,Rejected
+1453,4230,Mortgage,1668320.68,9.93,36,Closed
+1454,4231,Business Loan,1843798.81,12.59,24,Active
+1455,4233,Mortgage,1655290.76,6.71,12,Active
+1456,4241,Business Loan,984066.83,14.58,36,Rejected
+1457,4242,Personal Loan,1868868.16,16.8,48,Active
+1458,4243,Personal Loan,974909.23,15.2,48,Approved
+1459,4244,Mortgage,704780.23,19.65,180,Closed
+1460,4245,Mortgage,1904709.51,16.38,180,Active
+1461,4251,Business Loan,1524869.86,6.88,36,Rejected
+1462,4253,Personal Loan,833956.64,18.37,180,Active
+1463,4255,Personal Loan,1786305.77,8.19,60,Closed
+1464,4260,Car Loan,1444138.17,17.44,60,Active
+1465,4273,Mortgage,1915263.5,13.77,120,Active
+1466,4275,Mortgage,1949321.78,18.04,84,Rejected
+1467,4276,Business Loan,1520770.33,19.42,84,Rejected
+1468,4279,Personal Loan,307377.06,9.52,240,Rejected
+1469,4280,Personal Loan,1348873.41,5.71,60,Closed
+1470,4281,Business Loan,365457.61,17.34,12,Closed
+1471,4284,Mortgage,1053797.76,9.21,12,Closed
+1472,4287,Mortgage,1990890.75,7.78,240,Closed
+1473,4291,Car Loan,412362.73,20.55,180,Active
+1474,4293,Mortgage,1475033.48,11.86,36,Approved
+1475,4294,Mortgage,1623102.22,20.42,12,Rejected
+1476,4298,Personal Loan,1246945.3,5.55,180,Approved
+1477,4302,Car Loan,415159.03,12.19,36,Approved
+1478,4305,Personal Loan,645709.1,11.19,12,Closed
+1479,4307,Mortgage,1688018.96,5.09,60,Approved
+1480,4310,Personal Loan,1501363.8,16.99,60,Active
+1481,4311,Personal Loan,887216.71,8.81,24,Active
+1482,4313,Car Loan,1764793.39,10.5,84,Rejected
+1483,4316,Business Loan,587931.33,11.86,24,Rejected
+1484,4320,Personal Loan,49987.63,6.01,36,Closed
+1485,4322,Personal Loan,1892741.31,17.96,84,Active
+1486,4325,Car Loan,1217663.42,21.18,120,Approved
+1487,4328,Personal Loan,1609621.15,19.85,84,Active
+1488,4332,Personal Loan,986824.78,5.8,120,Rejected
+1489,4333,Business Loan,1715523.69,14.81,36,Approved
+1490,4336,Mortgage,830280.56,6.41,60,Rejected
+1491,4337,Mortgage,124790.91,12.61,48,Active
+1492,4339,Mortgage,1667025.08,16.09,240,Closed
+1493,4345,Car Loan,1121280.0,5.2,84,Closed
+1494,4348,Car Loan,674915.71,17.05,36,Closed
+1495,4350,Car Loan,305361.64,20.68,48,Closed
+1496,4351,Mortgage,336090.1,11.43,12,Rejected
+1497,4352,Personal Loan,1263534.89,9.56,36,Active
+1498,4354,Car Loan,1083287.56,8.45,36,Active
+1499,4362,Mortgage,179700.9,12.07,24,Active
+1500,4370,Car Loan,909365.7,18.12,24,Closed
+1501,4377,Personal Loan,345597.05,5.48,60,Active
+1502,4379,Car Loan,261581.66,18.17,180,Rejected
+1503,4381,Personal Loan,1072662.15,19.42,12,Approved
+1504,4386,Personal Loan,459279.4,13.19,48,Approved
+1505,4387,Mortgage,550947.53,15.27,84,Closed
+1506,4390,Mortgage,13694.75,5.34,60,Closed
+1507,4395,Business Loan,762898.31,13.76,12,Active
+1508,4398,Personal Loan,657020.59,17.83,48,Closed
+1509,4402,Mortgage,59366.67,10.1,120,Approved
+1510,4404,Mortgage,1046929.14,17.76,240,Approved
+1511,4405,Mortgage,1741921.58,17.46,180,Closed
+1512,4410,Personal Loan,1333295.06,18.07,12,Rejected
+1513,4411,Personal Loan,1737222.31,5.57,120,Approved
+1514,4412,Personal Loan,1320628.77,18.66,180,Closed
+1515,4414,Business Loan,962258.82,14.09,48,Active
+1516,4416,Mortgage,1107492.61,17.86,36,Closed
+1517,4418,Car Loan,180704.16,6.81,120,Approved
+1518,4420,Business Loan,1753101.5,18.03,84,Rejected
+1519,4423,Personal Loan,801962.72,10.8,240,Active
+1520,4427,Car Loan,388641.02,14.64,12,Rejected
+1521,4431,Personal Loan,1527882.8,16.68,12,Active
+1522,4433,Business Loan,1143748.68,15.35,60,Approved
+1523,4434,Mortgage,788143.14,10.38,60,Approved
+1524,4435,Mortgage,1131836.28,12.34,60,Rejected
+1525,4436,Personal Loan,1291028.8,15.92,84,Active
+1526,4437,Business Loan,1848226.6,16.03,12,Rejected
+1527,4438,Mortgage,407745.96,5.55,180,Rejected
+1528,4439,Business Loan,987835.02,15.95,240,Rejected
+1529,4446,Business Loan,406287.96,5.93,36,Closed
+1530,4448,Mortgage,619353.41,12.27,12,Closed
+1531,4449,Mortgage,1713049.77,7.92,36,Rejected
+1532,4450,Mortgage,1539099.97,12.77,48,Approved
+1533,4452,Mortgage,755237.71,19.66,24,Rejected
+1534,4457,Business Loan,732720.17,18.2,24,Closed
+1535,4458,Business Loan,1580516.88,14.6,12,Rejected
+1536,4460,Business Loan,1956521.03,20.36,60,Active
+1537,4461,Mortgage,1719041.25,11.66,48,Closed
+1538,4463,Business Loan,169096.1,19.24,24,Approved
+1539,4464,Business Loan,1732849.97,12.15,120,Active
+1540,4474,Mortgage,1806255.41,18.55,48,Active
+1541,4478,Car Loan,120427.32,11.59,36,Rejected
+1542,4479,Mortgage,438817.88,6.02,60,Rejected
+1543,4484,Mortgage,861154.28,17.57,240,Rejected
+1544,4486,Car Loan,84862.37,18.02,180,Rejected
+1545,4487,Personal Loan,1701770.44,13.11,84,Rejected
+1546,4489,Car Loan,1610383.47,5.64,180,Closed
+1547,4493,Mortgage,1247727.45,12.59,120,Rejected
+1548,4494,Business Loan,1690238.7,11.31,60,Active
+1549,4495,Car Loan,23954.17,10.32,240,Closed
+1550,4497,Mortgage,1834290.94,10.41,84,Active
+1551,4499,Business Loan,65894.72,12.89,36,Approved
+1552,4503,Personal Loan,1194050.64,11.77,84,Rejected
+1553,4504,Business Loan,249598.71,11.04,84,Active
+1554,4506,Car Loan,1692500.43,6.7,84,Active
+1555,4508,Car Loan,1748959.64,10.82,48,Active
+1556,4509,Personal Loan,1365915.49,6.13,120,Active
+1557,4510,Business Loan,1314424.43,18.4,48,Active
+1558,4511,Personal Loan,1920323.95,11.2,60,Rejected
+1559,4512,Car Loan,1983429.14,12.6,12,Active
+1560,4518,Personal Loan,1929111.61,7.26,48,Closed
+1561,4521,Business Loan,736177.75,7.55,180,Rejected
+1562,4524,Personal Loan,89406.62,6.56,84,Active
+1563,4525,Business Loan,1299806.16,5.23,36,Active
+1564,4531,Car Loan,131477.92,13.85,36,Closed
+1565,4536,Business Loan,1533921.72,16.05,180,Approved
+1566,4539,Business Loan,1345462.37,5.96,60,Active
+1567,4540,Mortgage,1844568.79,18.85,12,Closed
+1568,4543,Business Loan,1721697.34,20.39,12,Approved
+1569,4544,Business Loan,1249104.72,17.6,180,Active
+1570,4545,Personal Loan,439443.05,18.79,48,Closed
+1571,4548,Personal Loan,1241753.52,7.6,48,Approved
+1572,4549,Personal Loan,1811462.7,15.99,36,Rejected
+1573,4551,Mortgage,675651.4,13.33,84,Closed
+1574,4555,Business Loan,1747413.74,12.91,240,Approved
+1575,4560,Personal Loan,1794747.16,13.62,120,Rejected
+1576,4562,Personal Loan,1750693.76,12.56,12,Rejected
+1577,4565,Mortgage,1558379.49,18.69,36,Rejected
+1578,4567,Personal Loan,1921760.81,9.83,36,Closed
+1579,4570,Car Loan,776833.01,17.76,36,Active
+1580,4573,Business Loan,1987792.82,16.46,12,Active
+1581,4574,Mortgage,522813.9,16.15,120,Rejected
+1582,4576,Personal Loan,563411.56,14.21,84,Closed
+1583,4578,Car Loan,987245.3,7.93,24,Approved
+1584,4581,Personal Loan,696856.11,14.32,24,Closed
+1585,4583,Mortgage,1396080.59,15.41,24,Active
+1586,4585,Business Loan,1946002.73,9.62,12,Active
+1587,4592,Car Loan,1985280.74,5.86,240,Rejected
+1588,4595,Business Loan,160097.86,21.53,240,Closed
+1589,4597,Mortgage,468425.43,13.0,120,Active
+1590,4599,Personal Loan,725064.4,10.3,36,Rejected
+1591,4601,Business Loan,1558662.47,19.96,24,Approved
+1592,4604,Business Loan,41141.55,10.55,36,Closed
+1593,4606,Business Loan,274957.09,14.28,84,Approved
+1594,4623,Car Loan,272125.39,8.94,48,Closed
+1595,4626,Business Loan,283493.94,5.63,120,Rejected
+1596,4628,Car Loan,858691.28,8.46,240,Closed
+1597,4630,Personal Loan,138920.98,11.81,60,Rejected
+1598,4638,Business Loan,1695447.83,8.42,120,Rejected
+1599,4641,Mortgage,1357061.51,13.04,24,Approved
+1600,4642,Business Loan,424343.96,15.11,180,Rejected
+1601,4643,Car Loan,728176.02,17.06,48,Approved
+1602,4652,Car Loan,408470.57,13.77,60,Closed
+1603,4653,Car Loan,1236424.94,21.08,12,Closed
+1604,4656,Business Loan,409737.17,5.5,120,Approved
+1605,4657,Mortgage,117283.75,13.28,84,Rejected
+1606,4658,Car Loan,687468.46,18.84,12,Rejected
+1607,4659,Mortgage,1951095.37,6.22,120,Rejected
+1608,4661,Business Loan,964237.18,11.98,36,Active
+1609,4663,Car Loan,1701457.54,6.0,120,Active
+1610,4667,Personal Loan,1618982.89,17.32,120,Closed
+1611,4669,Car Loan,29188.7,17.54,60,Approved
+1612,4670,Mortgage,120217.97,8.87,60,Active
+1613,4672,Personal Loan,607453.09,6.93,120,Rejected
+1614,4673,Mortgage,1245907.67,14.52,180,Approved
+1615,4674,Personal Loan,1864613.51,15.53,48,Rejected
+1616,4676,Personal Loan,607033.8,19.95,12,Approved
+1617,4678,Personal Loan,1058995.1,15.46,48,Closed
+1618,4681,Mortgage,174635.01,6.28,24,Rejected
+1619,4684,Car Loan,728067.69,12.44,84,Active
+1620,4685,Business Loan,587511.73,9.13,36,Approved
+1621,4688,Business Loan,980948.76,8.47,24,Active
+1622,4689,Personal Loan,1368630.44,6.46,120,Active
+1623,4696,Personal Loan,1276307.82,11.39,180,Closed
+1624,4697,Business Loan,233151.62,6.2,120,Closed
+1625,4700,Personal Loan,325774.56,6.67,36,Approved
+1626,4709,Car Loan,686279.22,5.99,180,Closed
+1627,4712,Personal Loan,1281617.66,21.12,84,Closed
+1628,4713,Car Loan,386800.59,16.34,24,Closed
+1629,4714,Business Loan,19461.15,13.57,36,Approved
+1630,4721,Business Loan,594810.83,8.81,84,Rejected
+1631,4726,Car Loan,1645769.49,9.92,84,Closed
+1632,4727,Personal Loan,872459.25,14.89,12,Closed
+1633,4729,Personal Loan,1548713.18,15.9,24,Active
+1634,4730,Mortgage,1785975.26,12.87,240,Active
+1635,4731,Personal Loan,746027.32,17.19,120,Approved
+1636,4733,Personal Loan,1999378.32,9.23,240,Approved
+1637,4735,Business Loan,1199809.16,5.96,36,Closed
+1638,4739,Business Loan,439785.35,11.65,24,Closed
+1639,4745,Personal Loan,265516.47,10.94,84,Rejected
+1640,4746,Mortgage,915376.78,21.47,84,Rejected
+1641,4747,Car Loan,517038.91,18.51,36,Closed
+1642,4757,Personal Loan,741567.6,20.11,36,Active
+1643,4758,Personal Loan,270450.04,10.57,84,Closed
+1644,4759,Business Loan,71805.93,16.38,36,Approved
+1645,4760,Car Loan,1996009.29,18.14,240,Closed
+1646,4761,Car Loan,1623070.58,15.39,36,Rejected
+1647,4765,Business Loan,1692486.43,8.35,180,Active
+1648,4767,Personal Loan,1214485.43,20.66,60,Approved
+1649,4768,Personal Loan,1364188.64,9.77,48,Active
+1650,4776,Personal Loan,1849911.33,20.72,24,Rejected
+1651,4779,Personal Loan,1634817.55,10.95,36,Closed
+1652,4780,Mortgage,1375068.24,12.59,24,Active
+1653,4783,Business Loan,63716.94,15.34,180,Active
+1654,4790,Business Loan,1337390.16,17.54,180,Active
+1655,4797,Car Loan,1138399.06,18.59,48,Active
+1656,4798,Mortgage,728915.88,14.47,180,Rejected
+1657,4799,Business Loan,996385.69,11.65,36,Rejected
+1658,4800,Car Loan,79920.98,16.39,60,Active
+1659,4801,Business Loan,1103955.0,21.3,180,Active
+1660,4806,Mortgage,1083251.49,21.33,36,Approved
+1661,4809,Personal Loan,966682.71,20.58,60,Approved
+1662,4811,Car Loan,1959324.49,9.46,60,Active
+1663,4812,Mortgage,1941121.57,16.61,24,Approved
+1664,4820,Car Loan,887960.89,9.45,240,Active
+1665,4827,Personal Loan,1931915.94,16.9,120,Rejected
+1666,4829,Personal Loan,1813049.19,11.22,180,Closed
+1667,4831,Car Loan,1386724.51,5.72,84,Rejected
+1668,4833,Business Loan,237542.45,9.6,36,Approved
+1669,4834,Business Loan,972397.66,16.09,240,Active
+1670,4835,Business Loan,572844.47,11.53,24,Active
+1671,4842,Business Loan,194490.99,18.77,48,Closed
+1672,4843,Mortgage,945132.4,11.96,48,Closed
+1673,4844,Business Loan,1295741.27,5.82,48,Rejected
+1674,4845,Car Loan,1254043.62,12.22,48,Rejected
+1675,4846,Personal Loan,1538519.4,10.51,48,Active
+1676,4847,Personal Loan,353621.55,21.28,36,Closed
+1677,4853,Personal Loan,384824.53,6.36,48,Closed
+1678,4862,Mortgage,1225518.05,10.84,24,Rejected
+1679,4867,Business Loan,395214.53,20.29,36,Rejected
+1680,4869,Business Loan,315557.21,8.13,180,Active
+1681,4871,Personal Loan,196626.62,13.32,36,Approved
+1682,4872,Mortgage,156962.48,12.46,84,Rejected
+1683,4873,Mortgage,1454581.53,6.62,24,Rejected
+1684,4881,Business Loan,1991194.05,7.15,24,Rejected
+1685,4882,Business Loan,137885.92,7.82,60,Closed
+1686,4883,Personal Loan,25583.05,10.07,36,Closed
+1687,4886,Mortgage,1971295.06,6.35,240,Closed
+1688,4887,Mortgage,225194.8,8.76,12,Rejected
+1689,4890,Mortgage,1925288.42,8.94,36,Closed
+1690,4891,Personal Loan,1803365.68,13.3,48,Approved
+1691,4895,Personal Loan,1840581.42,21.53,12,Approved
+1692,4904,Mortgage,92181.9,6.36,24,Active
+1693,4905,Car Loan,1030172.41,17.65,24,Active
+1694,4906,Business Loan,1081525.33,15.4,60,Closed
+1695,4907,Mortgage,1114153.86,14.5,24,Closed
+1696,4914,Car Loan,1870722.77,17.91,240,Approved
+1697,4915,Mortgage,1056696.84,11.6,24,Closed
+1698,4916,Personal Loan,1993514.68,19.6,120,Active
+1699,4920,Car Loan,1405248.24,10.99,48,Closed
+1700,4921,Personal Loan,1635076.72,6.96,36,Active
+1701,4922,Car Loan,1443574.75,21.11,24,Approved
+1702,4927,Personal Loan,1429957.61,16.44,48,Approved
+1703,4931,Mortgage,460392.55,9.26,36,Rejected
+1704,4933,Car Loan,471461.51,21.73,180,Active
+1705,4934,Personal Loan,702323.42,14.45,240,Active
+1706,4936,Mortgage,1480262.05,20.74,180,Approved
+1707,4940,Car Loan,1770229.84,13.89,36,Active
+1708,4945,Mortgage,1257598.02,19.2,24,Closed
+1709,4949,Personal Loan,700189.73,7.05,48,Closed
+1710,4950,Business Loan,631279.19,10.19,12,Closed
+1711,4953,Mortgage,117637.0,18.32,84,Rejected
+1712,4955,Business Loan,1587991.35,14.64,24,Rejected
+1713,4956,Business Loan,12698.53,7.66,84,Active
+1714,4959,Mortgage,952045.58,9.11,84,Rejected
+1715,4961,Personal Loan,1914621.76,21.52,60,Rejected
+1716,4963,Mortgage,1960028.52,21.61,12,Approved
+1717,4966,Car Loan,1328745.67,11.69,24,Approved
+1718,4967,Personal Loan,1881260.11,17.3,24,Rejected
+1719,4971,Mortgage,1956162.57,18.92,120,Closed
+1720,4972,Mortgage,161512.51,16.17,24,Active
+1721,4978,Car Loan,529395.62,19.44,24,Approved
+1722,4981,Business Loan,48646.8,9.32,36,Rejected
+1723,4989,Business Loan,1805868.15,11.34,60,Rejected
+1724,4990,Business Loan,948683.11,20.38,180,Approved
+1725,4991,Car Loan,1859887.24,15.65,24,Approved
+1726,4993,Car Loan,518918.35,12.07,60,Approved
+1727,4997,Personal Loan,859522.37,5.51,84,Active
+1728,5002,Mortgage,887937.23,6.15,48,Approved
+1729,5006,Personal Loan,1681074.51,15.01,240,Rejected
+1730,5007,Car Loan,1676059.82,6.18,12,Approved
+1731,5010,Mortgage,1937063.2,15.32,36,Active
+1732,5013,Car Loan,627063.33,10.2,120,Approved
+1733,5017,Personal Loan,1249512.21,19.0,120,Rejected
+1734,5020,Mortgage,1331276.14,12.54,84,Approved
+1735,5022,Business Loan,763425.21,8.26,48,Active
+1736,5027,Personal Loan,199464.68,15.57,36,Active
+1737,5028,Personal Loan,1729402.58,12.07,36,Rejected
+1738,5030,Business Loan,300300.32,8.43,240,Active
+1739,5035,Personal Loan,845939.72,15.78,36,Closed
+1740,5041,Personal Loan,132695.48,10.7,12,Approved
+1741,5045,Personal Loan,755332.61,8.06,180,Active
+1742,5052,Car Loan,369086.84,16.28,12,Active
+1743,5054,Personal Loan,367478.51,14.48,84,Active
+1744,5058,Mortgage,1569838.59,5.75,84,Closed
+1745,5059,Mortgage,1399593.3,8.23,12,Approved
+1746,5061,Business Loan,833278.29,16.12,12,Active
+1747,5066,Business Loan,135083.76,5.89,48,Approved
+1748,5067,Car Loan,184544.89,20.29,60,Approved
+1749,5068,Car Loan,1865837.06,15.88,48,Approved
+1750,5069,Business Loan,1985047.68,18.74,48,Active
+1751,5071,Car Loan,1239881.87,8.58,84,Approved
+1752,5075,Personal Loan,230757.64,6.04,240,Active
+1753,5076,Business Loan,1499357.61,17.84,180,Closed
+1754,5077,Business Loan,59271.06,19.79,24,Rejected
+1755,5078,Mortgage,899527.91,19.06,12,Closed
+1756,5086,Mortgage,1838901.94,14.81,60,Rejected
+1757,5091,Car Loan,1813935.79,20.54,180,Active
+1758,5094,Mortgage,1212985.96,19.69,60,Approved
+1759,5098,Business Loan,1064335.34,11.5,24,Rejected
+1760,5100,Car Loan,212257.3,9.17,240,Active
+1761,5101,Mortgage,843943.82,7.22,24,Rejected
+1762,5102,Personal Loan,1256603.0,15.09,180,Rejected
+1763,5103,Business Loan,928297.85,9.79,84,Closed
+1764,5104,Personal Loan,1490700.32,11.18,60,Approved
+1765,5107,Personal Loan,764425.4,14.09,60,Closed
+1766,5108,Car Loan,674347.54,17.79,60,Active
+1767,5109,Car Loan,80390.96,13.51,180,Approved
+1768,5110,Personal Loan,1401275.71,20.94,240,Active
+1769,5112,Mortgage,508077.13,11.63,240,Approved
+1770,5116,Mortgage,648263.48,15.33,48,Closed
+1771,5117,Personal Loan,989948.56,9.15,60,Closed
+1772,5119,Personal Loan,1533457.57,21.47,12,Active
+1773,5124,Mortgage,1627879.86,19.24,84,Active
+1774,5125,Personal Loan,532107.64,21.6,84,Approved
+1775,5126,Mortgage,808169.34,7.95,12,Rejected
+1776,5128,Car Loan,808001.21,17.2,48,Approved
+1777,5129,Business Loan,1900725.63,11.74,60,Approved
+1778,5134,Personal Loan,493030.24,12.8,48,Active
+1779,5135,Business Loan,1642039.75,21.5,24,Closed
+1780,5141,Mortgage,143676.68,14.3,60,Approved
+1781,5142,Personal Loan,1742650.34,8.82,180,Closed
+1782,5143,Business Loan,1540281.64,11.87,240,Active
+1783,5145,Mortgage,666155.79,10.73,48,Rejected
+1784,5149,Mortgage,144970.8,19.68,180,Closed
+1785,5150,Personal Loan,221647.99,13.43,84,Rejected
+1786,5161,Business Loan,236301.92,15.78,48,Closed
+1787,5162,Personal Loan,551868.09,11.89,120,Approved
+1788,5165,Personal Loan,515321.79,7.04,24,Active
+1789,5172,Car Loan,1605894.27,18.96,120,Active
+1790,5174,Personal Loan,185726.32,18.62,120,Active
+1791,5179,Personal Loan,1729660.01,7.55,48,Active
+1792,5181,Personal Loan,488187.8,17.58,60,Approved
+1793,5184,Mortgage,1222922.3,14.4,84,Rejected
+1794,5185,Business Loan,1145605.37,10.41,60,Active
+1795,5186,Personal Loan,1950424.8,10.39,60,Approved
+1796,5189,Mortgage,1735785.97,9.66,180,Active
+1797,5197,Personal Loan,1024655.15,11.99,12,Closed
+1798,5198,Personal Loan,1433257.56,15.17,180,Rejected
+1799,5201,Business Loan,338300.64,20.15,24,Closed
+1800,5202,Mortgage,852198.04,11.82,24,Closed
+1801,5203,Business Loan,1445954.57,5.26,180,Active
+1802,5204,Business Loan,439465.03,16.03,120,Closed
+1803,5206,Business Loan,1777015.25,8.47,240,Rejected
+1804,5208,Business Loan,509890.71,9.27,36,Rejected
+1805,5210,Car Loan,1666522.47,19.47,48,Closed
+1806,5211,Personal Loan,1933635.58,20.63,60,Closed
+1807,5212,Personal Loan,80466.82,10.0,36,Closed
+1808,5213,Business Loan,1353404.12,14.07,120,Approved
+1809,5216,Car Loan,121360.72,18.27,12,Approved
+1810,5219,Mortgage,1763142.68,18.0,36,Approved
+1811,5224,Business Loan,125194.78,5.13,24,Rejected
+1812,5227,Car Loan,1761170.46,10.66,48,Active
+1813,5228,Mortgage,1586223.96,15.42,60,Closed
+1814,5241,Mortgage,1488520.27,20.73,84,Closed
+1815,5246,Car Loan,975392.92,8.27,120,Approved
+1816,5250,Car Loan,951800.59,6.98,48,Approved
+1817,5253,Business Loan,767065.13,16.5,60,Approved
+1818,5254,Business Loan,1549762.17,17.57,48,Closed
+1819,5257,Business Loan,1392941.09,19.35,12,Active
+1820,5260,Mortgage,939538.34,11.48,12,Rejected
+1821,5264,Mortgage,215936.28,16.93,84,Rejected
+1822,5265,Personal Loan,83801.8,14.07,120,Closed
+1823,5268,Business Loan,729113.15,13.97,12,Rejected
+1824,5269,Mortgage,1348559.59,9.24,36,Active
+1825,5272,Car Loan,176940.08,20.01,120,Rejected
+1826,5280,Mortgage,756554.51,10.67,24,Active
+1827,5285,Personal Loan,1108313.07,7.99,120,Approved
+1828,5293,Business Loan,1607962.49,5.17,240,Closed
+1829,5296,Car Loan,223802.66,8.07,48,Active
+1830,5298,Car Loan,1999793.36,9.92,60,Active
+1831,5299,Business Loan,701731.14,14.31,240,Active
+1832,5300,Mortgage,1094161.59,11.72,36,Active
+1833,5306,Business Loan,1585196.37,10.61,36,Approved
+1834,5308,Personal Loan,1727116.39,11.53,60,Rejected
+1835,5309,Mortgage,835476.16,16.72,24,Rejected
+1836,5312,Mortgage,1156786.77,5.53,36,Approved
+1837,5317,Mortgage,260113.86,14.15,120,Rejected
+1838,5323,Personal Loan,1058412.34,10.75,12,Active
+1839,5325,Business Loan,706697.32,16.32,60,Active
+1840,5328,Car Loan,1239441.77,10.1,60,Closed
+1841,5331,Business Loan,853526.73,6.96,240,Rejected
+1842,5332,Car Loan,1542593.02,10.18,84,Closed
+1843,5333,Car Loan,587409.99,19.12,240,Closed
+1844,5334,Car Loan,1546170.08,19.43,120,Rejected
+1845,5336,Personal Loan,1369809.0,6.24,120,Rejected
+1846,5337,Mortgage,227444.17,6.5,24,Rejected
+1847,5339,Business Loan,645661.96,9.32,48,Closed
+1848,5344,Business Loan,1688510.63,15.92,24,Active
+1849,5347,Car Loan,152573.24,14.47,84,Approved
+1850,5350,Business Loan,1878706.6,20.9,180,Closed
+1851,5352,Business Loan,1615754.84,10.96,24,Active
+1852,5353,Car Loan,1350473.26,5.48,36,Approved
+1853,5354,Car Loan,713345.68,6.49,180,Rejected
+1854,5355,Car Loan,1303260.04,19.14,60,Active
+1855,5356,Personal Loan,830182.31,16.43,24,Approved
+1856,5357,Business Loan,1821655.75,20.02,48,Closed
+1857,5359,Mortgage,1387800.25,19.21,240,Active
+1858,5360,Personal Loan,373059.15,8.03,120,Rejected
+1859,5361,Business Loan,1136368.08,18.88,240,Active
+1860,5364,Personal Loan,580112.62,21.26,12,Approved
+1861,5367,Mortgage,1797045.25,5.29,120,Approved
+1862,5368,Car Loan,1268093.34,12.95,12,Rejected
+1863,5370,Mortgage,1259289.85,10.78,84,Active
+1864,5371,Business Loan,1731612.35,19.31,120,Rejected
+1865,5373,Mortgage,1588154.05,5.48,84,Approved
+1866,5377,Mortgage,1607103.35,16.27,48,Rejected
+1867,5378,Business Loan,647151.02,13.65,84,Rejected
+1868,5380,Personal Loan,1643447.51,12.03,48,Closed
+1869,5387,Personal Loan,530412.63,15.49,120,Approved
+1870,5388,Car Loan,1105031.36,13.84,120,Approved
+1871,5390,Car Loan,1383170.56,21.66,48,Approved
+1872,5391,Car Loan,498078.69,20.58,12,Rejected
+1873,5392,Mortgage,1336008.69,19.81,12,Rejected
+1874,5398,Car Loan,530432.73,11.09,120,Rejected
+1875,5411,Business Loan,484172.59,7.5,240,Rejected
+1876,5412,Personal Loan,1742395.1,5.93,24,Closed
+1877,5413,Car Loan,754410.77,15.29,180,Approved
+1878,5415,Business Loan,300662.17,20.3,84,Approved
+1879,5417,Car Loan,1712915.99,14.74,12,Rejected
+1880,5418,Personal Loan,1801754.57,11.52,36,Approved
+1881,5419,Mortgage,659059.94,14.37,24,Active
+1882,5424,Car Loan,1364238.23,21.12,120,Approved
+1883,5425,Car Loan,1860770.76,10.07,180,Rejected
+1884,5427,Mortgage,769005.88,6.1,24,Rejected
+1885,5431,Mortgage,932139.11,6.94,48,Active
+1886,5436,Mortgage,1331280.67,19.83,24,Rejected
+1887,5437,Personal Loan,1632159.98,16.71,36,Active
+1888,5438,Personal Loan,1607491.61,17.98,240,Rejected
+1889,5445,Business Loan,901513.88,12.46,36,Active
+1890,5446,Personal Loan,1075529.53,17.4,60,Closed
+1891,5447,Car Loan,1251143.77,7.21,180,Approved
+1892,5451,Business Loan,1389874.83,20.8,84,Rejected
+1893,5470,Car Loan,384298.47,8.76,84,Closed
+1894,5471,Mortgage,1924531.71,17.19,120,Closed
+1895,5472,Mortgage,1506334.15,10.49,84,Closed
+1896,5473,Car Loan,486247.92,11.22,48,Rejected
+1897,5474,Business Loan,498439.35,15.69,36,Active
+1898,5482,Business Loan,608105.02,12.1,180,Closed
+1899,5483,Car Loan,174342.43,19.59,48,Approved
+1900,5487,Business Loan,1582865.04,13.33,120,Active
+1901,5492,Car Loan,34528.35,12.85,24,Rejected
+1902,5494,Business Loan,358562.34,18.78,120,Closed
+1903,5498,Personal Loan,1240095.46,13.21,120,Active
+1904,5499,Mortgage,1056604.77,10.83,180,Rejected
+1905,5504,Personal Loan,1411301.69,10.07,12,Approved
+1906,5509,Mortgage,46667.58,8.76,120,Closed
+1907,5510,Business Loan,1371083.52,18.08,120,Approved
+1908,5514,Car Loan,660604.71,16.66,84,Active
+1909,5515,Business Loan,341740.71,5.08,12,Closed
+1910,5518,Mortgage,487280.29,12.26,60,Closed
+1911,5519,Personal Loan,488047.09,7.28,240,Active
+1912,5521,Business Loan,842901.9,8.08,120,Rejected
+1913,5524,Personal Loan,1245936.15,15.02,36,Active
+1914,5525,Business Loan,1236734.53,6.46,24,Rejected
+1915,5527,Personal Loan,394568.19,11.74,120,Rejected
+1916,5530,Car Loan,1980599.1,17.19,240,Active
+1917,5535,Car Loan,1747634.89,14.04,24,Rejected
+1918,5538,Mortgage,506310.14,13.59,240,Closed
+1919,5539,Mortgage,1627368.36,14.55,120,Approved
+1920,5541,Car Loan,1570269.81,7.73,240,Active
+1921,5543,Mortgage,1751349.48,7.82,180,Closed
+1922,5545,Car Loan,396472.16,5.9,12,Approved
+1923,5546,Mortgage,1210479.32,17.33,240,Rejected
+1924,5548,Mortgage,1881497.48,17.06,12,Active
+1925,5556,Mortgage,1069060.47,19.04,24,Approved
+1926,5557,Mortgage,61262.73,10.0,240,Rejected
+1927,5558,Business Loan,1682484.89,15.42,84,Active
+1928,5559,Personal Loan,1018267.04,8.69,120,Rejected
+1929,5562,Mortgage,1473438.6,9.79,240,Approved
+1930,5567,Personal Loan,629136.8,17.05,60,Rejected
+1931,5568,Personal Loan,1716728.8,9.16,60,Rejected
+1932,5582,Car Loan,1747195.88,10.8,60,Active
+1933,5583,Mortgage,123174.67,20.38,48,Rejected
+1934,5592,Personal Loan,447853.57,14.77,48,Rejected
+1935,5593,Car Loan,165025.8,20.06,180,Closed
+1936,5596,Business Loan,1489994.36,20.4,12,Closed
+1937,5598,Business Loan,1828190.2,7.37,180,Active
+1938,5604,Mortgage,1401730.08,20.55,48,Active
+1939,5612,Business Loan,1425459.22,7.0,180,Rejected
+1940,5615,Personal Loan,1897634.88,5.3,84,Active
+1941,5617,Mortgage,72234.36,8.97,36,Closed
+1942,5626,Car Loan,1881581.29,12.14,24,Active
+1943,5630,Business Loan,1878264.2,8.41,24,Active
+1944,5634,Mortgage,243944.24,20.24,48,Rejected
+1945,5636,Car Loan,1654592.69,19.97,36,Active
+1946,5637,Personal Loan,1213095.59,11.48,180,Approved
+1947,5638,Personal Loan,100424.79,18.4,180,Rejected
+1948,5645,Business Loan,1508153.67,7.35,60,Approved
+1949,5646,Business Loan,1460048.08,7.87,120,Active
+1950,5650,Mortgage,962582.73,13.03,48,Approved
+1951,5651,Business Loan,971760.09,16.92,48,Closed
+1952,5653,Business Loan,827236.27,21.82,84,Approved
+1953,5655,Business Loan,917018.01,12.12,120,Active
+1954,5657,Personal Loan,1601949.63,16.03,84,Rejected
+1955,5660,Mortgage,928398.95,6.1,24,Closed
+1956,5661,Business Loan,347009.5,17.99,240,Closed
+1957,5663,Personal Loan,1087036.59,9.38,60,Rejected
+1958,5665,Personal Loan,1631719.47,9.82,36,Approved
+1959,5666,Mortgage,1283111.42,20.68,60,Rejected
+1960,5670,Business Loan,1864182.28,5.8,180,Rejected
+1961,5674,Personal Loan,1931048.27,7.59,12,Active
+1962,5691,Car Loan,545365.45,19.88,36,Active
+1963,5692,Mortgage,1709050.65,18.23,60,Active
+1964,5697,Personal Loan,1956597.99,13.7,240,Approved
+1965,5698,Business Loan,1093760.98,19.37,60,Rejected
+1966,5710,Business Loan,1562574.33,10.76,24,Closed
+1967,5719,Mortgage,126037.31,20.51,180,Active
+1968,5721,Personal Loan,927068.17,18.48,240,Closed
+1969,5725,Personal Loan,541624.07,16.4,24,Active
+1970,5728,Mortgage,1246241.1,15.65,48,Closed
+1971,5729,Personal Loan,811320.16,8.59,24,Approved
+1972,5731,Mortgage,474106.92,19.28,60,Rejected
+1973,5733,Car Loan,1492490.9,18.68,12,Rejected
+1974,5735,Mortgage,1146022.03,9.24,240,Approved
+1975,5736,Mortgage,441998.3,14.11,180,Closed
+1976,5744,Personal Loan,968556.52,8.99,60,Closed
+1977,5745,Car Loan,386476.26,16.47,60,Rejected
+1978,5756,Business Loan,819356.87,19.54,240,Rejected
+1979,5759,Car Loan,1024335.85,10.35,84,Rejected
+1980,5768,Personal Loan,629194.5,21.42,48,Active
+1981,5772,Car Loan,381191.45,13.68,36,Closed
+1982,5775,Car Loan,1581689.61,15.88,84,Closed
+1983,5778,Business Loan,539007.84,8.98,120,Active
+1984,5784,Mortgage,1227320.09,12.46,36,Active
+1985,5787,Personal Loan,506451.23,21.92,36,Closed
+1986,5789,Business Loan,1923104.32,7.33,84,Closed
+1987,5800,Mortgage,611006.57,6.99,120,Rejected
+1988,5803,Car Loan,858556.13,11.77,24,Approved
+1989,5817,Personal Loan,614176.77,14.96,180,Rejected
+1990,5819,Personal Loan,1720099.32,5.54,120,Approved
+1991,5825,Business Loan,1506849.47,5.31,48,Active
+1992,5829,Personal Loan,383743.08,12.66,24,Closed
+1993,5831,Mortgage,476962.95,20.21,120,Rejected
+1994,5833,Business Loan,1781793.51,17.02,36,Active
+1995,5839,Mortgage,296255.57,19.52,48,Approved
+1996,5846,Business Loan,1293486.09,5.16,12,Closed
+1997,5847,Business Loan,998513.85,18.21,36,Closed
+1998,5849,Mortgage,209401.03,9.63,60,Approved
+1999,5854,Business Loan,971489.46,14.04,36,Approved
+2000,5857,Mortgage,1434612.23,8.41,48,Approved
+2001,5858,Business Loan,1841639.35,18.37,180,Rejected
+2002,5859,Car Loan,627591.13,8.57,180,Closed
+2003,5860,Car Loan,584923.13,12.91,240,Active
+2004,5861,Business Loan,662943.29,15.32,240,Closed
+2005,5862,Mortgage,1150158.07,21.07,12,Active
+2006,5863,Business Loan,1309454.85,6.33,240,Approved
+2007,5864,Car Loan,1372130.54,7.43,36,Approved
+2008,5867,Mortgage,1030503.81,10.0,12,Approved
+2009,5868,Car Loan,1423308.78,15.33,120,Rejected
+2010,5870,Mortgage,1688045.17,13.87,12,Rejected
+2011,5872,Car Loan,1381341.38,14.86,60,Active
+2012,5879,Business Loan,434237.11,21.61,24,Active
+2013,5887,Mortgage,1443896.42,18.76,24,Active
+2014,5889,Car Loan,644106.62,6.46,12,Closed
+2015,5891,Business Loan,267514.76,5.12,84,Closed
+2016,5894,Mortgage,853608.51,18.28,60,Closed
+2017,5901,Personal Loan,1334005.42,18.44,36,Closed
+2018,5906,Personal Loan,625231.4,17.59,240,Rejected
+2019,5909,Car Loan,1099972.27,7.7,24,Closed
+2020,5910,Mortgage,1576952.96,16.03,36,Closed
+2021,5911,Mortgage,967346.85,17.74,24,Rejected
+2022,5912,Mortgage,1199318.81,7.06,84,Closed
+2023,5914,Car Loan,708394.59,9.52,180,Rejected
+2024,5915,Business Loan,1255545.54,6.16,180,Approved
+2025,5920,Personal Loan,867785.18,17.2,120,Closed
+2026,5921,Business Loan,1662541.71,15.78,12,Approved
+2027,5932,Personal Loan,1080618.17,6.51,48,Rejected
+2028,5934,Mortgage,1553076.2,14.55,180,Closed
+2029,5935,Business Loan,1115994.51,15.41,12,Rejected
+2030,5938,Mortgage,869401.67,18.19,36,Active
+2031,5940,Mortgage,854494.91,12.27,12,Rejected
+2032,5944,Personal Loan,1135335.36,15.86,240,Rejected
+2033,5945,Car Loan,1945512.08,10.71,36,Approved
+2034,5946,Car Loan,1842476.33,7.84,240,Approved
+2035,5953,Personal Loan,1355077.16,15.92,180,Rejected
+2036,5954,Business Loan,907926.35,7.28,60,Active
+2037,5955,Business Loan,1044476.87,12.28,60,Approved
+2038,5956,Business Loan,1896879.25,11.51,48,Closed
+2039,5961,Mortgage,1907413.41,13.17,84,Rejected
+2040,5963,Car Loan,1331939.72,18.39,12,Active
+2041,5968,Business Loan,1436565.4,7.86,12,Closed
+2042,5972,Car Loan,1835121.36,6.45,84,Rejected
+2043,5980,Mortgage,682357.6,17.72,12,Approved
+2044,5984,Business Loan,1125152.27,19.87,36,Approved
+2045,5989,Mortgage,1344435.51,16.81,48,Approved
+2046,5990,Personal Loan,981572.19,13.65,48,Closed
+2047,5991,Car Loan,1158068.7,5.48,120,Active
+2048,5993,Business Loan,1218843.69,12.74,24,Approved
+2049,5995,Business Loan,1814306.45,14.07,120,Approved
+2050,6003,Personal Loan,117086.11,15.33,240,Approved
+2051,6006,Car Loan,1445633.72,19.4,240,Active
+2052,6009,Car Loan,319394.82,5.59,12,Rejected
+2053,6010,Business Loan,1616567.91,12.72,84,Closed
+2054,6012,Personal Loan,1165489.93,16.43,12,Active
+2055,6014,Business Loan,1845561.0,18.36,180,Closed
+2056,6018,Personal Loan,1621136.0,19.19,48,Closed
+2057,6022,Car Loan,1046960.49,17.26,120,Rejected
+2058,6025,Business Loan,21336.88,17.42,84,Closed
+2059,6029,Car Loan,1841854.28,8.0,180,Rejected
+2060,6033,Car Loan,1629101.86,11.72,36,Rejected
+2061,6034,Business Loan,665213.57,14.88,240,Closed
+2062,6035,Car Loan,1106997.36,7.56,240,Approved
+2063,6037,Business Loan,1599497.76,14.26,48,Rejected
+2064,6038,Mortgage,725373.39,14.78,12,Active
+2065,6039,Business Loan,1071533.33,5.95,240,Rejected
+2066,6043,Mortgage,1949684.98,9.47,60,Closed
+2067,6044,Personal Loan,1237334.81,10.87,180,Approved
+2068,6047,Mortgage,1565649.16,19.81,12,Active
+2069,6048,Personal Loan,1364998.16,6.35,24,Approved
+2070,6049,Car Loan,748088.63,7.7,48,Active
+2071,6050,Business Loan,78800.09,10.83,48,Active
+2072,6051,Car Loan,1460203.19,20.46,120,Approved
+2073,6056,Mortgage,465722.97,15.81,60,Closed
+2074,6058,Car Loan,561662.52,6.87,24,Active
+2075,6059,Personal Loan,363060.88,13.52,36,Rejected
+2076,6064,Car Loan,265697.89,7.71,24,Active
+2077,6065,Car Loan,251351.6,21.48,84,Rejected
+2078,6066,Mortgage,1646191.29,5.41,24,Rejected
+2079,6072,Personal Loan,1354125.81,19.27,180,Approved
+2080,6073,Personal Loan,1613253.63,18.95,84,Approved
+2081,6075,Mortgage,1985831.49,8.42,180,Approved
+2082,6076,Mortgage,760254.53,12.5,48,Closed
+2083,6082,Car Loan,1652640.9,18.55,240,Approved
+2084,6083,Mortgage,989834.2,6.95,240,Approved
+2085,6084,Business Loan,1703255.31,10.62,24,Rejected
+2086,6088,Business Loan,108618.95,13.22,240,Rejected
+2087,6090,Mortgage,633065.55,8.91,12,Rejected
+2088,6092,Business Loan,1187118.12,5.78,24,Approved
+2089,6093,Personal Loan,1397767.87,16.88,36,Approved
+2090,6096,Business Loan,1593325.39,17.07,180,Active
+2091,6097,Car Loan,1340510.14,21.44,240,Active
+2092,6100,Car Loan,631883.77,21.79,36,Active
+2093,6103,Car Loan,1398806.25,15.23,240,Active
+2094,6106,Car Loan,74244.75,7.85,60,Approved
+2095,6107,Personal Loan,1251957.46,6.1,120,Closed
+2096,6108,Car Loan,1738406.62,8.12,24,Approved
+2097,6110,Business Loan,27090.46,9.1,180,Rejected
+2098,6112,Business Loan,1696450.59,19.86,24,Closed
+2099,6113,Business Loan,328593.43,14.06,60,Active
+2100,6115,Personal Loan,1934152.44,10.41,180,Rejected
+2101,6117,Business Loan,885457.71,11.6,12,Approved
+2102,6118,Personal Loan,465815.44,9.54,36,Rejected
+2103,6119,Car Loan,675781.98,5.34,12,Rejected
+2104,6120,Car Loan,1558365.84,15.86,240,Closed
+2105,6122,Mortgage,247126.68,10.36,240,Closed
+2106,6124,Personal Loan,1732296.13,13.42,120,Rejected
+2107,6125,Car Loan,868237.69,21.53,180,Rejected
+2108,6132,Mortgage,1098718.17,6.43,24,Closed
+2109,6134,Personal Loan,1026372.94,15.17,36,Active
+2110,6135,Car Loan,920604.32,19.33,60,Approved
+2111,6138,Car Loan,752014.51,20.06,84,Approved
+2112,6146,Car Loan,1909748.26,15.57,120,Closed
+2113,6161,Mortgage,835023.92,9.06,120,Closed
+2114,6175,Personal Loan,724014.84,13.5,24,Approved
+2115,6177,Car Loan,302208.63,15.96,48,Approved
+2116,6178,Personal Loan,860450.9,5.03,36,Rejected
+2117,6182,Car Loan,313157.19,14.09,48,Active
+2118,6186,Mortgage,1953689.14,5.06,36,Closed
+2119,6187,Mortgage,1678056.65,13.78,60,Rejected
+2120,6194,Business Loan,1953678.59,9.7,120,Rejected
+2121,6195,Business Loan,1492109.82,14.19,120,Active
+2122,6198,Personal Loan,290289.39,5.64,180,Active
+2123,6212,Mortgage,913330.59,15.72,240,Approved
+2124,6213,Business Loan,1500913.04,21.8,24,Approved
+2125,6216,Mortgage,944845.16,12.21,84,Approved
+2126,6217,Business Loan,920556.54,16.0,240,Active
+2127,6219,Mortgage,1115249.35,12.75,84,Rejected
+2128,6221,Car Loan,213731.81,6.55,60,Rejected
+2129,6222,Business Loan,1631421.78,6.21,48,Approved
+2130,6224,Business Loan,1939666.76,12.66,12,Rejected
+2131,6230,Mortgage,919633.84,18.63,84,Closed
+2132,6232,Personal Loan,284428.96,13.28,48,Closed
+2133,6233,Mortgage,193700.98,21.8,36,Approved
+2134,6235,Car Loan,738637.31,13.87,120,Closed
+2135,6236,Mortgage,921843.14,7.45,120,Rejected
+2136,6237,Mortgage,610989.18,18.81,12,Closed
+2137,6238,Car Loan,781460.89,18.65,240,Closed
+2138,6239,Personal Loan,298814.96,13.29,84,Closed
+2139,6240,Car Loan,1626827.26,18.11,24,Closed
+2140,6242,Personal Loan,318053.89,9.43,48,Active
+2141,6244,Mortgage,161574.38,13.48,24,Approved
+2142,6247,Personal Loan,113694.23,8.51,60,Rejected
+2143,6253,Business Loan,366478.64,17.58,240,Approved
+2144,6254,Business Loan,1654696.13,19.38,60,Closed
+2145,6255,Car Loan,1617498.23,17.92,120,Active
+2146,6256,Car Loan,592654.38,13.33,120,Rejected
+2147,6259,Car Loan,397762.43,15.54,48,Approved
+2148,6262,Car Loan,1359769.9,19.22,48,Approved
+2149,6264,Mortgage,1381150.6,17.97,240,Active
+2150,6268,Car Loan,1364084.95,5.61,180,Rejected
+2151,6269,Business Loan,762148.6,19.62,24,Active
+2152,6270,Personal Loan,15009.23,21.8,48,Approved
+2153,6274,Mortgage,1308270.26,7.3,120,Active
+2154,6275,Business Loan,627447.71,15.16,120,Approved
+2155,6276,Mortgage,604368.11,6.81,24,Rejected
+2156,6277,Car Loan,447682.33,21.67,60,Rejected
+2157,6281,Business Loan,528590.43,7.02,24,Approved
+2158,6282,Mortgage,903010.57,5.74,60,Rejected
+2159,6287,Mortgage,1358184.1,13.65,12,Closed
+2160,6288,Mortgage,811736.17,8.74,36,Approved
+2161,6290,Mortgage,135572.59,12.05,48,Rejected
+2162,6291,Business Loan,1735657.78,13.97,24,Closed
+2163,6293,Business Loan,883010.8,14.24,36,Active
+2164,6295,Personal Loan,613751.02,14.01,240,Closed
+2165,6299,Car Loan,1362291.7,20.52,48,Rejected
+2166,6304,Business Loan,565360.85,7.1,180,Active
+2167,6308,Car Loan,77792.86,20.5,120,Closed
+2168,6314,Personal Loan,413826.14,11.8,240,Rejected
+2169,6317,Personal Loan,1706499.84,7.91,12,Closed
+2170,6319,Car Loan,1769294.82,9.4,84,Closed
+2171,6327,Car Loan,867552.48,8.03,180,Active
+2172,6328,Personal Loan,848283.63,14.59,48,Rejected
+2173,6330,Car Loan,799805.67,8.85,12,Closed
+2174,6335,Car Loan,160621.17,11.65,120,Rejected
+2175,6338,Personal Loan,719264.05,16.2,60,Active
+2176,6339,Car Loan,782589.15,19.09,84,Approved
+2177,6345,Personal Loan,504919.58,19.97,12,Approved
+2178,6346,Mortgage,1188175.26,16.5,84,Active
+2179,6347,Business Loan,653907.05,8.51,84,Approved
+2180,6351,Business Loan,1249181.26,16.8,24,Closed
+2181,6359,Car Loan,735634.15,6.83,12,Active
+2182,6365,Personal Loan,83636.99,12.35,120,Approved
+2183,6370,Car Loan,536244.41,6.22,48,Closed
+2184,6375,Mortgage,531726.17,13.23,60,Approved
+2185,6376,Business Loan,1366168.85,20.72,12,Approved
+2186,6377,Business Loan,719498.43,14.92,120,Rejected
+2187,6380,Car Loan,564437.02,6.94,240,Active
+2188,6383,Car Loan,1637788.36,8.21,84,Approved
+2189,6384,Car Loan,826653.07,21.47,36,Closed
+2190,6388,Personal Loan,1973263.23,21.72,60,Rejected
+2191,6389,Mortgage,154896.59,13.87,36,Rejected
+2192,6390,Personal Loan,1622953.88,13.89,240,Approved
+2193,6394,Personal Loan,1886220.13,16.9,12,Approved
+2194,6398,Business Loan,1766621.35,19.65,120,Approved
+2195,6403,Personal Loan,418181.98,9.31,84,Active
+2196,6405,Personal Loan,1006394.04,5.6,12,Active
+2197,6415,Mortgage,1238514.12,7.09,36,Closed
+2198,6420,Car Loan,1423424.4,20.23,60,Closed
+2199,6421,Car Loan,775883.12,10.9,48,Rejected
+2200,6422,Personal Loan,870903.27,14.27,12,Rejected
+2201,6424,Car Loan,1342313.72,14.78,24,Closed
+2202,6426,Car Loan,200908.21,8.52,120,Rejected
+2203,6427,Mortgage,1162333.46,15.77,48,Closed
+2204,6433,Personal Loan,1503201.2,5.92,24,Closed
+2205,6435,Business Loan,1530861.79,7.25,60,Approved
+2206,6437,Mortgage,1851661.38,5.88,36,Rejected
+2207,6440,Business Loan,555119.42,6.8,60,Rejected
+2208,6445,Mortgage,1725970.43,8.48,12,Closed
+2209,6448,Mortgage,840905.8,16.51,240,Active
+2210,6451,Business Loan,463304.45,11.89,12,Active
+2211,6457,Mortgage,1389993.57,6.98,48,Approved
+2212,6458,Business Loan,90496.46,13.9,24,Active
+2213,6460,Personal Loan,1720360.78,7.23,120,Active
+2214,6461,Mortgage,796983.71,15.76,180,Active
+2215,6465,Car Loan,563519.27,14.1,180,Closed
+2216,6468,Mortgage,801229.99,9.44,36,Active
+2217,6469,Business Loan,1376704.01,14.5,12,Closed
+2218,6471,Car Loan,307493.8,13.72,60,Rejected
+2219,6474,Car Loan,431077.84,11.64,60,Rejected
+2220,6477,Business Loan,1556508.81,21.63,48,Approved
+2221,6481,Car Loan,1364380.92,20.4,12,Approved
+2222,6483,Car Loan,118530.6,7.3,240,Approved
+2223,6487,Personal Loan,908033.94,18.46,180,Closed
+2224,6489,Business Loan,164814.11,11.3,24,Closed
+2225,6491,Car Loan,1741998.22,10.72,36,Active
+2226,6499,Car Loan,1141983.09,5.32,240,Closed
+2227,6500,Business Loan,1436855.98,20.36,60,Closed
+2228,6505,Car Loan,1959596.98,11.23,36,Active
+2229,6506,Mortgage,1695178.79,20.27,120,Approved
+2230,6509,Business Loan,1260803.9,15.48,24,Approved
+2231,6513,Business Loan,1505601.34,13.88,60,Closed
+2232,6514,Car Loan,1603032.3,20.97,12,Rejected
+2233,6521,Car Loan,1633656.45,19.14,120,Rejected
+2234,6522,Car Loan,1816974.1,20.3,48,Approved
+2235,6523,Mortgage,476304.51,11.58,84,Active
+2236,6525,Mortgage,825120.92,13.26,48,Closed
+2237,6535,Car Loan,1168591.96,20.58,240,Approved
+2238,6536,Car Loan,455885.52,18.09,24,Active
+2239,6537,Car Loan,943818.18,15.71,120,Closed
+2240,6539,Business Loan,555814.73,20.97,60,Approved
+2241,6540,Mortgage,433328.9,14.09,180,Rejected
+2242,6542,Personal Loan,864993.0,19.65,24,Active
+2243,6545,Car Loan,1355248.92,12.21,24,Closed
+2244,6553,Mortgage,167035.94,18.22,12,Rejected
+2245,6558,Car Loan,314115.02,22.0,24,Active
+2246,6563,Personal Loan,1017140.67,5.44,48,Closed
+2247,6566,Car Loan,401279.71,19.98,24,Active
+2248,6570,Car Loan,505920.71,17.49,12,Approved
+2249,6576,Personal Loan,425099.6,15.63,48,Approved
+2250,6579,Business Loan,260145.94,18.14,24,Active
+2251,6581,Car Loan,1328699.21,17.1,12,Closed
+2252,6588,Business Loan,1883095.3,10.98,60,Approved
+2253,6590,Car Loan,24609.38,5.48,12,Approved
+2254,6593,Business Loan,474355.4,12.23,24,Rejected
+2255,6594,Mortgage,749574.53,8.0,84,Rejected
+2256,6607,Business Loan,969903.56,6.73,240,Rejected
+2257,6609,Car Loan,1193918.76,16.95,60,Rejected
+2258,6610,Mortgage,959394.46,10.76,36,Active
+2259,6611,Business Loan,113576.91,20.46,48,Active
+2260,6613,Car Loan,369430.25,8.57,84,Active
+2261,6616,Personal Loan,1424729.1,9.54,48,Active
+2262,6617,Mortgage,892642.48,14.58,60,Active
+2263,6622,Personal Loan,988975.94,13.4,48,Rejected
+2264,6624,Mortgage,1456270.42,17.34,240,Active
+2265,6628,Car Loan,223624.69,14.25,48,Approved
+2266,6637,Car Loan,913486.55,21.67,60,Rejected
+2267,6638,Mortgage,733268.27,12.57,48,Approved
+2268,6639,Car Loan,53270.63,17.79,240,Rejected
+2269,6644,Personal Loan,1523545.88,14.09,180,Closed
+2270,6645,Personal Loan,1084667.07,14.22,24,Rejected
+2271,6649,Mortgage,271757.94,7.07,180,Approved
+2272,6651,Car Loan,971582.31,13.54,180,Rejected
+2273,6653,Mortgage,1898997.21,9.61,120,Closed
+2274,6657,Mortgage,971049.8,17.64,36,Active
+2275,6659,Personal Loan,210977.47,8.46,48,Approved
+2276,6662,Business Loan,688053.03,7.1,240,Active
+2277,6665,Mortgage,411147.64,13.47,240,Closed
+2278,6667,Business Loan,255647.01,15.46,180,Active
+2279,6673,Car Loan,927652.35,14.91,24,Approved
+2280,6674,Car Loan,1226763.56,9.66,84,Active
+2281,6675,Personal Loan,1649610.01,21.76,60,Approved
+2282,6681,Personal Loan,1937912.1,6.93,120,Active
+2283,6682,Car Loan,466499.8,5.65,36,Approved
+2284,6685,Car Loan,1321372.19,8.65,24,Rejected
+2285,6686,Business Loan,886249.02,9.93,36,Active
+2286,6689,Business Loan,1509462.63,11.25,36,Active
+2287,6694,Business Loan,1629200.41,15.24,84,Rejected
+2288,6697,Business Loan,190940.12,19.69,60,Rejected
+2289,6699,Business Loan,1873721.13,7.77,24,Closed
+2290,6702,Personal Loan,1074158.86,18.39,12,Approved
+2291,6704,Mortgage,1154264.28,17.74,24,Active
+2292,6705,Business Loan,94012.23,15.08,60,Approved
+2293,6708,Personal Loan,1083236.73,18.1,180,Rejected
+2294,6718,Mortgage,1266912.74,14.23,120,Rejected
+2295,6726,Personal Loan,842234.57,21.17,84,Active
+2296,6732,Car Loan,681150.54,5.24,84,Rejected
+2297,6738,Business Loan,1139984.36,19.94,12,Rejected
+2298,6741,Personal Loan,734564.05,9.18,120,Closed
+2299,6742,Mortgage,526634.89,18.39,84,Rejected
+2300,6746,Business Loan,551068.12,5.3,240,Active
+2301,6750,Mortgage,982922.83,15.93,36,Rejected
+2302,6751,Mortgage,527889.02,18.85,12,Active
+2303,6752,Business Loan,538184.09,18.23,120,Approved
+2304,6754,Mortgage,1054479.98,13.84,180,Approved
+2305,6755,Personal Loan,1773763.86,20.6,120,Rejected
+2306,6761,Mortgage,1429134.63,13.92,180,Approved
+2307,6764,Mortgage,1039979.62,15.59,12,Rejected
+2308,6766,Mortgage,1523005.52,15.97,84,Approved
+2309,6768,Car Loan,827354.67,9.49,48,Rejected
+2310,6774,Mortgage,647821.45,12.58,48,Approved
+2311,6777,Business Loan,748538.54,10.27,180,Active
+2312,6786,Personal Loan,354672.39,14.31,48,Rejected
+2313,6789,Car Loan,1388191.31,15.61,120,Closed
+2314,6790,Car Loan,937843.04,10.36,12,Closed
+2315,6794,Car Loan,776649.08,17.78,84,Rejected
+2316,6797,Personal Loan,1155405.21,8.52,60,Rejected
+2317,6799,Mortgage,825947.8,11.96,12,Active
+2318,6803,Personal Loan,793790.05,10.51,240,Approved
+2319,6810,Car Loan,958954.39,8.89,36,Approved
+2320,6816,Mortgage,925564.17,16.77,120,Approved
+2321,6819,Mortgage,838367.84,14.23,240,Closed
+2322,6820,Personal Loan,1938546.68,6.58,60,Active
+2323,6821,Personal Loan,483365.5,15.39,240,Approved
+2324,6822,Mortgage,622806.23,9.97,24,Approved
+2325,6823,Personal Loan,443545.43,10.48,24,Closed
+2326,6824,Personal Loan,1393495.43,10.09,240,Approved
+2327,6833,Business Loan,1174313.16,16.21,60,Approved
+2328,6835,Car Loan,1490851.33,13.15,48,Closed
+2329,6836,Car Loan,635863.29,16.07,120,Approved
+2330,6839,Business Loan,861419.52,19.58,120,Active
+2331,6840,Mortgage,1588266.72,20.13,84,Approved
+2332,6841,Personal Loan,888154.38,9.04,48,Active
+2333,6842,Business Loan,1564587.58,9.0,12,Approved
+2334,6844,Business Loan,560422.86,11.02,240,Closed
+2335,6845,Car Loan,839068.72,8.53,60,Rejected
+2336,6850,Personal Loan,1755370.51,17.25,24,Rejected
+2337,6851,Personal Loan,647004.53,9.29,36,Rejected
+2338,6854,Personal Loan,823656.71,14.15,24,Approved
+2339,6855,Personal Loan,1992510.68,21.15,12,Closed
+2340,6858,Mortgage,1297697.06,20.22,48,Active
+2341,6860,Personal Loan,1809083.99,7.74,240,Rejected
+2342,6861,Mortgage,485561.71,12.76,24,Approved
+2343,6862,Car Loan,1525298.93,16.5,60,Approved
+2344,6866,Business Loan,1990197.52,14.08,84,Closed
+2345,6873,Personal Loan,1931427.68,9.83,24,Closed
+2346,6874,Business Loan,1965470.56,10.13,12,Active
+2347,6880,Car Loan,571370.87,8.66,84,Approved
+2348,6882,Mortgage,602526.43,15.96,24,Closed
+2349,6884,Personal Loan,1152402.64,20.85,84,Rejected
+2350,6888,Business Loan,1087726.7,11.68,84,Approved
+2351,6889,Car Loan,878763.45,15.07,120,Rejected
+2352,6891,Personal Loan,1192062.89,7.71,12,Active
+2353,6893,Car Loan,572379.66,15.77,36,Active
+2354,6897,Car Loan,1377258.11,5.64,240,Active
+2355,6899,Car Loan,1361218.34,16.55,180,Active
+2356,6904,Car Loan,1069078.07,19.96,48,Approved
+2357,6906,Car Loan,1896262.85,12.18,180,Rejected
+2358,6908,Mortgage,559789.2,12.56,36,Active
+2359,6911,Personal Loan,366012.28,6.81,12,Active
+2360,6915,Mortgage,1427354.37,15.98,36,Closed
+2361,6916,Business Loan,265827.71,19.37,240,Closed
+2362,6922,Car Loan,933487.88,17.47,120,Closed
+2363,6930,Personal Loan,54832.19,21.31,180,Approved
+2364,6933,Car Loan,1375713.94,9.14,180,Approved
+2365,6934,Business Loan,1838194.83,5.38,84,Active
+2366,6939,Personal Loan,609701.3,6.05,60,Rejected
+2367,6942,Personal Loan,1433291.3,10.76,24,Rejected
+2368,6945,Mortgage,1428937.59,11.62,36,Rejected
+2369,6949,Car Loan,1395520.9,16.46,36,Rejected
+2370,6956,Mortgage,1525554.25,10.59,12,Closed
+2371,6959,Mortgage,1187070.57,17.19,60,Rejected
+2372,6961,Mortgage,1776822.71,10.74,48,Approved
+2373,6962,Business Loan,594694.43,20.27,84,Closed
+2374,6963,Personal Loan,1350488.83,20.77,36,Rejected
+2375,6966,Car Loan,127967.64,13.48,180,Rejected
+2376,6968,Personal Loan,635334.54,19.71,180,Active
+2377,6969,Business Loan,1784675.38,9.13,120,Closed
+2378,6971,Business Loan,1090641.79,5.16,12,Rejected
+2379,6975,Car Loan,502022.14,7.34,240,Closed
+2380,6976,Personal Loan,1292601.52,14.88,60,Rejected
+2381,6981,Personal Loan,473037.84,11.29,24,Rejected
+2382,6982,Personal Loan,1144589.14,10.34,240,Approved
+2383,6984,Personal Loan,557862.86,10.39,120,Closed
+2384,6987,Personal Loan,1643830.79,15.0,84,Rejected
+2385,6989,Personal Loan,1513027.4,12.17,84,Active
+2386,6990,Car Loan,650130.15,11.37,60,Approved
+2387,6997,Mortgage,1306445.2,9.13,120,Rejected
+2388,7000,Mortgage,444470.82,17.73,60,Rejected
+2389,7001,Business Loan,291382.66,5.75,48,Rejected
+2390,7002,Car Loan,590539.21,6.79,48,Active
+2391,7014,Mortgage,1455120.54,21.34,24,Rejected
+2392,7019,Personal Loan,794415.41,5.62,24,Approved
+2393,7020,Personal Loan,551804.53,16.27,84,Approved
+2394,7022,Car Loan,1941883.52,9.09,240,Closed
+2395,7027,Business Loan,1702621.15,16.43,180,Active
+2396,7036,Mortgage,187448.78,21.73,48,Active
+2397,7037,Mortgage,1499046.43,19.3,180,Closed
+2398,7038,Business Loan,856541.97,8.99,12,Closed
+2399,7043,Mortgage,1727753.16,12.08,60,Approved
+2400,7046,Mortgage,465867.69,7.82,12,Closed
+2401,7047,Personal Loan,723512.18,7.11,84,Active
+2402,7050,Mortgage,922889.84,16.97,48,Approved
+2403,7055,Business Loan,1496325.99,8.96,240,Rejected
+2404,7056,Personal Loan,832125.57,13.0,180,Approved
+2405,7058,Personal Loan,389410.64,20.47,12,Rejected
+2406,7065,Personal Loan,389386.51,18.21,240,Closed
+2407,7072,Business Loan,1049316.5,14.77,12,Closed
+2408,7073,Car Loan,774587.99,21.2,36,Closed
+2409,7074,Business Loan,1923040.88,16.41,36,Approved
+2410,7075,Business Loan,969167.68,17.85,180,Closed
+2411,7077,Personal Loan,1216510.54,20.17,60,Active
+2412,7078,Business Loan,705524.3,10.7,180,Approved
+2413,7079,Car Loan,1316124.11,5.57,120,Approved
+2414,7080,Business Loan,1745398.48,11.84,24,Rejected
+2415,7082,Personal Loan,1723365.78,12.61,240,Closed
+2416,7086,Car Loan,753083.75,16.11,48,Rejected
+2417,7087,Business Loan,1658557.53,6.25,84,Closed
+2418,7099,Car Loan,1184955.07,6.48,240,Rejected
+2419,7107,Personal Loan,311266.51,7.84,48,Active
+2420,7111,Car Loan,796251.22,5.04,12,Closed
+2421,7112,Mortgage,280869.65,13.71,48,Closed
+2422,7117,Business Loan,868365.73,16.99,60,Rejected
+2423,7118,Mortgage,216644.77,19.5,12,Approved
+2424,7120,Business Loan,1754031.23,8.85,180,Approved
+2425,7128,Car Loan,1202191.84,8.75,180,Closed
+2426,7129,Mortgage,1666095.41,8.41,240,Rejected
+2427,7130,Mortgage,1572665.13,14.2,120,Active
+2428,7132,Personal Loan,988193.94,8.06,60,Rejected
+2429,7137,Personal Loan,653169.07,21.54,180,Approved
+2430,7142,Business Loan,1187261.31,17.24,60,Closed
+2431,7149,Mortgage,316589.55,11.46,240,Rejected
+2432,7153,Business Loan,1004163.63,14.19,120,Rejected
+2433,7155,Car Loan,456372.69,14.24,180,Approved
+2434,7157,Business Loan,1183258.28,5.19,24,Closed
+2435,7158,Car Loan,670334.36,18.52,84,Closed
+2436,7166,Business Loan,1576534.68,11.96,24,Rejected
+2437,7169,Car Loan,1972991.76,17.54,36,Approved
+2438,7178,Car Loan,1423202.75,7.47,120,Closed
+2439,7179,Car Loan,946917.46,19.59,84,Closed
+2440,7181,Mortgage,1839587.23,8.02,48,Closed
+2441,7182,Car Loan,1130430.77,13.51,24,Rejected
+2442,7184,Car Loan,1073838.63,10.09,48,Closed
+2443,7186,Business Loan,392671.27,20.2,36,Closed
+2444,7191,Personal Loan,1342471.76,12.51,120,Rejected
+2445,7192,Car Loan,62195.95,15.93,120,Active
+2446,7193,Mortgage,1759903.95,12.27,12,Closed
+2447,7195,Business Loan,1325144.76,21.52,24,Closed
+2448,7196,Business Loan,1781201.75,17.27,84,Approved
+2449,7200,Personal Loan,686670.24,11.35,12,Approved
+2450,7201,Car Loan,1852376.9,21.8,48,Closed
+2451,7206,Business Loan,515350.42,7.64,240,Closed
+2452,7209,Mortgage,335573.26,14.72,84,Rejected
+2453,7210,Mortgage,514947.69,14.95,24,Rejected
+2454,7211,Car Loan,1370556.71,17.81,84,Rejected
+2455,7213,Car Loan,194569.65,16.03,36,Closed
+2456,7216,Personal Loan,610053.91,19.17,240,Closed
+2457,7219,Business Loan,520212.98,17.6,36,Closed
+2458,7220,Personal Loan,314042.56,9.37,12,Closed
+2459,7222,Personal Loan,958284.52,18.32,240,Closed
+2460,7223,Car Loan,1997094.88,20.03,120,Active
+2461,7224,Personal Loan,658718.93,7.28,120,Closed
+2462,7225,Mortgage,1827762.88,20.09,120,Rejected
+2463,7227,Business Loan,173075.58,9.62,24,Approved
+2464,7228,Personal Loan,226981.35,15.26,12,Closed
+2465,7233,Mortgage,879738.91,6.88,180,Closed
+2466,7234,Business Loan,680704.08,14.93,180,Approved
+2467,7236,Car Loan,252896.52,17.55,24,Active
+2468,7238,Mortgage,103881.15,18.71,180,Active
+2469,7242,Mortgage,1777000.16,18.56,240,Approved
+2470,7243,Car Loan,1082965.1,8.12,120,Closed
+2471,7246,Business Loan,1245361.66,17.62,24,Active
+2472,7250,Car Loan,1788208.32,5.68,36,Active
+2473,7251,Mortgage,1131362.38,17.41,120,Closed
+2474,7252,Car Loan,338076.49,7.15,120,Approved
+2475,7260,Mortgage,475881.4,12.86,180,Approved
+2476,7263,Mortgage,1368347.66,7.15,36,Active
+2477,7267,Personal Loan,1107637.17,19.59,48,Closed
+2478,7269,Personal Loan,377044.22,14.71,24,Closed
+2479,7270,Mortgage,62043.49,19.58,120,Closed
+2480,7274,Personal Loan,1035660.08,10.98,180,Closed
+2481,7276,Personal Loan,270651.11,16.79,48,Active
+2482,7279,Car Loan,1563765.31,8.55,36,Rejected
+2483,7280,Personal Loan,692067.82,16.55,36,Closed
+2484,7281,Business Loan,1164204.31,5.57,84,Rejected
+2485,7284,Personal Loan,645878.07,15.99,84,Approved
+2486,7285,Mortgage,1342173.56,5.55,120,Closed
+2487,7287,Car Loan,1236451.54,21.29,60,Active
+2488,7293,Car Loan,1086870.11,7.63,36,Approved
+2489,7304,Car Loan,1323004.86,16.45,48,Closed
+2490,7308,Mortgage,1672064.5,13.17,84,Rejected
+2491,7309,Mortgage,188766.28,11.85,240,Active
+2492,7313,Business Loan,1601517.27,11.52,180,Approved
+2493,7322,Mortgage,507689.46,12.39,48,Closed
+2494,7324,Personal Loan,1236828.6,19.62,120,Rejected
+2495,7327,Business Loan,374055.17,7.36,60,Rejected
+2496,7328,Personal Loan,81615.74,15.28,48,Rejected
+2497,7329,Business Loan,897266.98,21.43,180,Approved
+2498,7340,Personal Loan,26502.59,10.18,60,Active
+2499,7343,Car Loan,1644337.71,13.26,120,Closed
+2500,7347,Mortgage,1812105.94,13.43,180,Approved
+2501,7349,Car Loan,1130862.19,19.66,180,Approved
+2502,7350,Business Loan,198287.16,21.61,24,Approved
+2503,7353,Car Loan,1363415.09,11.68,48,Rejected
+2504,7355,Personal Loan,870010.58,9.66,12,Rejected
+2505,7361,Personal Loan,1696827.53,10.16,60,Approved
+2506,7363,Business Loan,1485368.64,8.25,12,Rejected
+2507,7365,Personal Loan,1124497.68,6.14,180,Closed
+2508,7367,Personal Loan,101426.35,12.72,24,Rejected
+2509,7369,Personal Loan,1009642.93,5.78,240,Active
+2510,7372,Business Loan,141818.85,19.42,12,Rejected
+2511,7374,Business Loan,673579.27,9.89,84,Closed
+2512,7375,Personal Loan,495973.76,12.23,48,Rejected
+2513,7377,Business Loan,1278594.41,21.56,48,Active
+2514,7378,Personal Loan,629339.06,8.65,180,Closed
+2515,7379,Personal Loan,475752.04,15.3,36,Active
+2516,7385,Personal Loan,1310573.03,17.07,60,Rejected
+2517,7390,Personal Loan,494416.91,7.01,180,Active
+2518,7396,Mortgage,455342.89,7.97,48,Closed
+2519,7404,Mortgage,1429292.8,14.75,180,Active
+2520,7406,Mortgage,1974896.08,13.85,84,Rejected
+2521,7407,Personal Loan,646659.86,21.2,36,Approved
+2522,7410,Business Loan,30302.03,14.23,240,Active
+2523,7411,Mortgage,1016965.82,16.32,36,Closed
+2524,7412,Car Loan,1279841.54,21.6,240,Active
+2525,7413,Personal Loan,1883979.69,14.55,12,Rejected
+2526,7414,Personal Loan,1176906.84,10.23,60,Rejected
+2527,7416,Personal Loan,557461.34,18.22,84,Closed
+2528,7419,Mortgage,1325314.68,14.04,12,Approved
+2529,7420,Personal Loan,558344.47,15.58,180,Approved
+2530,7422,Mortgage,1223730.22,9.19,60,Approved
+2531,7423,Car Loan,1477018.32,6.36,24,Closed
+2532,7425,Business Loan,1419812.05,8.56,48,Active
+2533,7436,Car Loan,1832047.07,17.91,48,Rejected
+2534,7441,Business Loan,595747.76,16.86,48,Active
+2535,7442,Personal Loan,1948975.75,19.39,180,Approved
+2536,7459,Business Loan,874123.02,14.63,180,Closed
+2537,7465,Mortgage,293536.24,7.13,84,Rejected
+2538,7470,Personal Loan,665181.72,15.62,84,Closed
+2539,7471,Car Loan,1983208.93,17.04,180,Approved
+2540,7473,Business Loan,1378791.9,17.15,36,Closed
+2541,7474,Business Loan,1876808.51,9.18,84,Active
+2542,7475,Personal Loan,100413.56,8.17,60,Rejected
+2543,7478,Personal Loan,1290331.52,13.81,48,Active
+2544,7481,Car Loan,556942.35,9.91,120,Closed
+2545,7482,Personal Loan,1018206.5,5.78,24,Rejected
+2546,7487,Car Loan,392720.34,19.46,36,Rejected
+2547,7488,Business Loan,152286.51,14.75,84,Active
+2548,7492,Personal Loan,1193763.08,18.75,84,Active
+2549,7493,Personal Loan,329859.0,5.57,120,Approved
+2550,7496,Business Loan,1372393.61,21.7,60,Closed
+2551,7497,Car Loan,448081.42,5.01,120,Rejected
+2552,7506,Personal Loan,284439.83,16.15,24,Rejected
+2553,7510,Personal Loan,1354773.66,5.01,60,Active
+2554,7516,Personal Loan,1878214.99,13.06,180,Approved
+2555,7519,Personal Loan,49645.93,9.8,12,Rejected
+2556,7523,Mortgage,1772719.36,8.13,24,Active
+2557,7526,Mortgage,562762.66,12.4,60,Rejected
+2558,7529,Mortgage,1298721.35,11.88,180,Active
+2559,7533,Car Loan,1433999.88,19.28,36,Rejected
+2560,7535,Car Loan,745219.68,8.64,24,Closed
+2561,7538,Business Loan,659251.85,17.84,240,Rejected
+2562,7539,Personal Loan,417277.23,15.39,240,Closed
+2563,7542,Personal Loan,185651.52,17.79,240,Approved
+2564,7549,Car Loan,1844683.47,19.81,240,Rejected
+2565,7550,Car Loan,948942.24,5.42,36,Approved
+2566,7552,Mortgage,533567.47,21.61,12,Rejected
+2567,7556,Business Loan,1290902.69,13.57,24,Active
+2568,7557,Personal Loan,712537.46,11.64,120,Active
+2569,7559,Mortgage,656965.42,19.18,60,Active
+2570,7561,Car Loan,821287.97,21.77,48,Approved
+2571,7565,Personal Loan,681596.09,18.61,120,Closed
+2572,7567,Personal Loan,935297.61,19.12,240,Active
+2573,7568,Business Loan,574519.48,15.2,48,Rejected
+2574,7573,Car Loan,155301.55,12.29,48,Rejected
+2575,7575,Mortgage,787046.98,9.02,12,Approved
+2576,7576,Personal Loan,479438.3,10.88,48,Approved
+2577,7577,Personal Loan,1725838.8,15.51,84,Active
+2578,7581,Mortgage,1814434.58,12.39,84,Approved
+2579,7582,Mortgage,583233.21,21.84,60,Active
+2580,7586,Personal Loan,1752423.49,10.06,180,Active
+2581,7591,Personal Loan,1106536.37,19.09,60,Closed
+2582,7593,Car Loan,1375060.48,19.69,12,Active
+2583,7594,Mortgage,1931298.08,21.12,24,Closed
+2584,7597,Car Loan,1987320.84,14.51,48,Rejected
+2585,7600,Mortgage,1477463.82,19.14,24,Rejected
+2586,7604,Personal Loan,347462.56,20.18,120,Closed
+2587,7606,Personal Loan,1245197.74,10.72,84,Approved
+2588,7611,Car Loan,299131.72,18.03,240,Rejected
+2589,7616,Personal Loan,1016662.51,20.68,120,Closed
+2590,7618,Personal Loan,714783.49,21.71,180,Closed
+2591,7625,Mortgage,741688.1,19.33,180,Active
+2592,7628,Business Loan,936515.83,18.47,36,Approved
+2593,7630,Business Loan,706466.48,12.92,24,Approved
+2594,7631,Personal Loan,826701.54,13.18,240,Rejected
+2595,7633,Mortgage,1453351.28,18.39,120,Rejected
+2596,7635,Car Loan,1168654.92,7.76,36,Closed
+2597,7642,Car Loan,563516.35,12.11,36,Closed
+2598,7644,Business Loan,1373802.61,7.16,12,Approved
+2599,7648,Car Loan,1851413.64,15.52,24,Closed
+2600,7653,Car Loan,1575354.47,8.33,12,Closed
+2601,7658,Car Loan,511385.32,18.49,36,Active
+2602,7662,Mortgage,384278.04,18.59,120,Rejected
+2603,7689,Car Loan,1247926.36,9.38,84,Rejected
+2604,7690,Personal Loan,720638.97,13.4,84,Rejected
+2605,7692,Business Loan,808754.52,16.0,120,Approved
+2606,7693,Business Loan,255315.96,11.56,12,Closed
+2607,7696,Car Loan,1343239.14,7.64,48,Rejected
+2608,7697,Car Loan,218637.61,20.35,60,Active
+2609,7698,Personal Loan,130649.48,15.82,84,Active
+2610,7701,Personal Loan,477263.52,11.21,60,Approved
+2611,7703,Business Loan,1060994.21,19.03,240,Closed
+2612,7705,Business Loan,1492611.27,12.6,120,Closed
+2613,7706,Personal Loan,1218373.48,21.38,24,Approved
+2614,7710,Personal Loan,1120896.17,8.16,180,Active
+2615,7711,Mortgage,94391.44,9.51,180,Closed
+2616,7713,Mortgage,709879.99,9.77,24,Approved
+2617,7714,Personal Loan,334543.9,15.48,240,Approved
+2618,7716,Mortgage,459438.1,5.26,84,Active
+2619,7718,Business Loan,769648.15,14.86,120,Active
+2620,7722,Mortgage,417739.18,21.73,180,Approved
+2621,7726,Car Loan,467451.8,18.06,12,Closed
+2622,7728,Car Loan,1936448.16,8.35,120,Rejected
+2623,7731,Mortgage,1692933.26,7.52,24,Approved
+2624,7732,Personal Loan,440939.9,19.61,48,Active
+2625,7739,Car Loan,1974663.08,17.15,48,Rejected
+2626,7743,Business Loan,1784469.55,16.64,120,Active
+2627,7750,Car Loan,1737382.99,6.13,120,Rejected
+2628,7751,Mortgage,1717668.66,10.8,84,Approved
+2629,7754,Mortgage,675810.61,11.23,36,Rejected
+2630,7755,Business Loan,1452686.94,5.17,48,Active
+2631,7756,Mortgage,1964767.59,16.86,48,Approved
+2632,7758,Car Loan,721289.11,10.3,24,Closed
+2633,7765,Personal Loan,1941689.2,8.99,180,Active
+2634,7766,Car Loan,1182255.84,20.25,180,Rejected
+2635,7767,Mortgage,1826631.31,5.6,120,Closed
+2636,7769,Mortgage,1793798.76,15.67,24,Active
+2637,7770,Personal Loan,165557.74,8.83,240,Approved
+2638,7771,Car Loan,1129386.49,14.08,24,Rejected
+2639,7772,Personal Loan,1260477.04,13.32,180,Approved
+2640,7774,Personal Loan,1644830.92,15.17,36,Active
+2641,7777,Mortgage,1919010.8,16.66,240,Closed
+2642,7782,Car Loan,1269459.11,20.33,180,Active
+2643,7789,Business Loan,1249895.41,16.4,240,Active
+2644,7790,Business Loan,151427.54,20.15,24,Rejected
+2645,7791,Business Loan,375194.54,17.88,36,Rejected
+2646,7799,Business Loan,520789.33,9.7,84,Approved
+2647,7800,Personal Loan,1585354.93,7.87,36,Closed
+2648,7802,Personal Loan,981140.59,15.04,240,Rejected
+2649,7803,Car Loan,697616.83,12.48,60,Closed
+2650,7812,Car Loan,1429510.3,21.35,24,Active
+2651,7814,Car Loan,1707854.93,12.61,180,Closed
+2652,7817,Personal Loan,981723.23,10.31,24,Approved
+2653,7819,Personal Loan,230004.99,19.34,180,Rejected
+2654,7820,Mortgage,238076.87,10.36,12,Active
+2655,7822,Personal Loan,1216843.49,13.53,120,Rejected
+2656,7825,Car Loan,878672.83,9.33,24,Rejected
+2657,7830,Car Loan,1735280.95,19.8,120,Active
+2658,7837,Business Loan,422983.12,9.74,240,Active
+2659,7842,Mortgage,317360.34,9.63,84,Rejected
+2660,7844,Car Loan,1518041.72,13.64,24,Approved
+2661,7849,Personal Loan,722145.54,17.49,36,Rejected
+2662,7856,Car Loan,1218692.31,18.83,180,Approved
+2663,7857,Car Loan,340349.82,14.5,60,Closed
+2664,7861,Mortgage,82292.58,17.18,12,Approved
+2665,7862,Mortgage,1279763.8,20.4,120,Active
+2666,7863,Personal Loan,296973.63,20.58,36,Approved
+2667,7865,Business Loan,1258175.21,20.52,48,Active
+2668,7866,Business Loan,186102.25,5.45,36,Active
+2669,7872,Mortgage,1504314.62,15.23,36,Active
+2670,7874,Business Loan,1900470.42,16.31,120,Closed
+2671,7876,Car Loan,1741966.19,8.86,120,Closed
+2672,7877,Personal Loan,1453427.96,10.21,12,Rejected
+2673,7878,Mortgage,592717.58,11.54,36,Closed
+2674,7884,Car Loan,998103.89,18.04,60,Closed
+2675,7888,Car Loan,65535.22,19.35,24,Active
+2676,7889,Personal Loan,1614557.14,12.81,60,Closed
+2677,7892,Personal Loan,1358390.64,18.31,12,Approved
+2678,7893,Business Loan,685299.67,21.38,60,Active
+2679,7894,Personal Loan,94431.71,15.37,24,Approved
+2680,7897,Business Loan,245145.39,15.86,48,Rejected
+2681,7898,Personal Loan,397735.14,21.33,180,Rejected
+2682,7900,Personal Loan,131044.44,13.44,48,Rejected
+2683,7903,Car Loan,736286.71,15.85,48,Closed
+2684,7907,Business Loan,1473611.82,6.22,36,Rejected
+2685,7908,Mortgage,1842622.78,18.23,180,Closed
+2686,7911,Business Loan,379346.87,21.07,24,Approved
+2687,7913,Car Loan,790084.99,14.96,180,Approved
+2688,7916,Business Loan,596285.87,9.11,12,Rejected
+2689,7917,Personal Loan,1692432.76,19.89,84,Approved
+2690,7921,Mortgage,1034197.59,5.68,60,Rejected
+2691,7922,Mortgage,438021.9,10.7,24,Approved
+2692,7923,Car Loan,1259583.08,20.52,180,Rejected
+2693,7926,Car Loan,1373689.12,17.91,36,Rejected
+2694,7928,Personal Loan,230748.7,5.36,60,Approved
+2695,7935,Car Loan,1823032.46,5.35,84,Active
+2696,7936,Personal Loan,846550.77,16.78,60,Rejected
+2697,7939,Car Loan,817567.98,8.6,180,Rejected
+2698,7945,Business Loan,575271.06,20.98,180,Approved
+2699,7946,Personal Loan,1857435.16,17.33,60,Closed
+2700,7947,Personal Loan,1228999.91,16.69,84,Active
+2701,7948,Business Loan,112093.77,6.36,180,Active
+2702,7951,Personal Loan,1243313.85,5.97,24,Approved
+2703,7963,Business Loan,1204540.08,5.9,180,Closed
+2704,7964,Personal Loan,275184.78,18.14,60,Rejected
+2705,7965,Personal Loan,61638.36,10.63,12,Approved
+2706,7968,Car Loan,1525688.91,10.04,24,Closed
+2707,7970,Personal Loan,1516867.9,10.95,180,Approved
+2708,7971,Business Loan,842427.29,16.38,180,Active
+2709,7974,Mortgage,79859.41,7.64,180,Active
+2710,7976,Mortgage,412775.74,6.92,36,Rejected
+2711,7980,Business Loan,648581.39,11.85,120,Rejected
+2712,7981,Personal Loan,553998.71,20.28,180,Closed
+2713,7982,Mortgage,1426304.72,8.03,48,Closed
+2714,7986,Car Loan,1828664.2,10.35,60,Closed
+2715,7991,Mortgage,797820.9,14.1,84,Approved
+2716,7992,Car Loan,86421.29,17.99,240,Active
+2717,7994,Car Loan,1232509.52,17.53,48,Rejected
+2718,7999,Mortgage,931938.24,18.59,48,Active
+2719,8000,Car Loan,457113.95,10.72,48,Active
+2720,8001,Personal Loan,110632.77,19.11,84,Closed
+2721,8003,Business Loan,1606667.5,12.05,48,Approved
+2722,8007,Mortgage,1481411.47,7.57,180,Closed
+2723,8009,Personal Loan,699485.27,18.69,12,Closed
+2724,8012,Business Loan,710729.61,9.93,12,Approved
+2725,8013,Business Loan,136695.79,17.86,240,Rejected
+2726,8014,Business Loan,309724.05,17.14,36,Active
+2727,8017,Personal Loan,431416.91,8.88,48,Active
+2728,8023,Car Loan,1429301.35,12.97,180,Closed
+2729,8030,Mortgage,1708091.01,7.93,24,Approved
+2730,8035,Personal Loan,213614.11,13.97,120,Active
+2731,8041,Mortgage,691745.86,10.75,36,Active
+2732,8043,Business Loan,316292.96,15.48,24,Approved
+2733,8047,Personal Loan,1425800.65,17.21,36,Rejected
+2734,8048,Business Loan,335465.72,10.58,120,Active
+2735,8049,Personal Loan,371772.95,11.88,120,Rejected
+2736,8052,Car Loan,1257591.83,14.94,24,Closed
+2737,8053,Personal Loan,659754.07,17.53,36,Rejected
+2738,8054,Personal Loan,475972.16,11.02,180,Approved
+2739,8055,Car Loan,1008683.97,21.2,36,Rejected
+2740,8057,Mortgage,1593085.99,18.68,24,Approved
+2741,8058,Business Loan,1767647.2,5.58,24,Active
+2742,8059,Business Loan,1719002.46,9.66,36,Closed
+2743,8061,Car Loan,1681377.15,9.97,240,Approved
+2744,8063,Mortgage,745161.41,12.09,84,Active
+2745,8067,Business Loan,1914050.95,9.68,60,Closed
+2746,8068,Business Loan,584072.96,20.24,84,Approved
+2747,8073,Personal Loan,1882608.83,9.97,48,Closed
+2748,8076,Car Loan,1356506.49,10.07,180,Rejected
+2749,8079,Mortgage,1991576.3,19.32,36,Approved
+2750,8080,Business Loan,611250.91,9.18,240,Closed
+2751,8082,Business Loan,671342.11,16.9,240,Closed
+2752,8083,Mortgage,572091.0,20.87,180,Rejected
+2753,8087,Personal Loan,1948200.75,9.47,84,Approved
+2754,8088,Car Loan,413922.43,12.16,48,Rejected
+2755,8089,Business Loan,327642.18,13.72,12,Rejected
+2756,8091,Car Loan,1061003.86,19.16,84,Rejected
+2757,8093,Personal Loan,1843212.59,5.08,180,Closed
+2758,8095,Personal Loan,1014696.22,10.4,36,Rejected
+2759,8106,Business Loan,1527715.63,10.95,24,Rejected
+2760,8107,Personal Loan,1422115.55,5.05,48,Approved
+2761,8110,Business Loan,1191017.77,18.36,36,Rejected
+2762,8112,Business Loan,1123023.46,5.79,180,Approved
+2763,8113,Personal Loan,383325.35,20.79,84,Approved
+2764,8118,Car Loan,1349356.88,7.32,120,Approved
+2765,8120,Business Loan,1060114.03,10.15,36,Approved
+2766,8121,Personal Loan,824080.23,17.98,48,Rejected
+2767,8122,Car Loan,1134031.74,21.77,48,Approved
+2768,8125,Personal Loan,107822.61,19.83,240,Closed
+2769,8129,Business Loan,745467.17,16.5,36,Closed
+2770,8136,Mortgage,1147853.68,14.84,84,Rejected
+2771,8153,Mortgage,1390510.02,20.62,48,Rejected
+2772,8154,Car Loan,1767843.04,15.3,180,Rejected
+2773,8161,Car Loan,1540684.05,20.28,240,Closed
+2774,8163,Business Loan,756540.49,16.83,24,Rejected
+2775,8165,Mortgage,979409.51,19.0,120,Closed
+2776,8166,Personal Loan,538116.54,20.86,180,Approved
+2777,8172,Business Loan,497290.78,15.91,24,Rejected
+2778,8173,Car Loan,672172.72,7.94,120,Approved
+2779,8178,Business Loan,181156.43,5.33,12,Rejected
+2780,8181,Car Loan,1720338.66,16.9,48,Active
+2781,8183,Personal Loan,1407653.92,18.21,60,Rejected
+2782,8184,Car Loan,770877.86,17.88,84,Active
+2783,8185,Car Loan,347113.99,20.25,48,Approved
+2784,8192,Mortgage,513786.39,20.23,84,Active
+2785,8206,Car Loan,1954667.31,5.37,120,Closed
+2786,8208,Personal Loan,1268633.77,17.14,120,Approved
+2787,8218,Mortgage,1786464.46,6.43,60,Closed
+2788,8221,Car Loan,752872.35,9.58,36,Active
+2789,8224,Mortgage,1355608.26,13.99,120,Approved
+2790,8225,Mortgage,214230.41,7.33,24,Approved
+2791,8227,Mortgage,291773.58,20.5,120,Rejected
+2792,8230,Mortgage,1232642.82,19.56,84,Approved
+2793,8231,Mortgage,1286813.57,13.47,48,Approved
+2794,8232,Personal Loan,251715.04,16.11,120,Rejected
+2795,8235,Personal Loan,1037743.33,11.7,36,Active
+2796,8236,Personal Loan,69629.63,20.16,36,Active
+2797,8237,Personal Loan,1565730.32,15.88,12,Active
+2798,8238,Car Loan,1486502.19,13.33,48,Rejected
+2799,8240,Mortgage,642982.87,19.5,180,Closed
+2800,8245,Mortgage,518802.1,15.51,36,Active
+2801,8253,Personal Loan,656719.06,14.96,60,Active
+2802,8259,Business Loan,1359405.58,9.83,36,Active
+2803,8261,Car Loan,854463.63,15.74,240,Rejected
+2804,8262,Personal Loan,1359575.69,8.58,60,Active
+2805,8265,Mortgage,1080665.49,19.9,84,Approved
+2806,8275,Mortgage,1764249.68,7.37,36,Closed
+2807,8277,Business Loan,1673740.8,12.28,36,Approved
+2808,8278,Car Loan,92191.83,9.97,12,Rejected
+2809,8280,Business Loan,971241.45,15.23,12,Active
+2810,8283,Mortgage,637460.76,16.16,240,Closed
+2811,8285,Personal Loan,933409.14,7.83,84,Active
+2812,8289,Mortgage,249394.54,8.84,120,Rejected
+2813,8300,Car Loan,87992.43,11.95,12,Active
+2814,8301,Mortgage,479060.08,7.27,120,Rejected
+2815,8302,Mortgage,716426.89,8.89,24,Approved
+2816,8306,Business Loan,622369.08,17.27,24,Rejected
+2817,8308,Business Loan,1674133.96,17.31,240,Rejected
+2818,8309,Mortgage,496200.8,19.62,24,Rejected
+2819,8316,Mortgage,1784394.86,14.57,36,Active
+2820,8319,Business Loan,1817937.37,11.55,24,Active
+2821,8321,Mortgage,1259819.89,5.93,240,Rejected
+2822,8322,Personal Loan,659708.52,17.2,36,Rejected
+2823,8332,Car Loan,177766.82,5.11,12,Rejected
+2824,8344,Car Loan,1572782.03,18.25,12,Rejected
+2825,8346,Car Loan,1903887.26,15.07,120,Approved
+2826,8352,Business Loan,1547961.74,6.87,36,Rejected
+2827,8354,Mortgage,571188.99,15.04,180,Active
+2828,8355,Personal Loan,454843.91,19.78,120,Rejected
+2829,8361,Business Loan,1436384.16,18.96,60,Closed
+2830,8374,Personal Loan,1748926.79,19.96,84,Active
+2831,8375,Mortgage,1655776.64,12.98,84,Closed
+2832,8378,Personal Loan,365303.65,8.85,120,Rejected
+2833,8385,Mortgage,1335416.4,5.29,180,Approved
+2834,8396,Car Loan,669816.72,17.63,60,Rejected
+2835,8401,Business Loan,1219361.22,17.43,180,Active
+2836,8404,Mortgage,1414374.02,20.25,60,Approved
+2837,8406,Mortgage,1784455.17,8.51,24,Closed
+2838,8407,Mortgage,178121.7,5.1,24,Active
+2839,8409,Mortgage,57246.92,15.97,120,Active
+2840,8410,Mortgage,1502438.67,20.05,180,Rejected
+2841,8412,Car Loan,1205057.98,21.53,240,Approved
+2842,8413,Personal Loan,170321.01,18.0,180,Approved
+2843,8417,Personal Loan,1678580.1,10.24,180,Closed
+2844,8418,Car Loan,1367466.46,19.16,180,Closed
+2845,8419,Car Loan,894847.51,6.28,180,Approved
+2846,8420,Personal Loan,349640.38,6.76,36,Active
+2847,8421,Business Loan,347601.61,19.59,120,Approved
+2848,8422,Car Loan,1241717.91,12.18,24,Rejected
+2849,8423,Car Loan,1507598.03,7.73,240,Closed
+2850,8425,Car Loan,720618.95,13.89,48,Rejected
+2851,8426,Business Loan,1387774.49,15.28,36,Closed
+2852,8429,Personal Loan,757825.89,16.11,240,Approved
+2853,8430,Personal Loan,221018.02,18.93,36,Rejected
+2854,8433,Business Loan,1002687.75,17.13,36,Approved
+2855,8440,Personal Loan,1900777.03,20.66,48,Rejected
+2856,8441,Mortgage,150561.06,21.23,60,Active
+2857,8444,Mortgage,1934888.22,21.51,240,Active
+2858,8445,Personal Loan,987654.44,13.71,240,Active
+2859,8447,Car Loan,1489109.6,18.9,120,Active
+2860,8452,Mortgage,589456.04,19.07,120,Rejected
+2861,8453,Mortgage,188058.92,5.57,24,Closed
+2862,8456,Car Loan,316158.04,10.46,12,Approved
+2863,8457,Mortgage,1678407.65,9.91,84,Approved
+2864,8458,Car Loan,1352223.96,12.76,12,Rejected
+2865,8462,Car Loan,1712053.49,14.42,240,Approved
+2866,8463,Business Loan,331584.85,21.69,84,Approved
+2867,8467,Mortgage,1732427.6,6.74,12,Active
+2868,8470,Personal Loan,1459058.76,20.64,180,Rejected
+2869,8471,Personal Loan,1226609.56,9.24,12,Rejected
+2870,8473,Business Loan,48302.68,15.74,84,Active
+2871,8477,Business Loan,581458.81,9.7,48,Rejected
+2872,8482,Car Loan,261163.68,9.06,36,Rejected
+2873,8484,Personal Loan,1151077.14,21.1,36,Closed
+2874,8489,Car Loan,564597.41,10.09,180,Closed
+2875,8495,Mortgage,1179087.47,10.64,120,Closed
+2876,8502,Business Loan,1811982.95,18.46,120,Approved
+2877,8508,Business Loan,1096802.17,19.09,180,Approved
+2878,8512,Car Loan,82910.84,9.06,84,Rejected
+2879,8515,Business Loan,701319.26,6.73,120,Approved
+2880,8518,Personal Loan,1095749.72,15.72,12,Approved
+2881,8521,Personal Loan,220122.2,21.81,84,Closed
+2882,8522,Car Loan,590597.35,16.75,84,Closed
+2883,8523,Business Loan,99181.84,17.3,60,Approved
+2884,8525,Mortgage,197802.02,12.29,24,Rejected
+2885,8528,Mortgage,816536.55,11.21,24,Approved
+2886,8529,Business Loan,83745.27,6.81,24,Rejected
+2887,8531,Mortgage,966441.4,7.59,36,Active
+2888,8532,Business Loan,681962.17,18.94,120,Rejected
+2889,8533,Business Loan,99762.27,7.21,60,Active
+2890,8534,Personal Loan,1100379.74,7.81,24,Rejected
+2891,8536,Business Loan,1468782.94,16.2,180,Approved
+2892,8542,Mortgage,1975654.68,6.92,180,Active
+2893,8548,Mortgage,1315624.42,6.4,240,Rejected
+2894,8549,Personal Loan,184981.24,9.54,240,Active
+2895,8550,Mortgage,467430.79,20.22,48,Rejected
+2896,8552,Personal Loan,506024.84,7.56,48,Approved
+2897,8553,Business Loan,1408252.04,20.6,12,Closed
+2898,8557,Business Loan,210333.31,5.1,84,Closed
+2899,8561,Personal Loan,1502259.49,21.97,36,Closed
+2900,8562,Personal Loan,706449.44,11.41,36,Approved
+2901,8564,Business Loan,249775.61,9.45,60,Rejected
+2902,8565,Business Loan,874601.53,6.68,180,Approved
+2903,8568,Car Loan,416744.9,5.24,12,Active
+2904,8573,Mortgage,39197.09,7.26,240,Active
+2905,8576,Car Loan,722941.4,13.29,24,Approved
+2906,8577,Business Loan,1312880.49,8.16,24,Approved
+2907,8578,Personal Loan,1182595.38,19.98,48,Closed
+2908,8581,Personal Loan,722416.47,7.49,24,Approved
+2909,8587,Car Loan,814769.97,10.53,60,Approved
+2910,8589,Business Loan,472336.15,5.18,24,Active
+2911,8590,Personal Loan,439126.98,12.39,120,Rejected
+2912,8594,Business Loan,833854.17,15.8,180,Closed
+2913,8596,Car Loan,535890.42,7.86,24,Closed
+2914,8598,Car Loan,170314.85,13.03,24,Closed
+2915,8604,Business Loan,1629423.6,13.17,240,Rejected
+2916,8611,Mortgage,1698234.81,21.05,84,Approved
+2917,8613,Mortgage,1683379.05,17.2,84,Rejected
+2918,8614,Personal Loan,1372314.46,20.31,12,Closed
+2919,8616,Personal Loan,487942.24,5.97,48,Rejected
+2920,8618,Business Loan,1612931.66,13.29,84,Rejected
+2921,8619,Mortgage,1363185.68,21.3,36,Rejected
+2922,8622,Business Loan,1758691.81,9.18,36,Approved
+2923,8624,Mortgage,269482.07,12.97,48,Closed
+2924,8625,Personal Loan,923678.88,7.09,12,Active
+2925,8628,Car Loan,1138722.63,13.45,240,Approved
+2926,8629,Business Loan,1397096.94,15.12,120,Active
+2927,8631,Car Loan,1244348.2,13.61,36,Closed
+2928,8633,Mortgage,1631454.61,10.26,36,Active
+2929,8635,Business Loan,390180.77,9.9,180,Rejected
+2930,8642,Mortgage,154220.66,10.33,24,Rejected
+2931,8647,Business Loan,1117270.11,16.48,60,Approved
+2932,8648,Personal Loan,475239.13,9.55,84,Rejected
+2933,8651,Personal Loan,265852.62,8.99,240,Rejected
+2934,8652,Personal Loan,146341.51,21.87,12,Rejected
+2935,8654,Business Loan,800787.79,17.02,60,Active
+2936,8657,Car Loan,33370.03,6.68,120,Rejected
+2937,8662,Business Loan,696521.0,20.81,36,Rejected
+2938,8663,Business Loan,951654.7,20.07,120,Rejected
+2939,8665,Personal Loan,1770151.91,18.97,84,Approved
+2940,8677,Car Loan,120532.23,6.39,120,Active
+2941,8679,Mortgage,411292.4,8.81,48,Active
+2942,8680,Personal Loan,53103.76,14.86,24,Approved
+2943,8681,Mortgage,1734464.02,16.77,60,Approved
+2944,8683,Personal Loan,569040.66,5.58,120,Active
+2945,8684,Car Loan,214401.07,7.44,36,Active
+2946,8685,Car Loan,1025598.68,19.86,60,Approved
+2947,8691,Personal Loan,766955.84,10.13,48,Active
+2948,8697,Car Loan,1521189.22,8.31,12,Rejected
+2949,8702,Mortgage,1819886.21,12.59,60,Approved
+2950,8707,Car Loan,523559.77,20.11,180,Approved
+2951,8708,Car Loan,1411442.07,21.2,84,Approved
+2952,8709,Mortgage,1533870.0,10.71,36,Rejected
+2953,8710,Car Loan,1973364.76,18.93,12,Closed
+2954,8716,Business Loan,275947.37,13.47,24,Active
+2955,8722,Mortgage,1932566.4,10.7,24,Closed
+2956,8723,Mortgage,324358.39,15.9,24,Rejected
+2957,8732,Business Loan,147929.68,11.57,36,Rejected
+2958,8743,Car Loan,1060324.26,14.01,24,Approved
+2959,8746,Mortgage,624228.47,8.82,36,Rejected
+2960,8752,Business Loan,467341.98,17.17,24,Closed
+2961,8766,Car Loan,1065614.53,10.04,84,Rejected
+2962,8773,Business Loan,1894150.62,7.04,180,Approved
+2963,8776,Business Loan,1759905.34,18.18,36,Approved
+2964,8779,Personal Loan,1828051.5,6.61,120,Active
+2965,8780,Personal Loan,60562.73,17.37,36,Rejected
+2966,8781,Business Loan,284863.79,5.46,60,Active
+2967,8786,Business Loan,1140050.69,21.63,240,Active
+2968,8787,Mortgage,45485.43,11.24,84,Active
+2969,8789,Car Loan,1108238.57,14.6,240,Approved
+2970,8790,Business Loan,1591843.15,7.82,12,Closed
+2971,8793,Personal Loan,749735.14,9.05,12,Rejected
+2972,8795,Car Loan,1125169.52,16.65,48,Active
+2973,8814,Personal Loan,1098986.05,19.42,240,Rejected
+2974,8820,Car Loan,1953883.62,10.13,48,Closed
+2975,8821,Mortgage,727080.73,6.12,48,Active
+2976,8824,Car Loan,599275.13,13.81,60,Approved
+2977,8825,Car Loan,262669.44,5.39,60,Closed
+2978,8829,Personal Loan,893417.99,19.78,180,Rejected
+2979,8830,Car Loan,1337660.21,10.22,60,Active
+2980,8834,Mortgage,39043.24,17.44,84,Rejected
+2981,8837,Mortgage,922977.65,7.77,120,Closed
+2982,8839,Business Loan,407001.02,8.03,120,Active
+2983,8841,Mortgage,1109629.72,12.76,120,Approved
+2984,8844,Business Loan,1764990.59,19.57,36,Closed
+2985,8847,Mortgage,493098.63,15.78,240,Active
+2986,8848,Mortgage,305640.32,17.95,48,Closed
+2987,8850,Personal Loan,393021.67,18.32,120,Closed
+2988,8854,Business Loan,94903.4,6.86,60,Active
+2989,8855,Mortgage,1448514.13,5.49,240,Closed
+2990,8857,Personal Loan,1828926.8,15.25,60,Approved
+2991,8860,Car Loan,111125.94,14.41,36,Rejected
+2992,8864,Personal Loan,761607.59,17.22,36,Closed
+2993,8866,Business Loan,1530345.51,5.98,120,Active
+2994,8867,Business Loan,50311.22,16.91,36,Approved
+2995,8868,Business Loan,338401.13,8.38,12,Rejected
+2996,8871,Mortgage,1047549.12,16.05,60,Closed
+2997,8873,Business Loan,1347857.1,6.2,120,Rejected
+2998,8879,Car Loan,1113917.03,18.66,180,Rejected
+2999,8880,Business Loan,1718337.43,6.1,48,Active
+3000,8881,Business Loan,597255.45,21.18,48,Rejected
+3001,8883,Personal Loan,1892700.78,10.48,24,Rejected
+3002,8886,Mortgage,37537.97,18.28,84,Closed
+3003,8888,Car Loan,120265.44,12.08,24,Rejected
+3004,8903,Car Loan,1073202.02,20.27,240,Rejected
+3005,8906,Car Loan,1298652.17,18.69,36,Approved
+3006,8908,Mortgage,296391.0,19.71,24,Approved
+3007,8910,Car Loan,1627740.71,14.57,24,Approved
+3008,8921,Personal Loan,1676373.91,9.28,84,Active
+3009,8925,Personal Loan,363335.26,10.05,12,Approved
+3010,8928,Business Loan,1204299.79,9.16,180,Rejected
+3011,8930,Business Loan,1518839.72,15.36,48,Rejected
+3012,8937,Business Loan,364448.79,15.69,84,Rejected
+3013,8939,Business Loan,783341.97,18.05,180,Closed
+3014,8941,Business Loan,513581.1,9.83,60,Rejected
+3015,8942,Personal Loan,446239.85,21.08,180,Closed
+3016,8943,Mortgage,935779.31,13.1,120,Approved
+3017,8946,Business Loan,1771196.16,5.17,36,Active
+3018,8947,Car Loan,715811.27,7.52,84,Active
+3019,8950,Personal Loan,300338.29,7.45,12,Active
+3020,8952,Business Loan,184036.65,18.04,48,Closed
+3021,8954,Personal Loan,469272.24,10.09,120,Closed
+3022,8957,Mortgage,532471.64,9.46,240,Active
+3023,8958,Car Loan,1564968.23,6.93,12,Closed
+3024,8962,Personal Loan,1967283.26,7.99,12,Rejected
+3025,8963,Business Loan,759748.19,12.16,120,Approved
+3026,8965,Business Loan,1155933.65,18.36,120,Active
+3027,8973,Car Loan,1910009.34,6.9,180,Rejected
+3028,8974,Car Loan,913195.0,11.19,240,Active
+3029,8980,Mortgage,974695.39,5.48,240,Approved
+3030,8984,Personal Loan,752365.25,17.3,12,Rejected
+3031,8987,Personal Loan,678123.31,14.88,180,Approved
+3032,8988,Mortgage,990163.61,6.26,120,Approved
+3033,8989,Car Loan,739025.59,7.82,48,Closed
+3034,8995,Personal Loan,1770238.58,6.94,48,Approved
+3035,8997,Car Loan,1793471.69,11.16,24,Active
+3036,8998,Car Loan,115868.68,21.28,120,Rejected
+3037,9000,Personal Loan,1267097.51,13.92,240,Closed
+3038,9001,Business Loan,1533862.92,10.43,36,Closed
+3039,9002,Mortgage,339044.52,5.28,120,Active
+3040,9003,Personal Loan,1738956.13,18.77,24,Approved
+3041,9008,Mortgage,874458.06,5.6,12,Approved
+3042,9010,Mortgage,1605645.25,7.72,12,Rejected
+3043,9015,Mortgage,1391650.41,14.53,36,Active
+3044,9020,Mortgage,374885.22,5.94,120,Rejected
+3045,9022,Business Loan,975916.44,12.95,84,Closed
+3046,9027,Mortgage,857422.0,20.66,24,Active
+3047,9029,Car Loan,1769425.87,17.64,120,Active
+3048,9031,Car Loan,1567546.22,8.59,60,Active
+3049,9032,Mortgage,1870058.77,15.68,24,Active
+3050,9033,Mortgage,707256.2,6.63,36,Closed
+3051,9034,Personal Loan,340501.6,11.67,84,Active
+3052,9038,Personal Loan,1142965.16,15.95,60,Active
+3053,9039,Personal Loan,1387268.11,10.25,48,Approved
+3054,9040,Mortgage,280650.93,15.52,180,Active
+3055,9042,Car Loan,1453735.34,7.59,180,Closed
+3056,9046,Mortgage,623901.58,14.15,120,Rejected
+3057,9047,Business Loan,1370088.07,9.36,36,Approved
+3058,9055,Personal Loan,91820.29,21.17,84,Active
+3059,9057,Personal Loan,1126564.24,18.0,120,Closed
+3060,9064,Mortgage,221034.54,19.21,24,Approved
+3061,9072,Mortgage,1400063.17,17.13,12,Rejected
+3062,9074,Car Loan,160579.78,7.72,48,Active
+3063,9078,Business Loan,939574.33,11.35,120,Rejected
+3064,9079,Mortgage,1821771.55,11.97,12,Active
+3065,9080,Business Loan,115937.81,12.48,36,Approved
+3066,9082,Personal Loan,168311.34,11.34,120,Active
+3067,9083,Business Loan,1150826.17,14.18,120,Approved
+3068,9087,Car Loan,1209130.32,10.67,60,Rejected
+3069,9089,Business Loan,744204.54,14.39,36,Active
+3070,9093,Personal Loan,1044988.29,17.21,36,Active
+3071,9095,Car Loan,1743168.21,5.72,84,Active
+3072,9096,Mortgage,580824.0,21.56,84,Closed
+3073,9100,Mortgage,1409113.87,13.69,180,Closed
+3074,9101,Mortgage,1010536.91,14.6,24,Rejected
+3075,9103,Business Loan,112037.68,12.59,180,Active
+3076,9105,Car Loan,927193.6,9.72,60,Approved
+3077,9107,Car Loan,1988959.14,20.38,24,Closed
+3078,9123,Business Loan,1821625.14,18.69,12,Approved
+3079,9127,Mortgage,1153263.06,9.77,48,Active
+3080,9128,Mortgage,97960.61,5.24,120,Closed
+3081,9130,Mortgage,1969329.66,17.58,24,Approved
+3082,9132,Personal Loan,1891576.76,15.93,120,Rejected
+3083,9133,Business Loan,719569.02,15.0,84,Approved
+3084,9135,Business Loan,415585.84,7.55,36,Approved
+3085,9136,Mortgage,1689136.3,18.55,84,Rejected
+3086,9140,Business Loan,191235.24,14.0,84,Rejected
+3087,9144,Mortgage,466386.89,6.94,120,Approved
+3088,9147,Car Loan,982778.98,18.63,120,Closed
+3089,9148,Business Loan,1138411.76,11.05,120,Rejected
+3090,9153,Car Loan,1549436.83,8.99,180,Approved
+3091,9154,Business Loan,922512.08,21.11,48,Approved
+3092,9155,Car Loan,1107474.87,14.95,36,Closed
+3093,9156,Business Loan,1773717.45,16.25,240,Rejected
+3094,9159,Business Loan,78398.51,11.62,84,Approved
+3095,9162,Car Loan,1546190.91,13.14,60,Closed
+3096,9164,Business Loan,50361.42,7.28,12,Closed
+3097,9166,Mortgage,1211409.81,14.59,60,Rejected
+3098,9169,Business Loan,582930.82,21.74,60,Approved
+3099,9170,Mortgage,684792.45,9.62,84,Rejected
+3100,9174,Personal Loan,256071.82,6.69,12,Active
+3101,9175,Car Loan,1212614.32,21.59,12,Closed
+3102,9176,Car Loan,701967.26,15.09,240,Approved
+3103,9180,Personal Loan,750561.78,14.15,12,Rejected
+3104,9181,Car Loan,1054270.49,5.52,240,Active
+3105,9182,Business Loan,1652224.12,9.31,84,Closed
+3106,9187,Business Loan,30227.96,7.16,12,Active
+3107,9190,Mortgage,1147423.2,8.78,24,Rejected
+3108,9191,Personal Loan,1268392.94,5.41,60,Active
+3109,9196,Personal Loan,1834290.92,9.8,24,Approved
+3110,9201,Personal Loan,1744377.44,20.38,84,Active
+3111,9203,Business Loan,557945.94,20.38,48,Approved
+3112,9205,Personal Loan,1162652.06,11.7,12,Closed
+3113,9207,Personal Loan,22807.38,16.54,84,Closed
+3114,9210,Personal Loan,1245276.09,10.08,48,Approved
+3115,9212,Mortgage,1412466.54,20.62,12,Active
+3116,9220,Mortgage,1247591.77,20.69,48,Approved
+3117,9223,Business Loan,1752752.94,8.43,36,Active
+3118,9225,Business Loan,1859214.79,5.41,36,Closed
+3119,9226,Car Loan,710844.56,6.75,240,Approved
+3120,9227,Car Loan,131773.4,7.95,24,Rejected
+3121,9228,Business Loan,620444.17,20.6,120,Closed
+3122,9238,Car Loan,899777.02,5.05,12,Approved
+3123,9239,Car Loan,1750164.71,6.72,120,Active
+3124,9242,Mortgage,910396.99,21.89,60,Closed
+3125,9244,Business Loan,1671264.54,5.91,120,Active
+3126,9247,Personal Loan,1061889.57,11.22,60,Rejected
+3127,9248,Personal Loan,290318.86,10.71,240,Closed
+3128,9256,Mortgage,353309.33,15.25,12,Active
+3129,9257,Car Loan,1223523.2,8.85,12,Active
+3130,9260,Personal Loan,1198921.75,14.52,12,Approved
+3131,9263,Car Loan,687844.28,18.0,84,Closed
+3132,9264,Mortgage,1920249.27,10.05,24,Rejected
+3133,9266,Mortgage,690185.43,11.61,24,Rejected
+3134,9271,Car Loan,165173.87,6.88,36,Approved
+3135,9274,Car Loan,1386669.66,20.55,12,Active
+3136,9277,Business Loan,928431.45,12.2,120,Active
+3137,9282,Business Loan,1387275.77,12.76,36,Rejected
+3138,9283,Business Loan,346143.45,18.32,180,Active
+3139,9291,Personal Loan,294631.8,9.17,84,Rejected
+3140,9293,Personal Loan,630789.63,5.2,240,Rejected
+3141,9294,Business Loan,1170352.53,12.78,12,Active
+3142,9295,Car Loan,828995.01,6.52,36,Approved
+3143,9298,Car Loan,515892.67,13.65,84,Closed
+3144,9303,Mortgage,265992.62,8.83,12,Approved
+3145,9304,Personal Loan,1885530.54,18.06,12,Active
+3146,9309,Mortgage,619743.61,7.42,12,Rejected
+3147,9310,Mortgage,796621.89,10.06,24,Active
+3148,9311,Business Loan,1175175.5,20.31,24,Active
+3149,9313,Business Loan,298318.93,11.76,60,Closed
+3150,9318,Business Loan,1340103.95,9.61,48,Rejected
+3151,9319,Mortgage,624171.48,11.94,48,Approved
+3152,9322,Business Loan,1484667.86,6.76,180,Closed
+3153,9323,Business Loan,1129019.45,11.9,48,Closed
+3154,9324,Business Loan,386681.17,15.15,60,Rejected
+3155,9326,Personal Loan,1677357.53,13.39,84,Active
+3156,9331,Personal Loan,390522.91,19.34,240,Approved
+3157,9340,Car Loan,1933911.98,20.28,48,Active
+3158,9345,Business Loan,1564453.45,18.99,36,Approved
+3159,9350,Business Loan,1931367.31,8.73,24,Rejected
+3160,9351,Business Loan,1818053.45,16.38,180,Active
+3161,9353,Mortgage,609584.22,6.15,48,Approved
+3162,9357,Personal Loan,916450.54,15.93,48,Approved
+3163,9365,Business Loan,1424266.7,21.43,60,Rejected
+3164,9366,Mortgage,810871.45,18.92,36,Approved
+3165,9370,Car Loan,1067968.84,18.12,12,Closed
+3166,9371,Personal Loan,1384820.94,13.79,180,Approved
+3167,9374,Car Loan,522700.85,14.24,84,Active
+3168,9375,Mortgage,1436596.5,6.66,240,Active
+3169,9381,Personal Loan,812560.11,18.41,180,Active
+3170,9383,Business Loan,981393.09,20.94,60,Closed
+3171,9384,Personal Loan,1900508.11,18.05,36,Active
+3172,9386,Car Loan,790452.16,14.56,60,Active
+3173,9387,Personal Loan,1124747.0,8.36,120,Rejected
+3174,9395,Business Loan,160191.88,21.75,12,Closed
+3175,9396,Personal Loan,1395374.66,8.0,84,Approved
+3176,9397,Car Loan,529949.24,16.2,48,Rejected
+3177,9400,Mortgage,1081565.41,12.0,12,Active
+3178,9405,Car Loan,1208054.65,19.97,60,Closed
+3179,9406,Car Loan,935157.71,19.99,24,Rejected
+3180,9407,Business Loan,1510483.51,18.82,84,Rejected
+3181,9410,Mortgage,252563.2,9.78,84,Active
+3182,9413,Car Loan,466987.28,16.42,180,Closed
+3183,9414,Personal Loan,945419.79,11.83,60,Rejected
+3184,9417,Personal Loan,1306933.74,6.72,12,Approved
+3185,9434,Mortgage,367705.1,5.71,84,Approved
+3186,9436,Mortgage,1624765.32,7.92,120,Closed
+3187,9439,Personal Loan,1325283.39,20.13,180,Rejected
+3188,9442,Mortgage,1719792.97,12.88,84,Closed
+3189,9450,Business Loan,1116951.95,5.16,240,Rejected
+3190,9453,Personal Loan,1252563.67,10.35,48,Active
+3191,9455,Car Loan,197865.32,16.64,12,Approved
+3192,9457,Car Loan,1206208.17,18.28,48,Approved
+3193,9458,Personal Loan,824929.16,18.65,84,Rejected
+3194,9459,Car Loan,185651.74,14.38,120,Closed
+3195,9461,Personal Loan,1937737.68,14.61,36,Closed
+3196,9465,Car Loan,130583.99,13.27,84,Approved
+3197,9467,Business Loan,467749.18,8.89,84,Active
+3198,9468,Mortgage,281052.83,14.94,48,Rejected
+3199,9469,Business Loan,1544219.32,18.22,240,Rejected
+3200,9474,Business Loan,1205973.87,6.68,180,Rejected
+3201,9476,Personal Loan,324093.13,15.91,60,Closed
+3202,9477,Personal Loan,1707124.12,12.37,48,Active
+3203,9480,Car Loan,1222726.49,18.18,36,Active
+3204,9482,Mortgage,1674407.74,18.62,36,Approved
+3205,9483,Car Loan,1193182.51,15.85,240,Rejected
+3206,9485,Mortgage,315344.5,15.82,24,Approved
+3207,9488,Car Loan,1862207.21,13.61,240,Closed
+3208,9489,Car Loan,1553979.7,6.74,84,Rejected
+3209,9491,Mortgage,914243.04,21.04,120,Rejected
+3210,9492,Mortgage,437624.34,5.88,240,Closed
+3211,9493,Mortgage,624107.98,19.34,60,Active
+3212,9494,Personal Loan,641719.15,18.89,36,Approved
+3213,9495,Business Loan,990251.93,6.67,180,Active
+3214,9503,Car Loan,312288.41,11.59,60,Closed
+3215,9504,Personal Loan,989183.15,5.83,60,Approved
+3216,9511,Mortgage,49378.5,18.64,48,Active
+3217,9512,Car Loan,1845743.56,13.67,60,Closed
+3218,9513,Car Loan,1677629.16,14.34,48,Closed
+3219,9514,Business Loan,1280514.25,19.96,60,Approved
+3220,9515,Mortgage,934540.95,21.16,60,Active
+3221,9517,Car Loan,1238488.74,21.21,48,Approved
+3222,9527,Mortgage,312532.09,21.25,24,Closed
+3223,9529,Personal Loan,687677.92,18.03,24,Active
+3224,9532,Personal Loan,1898650.51,14.49,120,Closed
+3225,9539,Business Loan,1587086.54,13.77,120,Closed
+3226,9540,Personal Loan,782290.69,17.14,12,Approved
+3227,9541,Mortgage,349949.17,11.83,180,Approved
+3228,9546,Car Loan,345881.67,11.99,36,Approved
+3229,9549,Business Loan,1630336.37,14.79,12,Approved
+3230,9554,Personal Loan,1635663.48,21.09,120,Approved
+3231,9560,Business Loan,118096.08,7.2,120,Active
+3232,9561,Personal Loan,722325.58,14.38,240,Active
+3233,9565,Personal Loan,136430.06,7.58,84,Active
+3234,9567,Personal Loan,78849.5,12.27,180,Closed
+3235,9569,Mortgage,796139.87,20.62,240,Approved
+3236,9570,Car Loan,1086056.15,18.06,60,Rejected
+3237,9571,Mortgage,100525.08,18.63,180,Approved
+3238,9572,Car Loan,1483725.56,13.64,36,Approved
+3239,9575,Personal Loan,1194329.74,5.15,36,Closed
+3240,9576,Car Loan,1406853.05,10.08,48,Closed
+3241,9579,Personal Loan,967512.67,7.63,240,Rejected
+3242,9582,Car Loan,765205.09,19.95,48,Approved
+3243,9583,Personal Loan,450560.46,20.96,36,Approved
+3244,9584,Personal Loan,530439.21,21.31,240,Rejected
+3245,9585,Personal Loan,90958.02,12.94,240,Active
+3246,9587,Personal Loan,1599191.33,15.48,48,Closed
+3247,9590,Business Loan,581346.55,13.84,180,Active
+3248,9591,Car Loan,1915264.35,12.81,180,Active
+3249,9592,Personal Loan,166866.74,15.81,48,Active
+3250,9593,Personal Loan,1440406.35,5.58,36,Rejected
+3251,9597,Mortgage,1144511.95,20.88,84,Approved
+3252,9598,Business Loan,1019005.46,18.58,36,Approved
+3253,9603,Mortgage,1008704.15,11.36,240,Approved
+3254,9604,Personal Loan,464512.66,8.01,36,Rejected
+3255,9605,Car Loan,1314833.59,20.7,240,Closed
+3256,9606,Car Loan,1984549.33,10.9,240,Approved
+3257,9609,Mortgage,999851.6,5.12,84,Closed
+3258,9611,Mortgage,926390.31,8.89,180,Approved
+3259,9616,Mortgage,1847463.8,11.87,24,Closed
+3260,9617,Mortgage,289385.02,13.83,120,Closed
+3261,9618,Mortgage,1477708.36,18.88,180,Approved
+3262,9624,Mortgage,1824834.69,9.47,180,Approved
+3263,9625,Car Loan,177048.19,17.05,120,Rejected
+3264,9628,Personal Loan,1604168.23,6.22,180,Rejected
+3265,9630,Car Loan,1704174.01,19.13,36,Active
+3266,9632,Business Loan,1039033.09,5.36,120,Closed
+3267,9634,Car Loan,1878573.9,21.55,24,Approved
+3268,9636,Personal Loan,1724173.61,10.6,24,Active
+3269,9638,Personal Loan,1697223.4,19.17,48,Closed
+3270,9639,Mortgage,1818882.87,9.31,48,Closed
+3271,9640,Personal Loan,333814.94,20.99,60,Approved
+3272,9643,Business Loan,1320960.07,19.97,24,Active
+3273,9644,Car Loan,649240.64,12.23,180,Approved
+3274,9647,Mortgage,578230.27,13.6,84,Approved
+3275,9648,Car Loan,1007119.55,9.06,48,Closed
+3276,9654,Personal Loan,1569143.03,19.87,180,Rejected
+3277,9656,Mortgage,1616794.79,12.12,180,Active
+3278,9657,Car Loan,328025.86,16.33,12,Active
+3279,9658,Mortgage,519631.52,13.75,36,Rejected
+3280,9660,Personal Loan,794213.56,6.01,12,Rejected
+3281,9668,Business Loan,1161855.71,9.84,24,Rejected
+3282,9669,Business Loan,1542587.72,19.02,12,Approved
+3283,9671,Car Loan,318045.78,13.52,120,Active
+3284,9672,Business Loan,1477120.7,11.68,36,Active
+3285,9677,Personal Loan,804294.97,10.44,60,Rejected
+3286,9682,Car Loan,1742310.55,6.16,240,Active
+3287,9683,Mortgage,856132.61,20.64,48,Closed
+3288,9685,Mortgage,761731.79,11.55,180,Closed
+3289,9687,Mortgage,1129359.85,11.42,180,Approved
+3290,9688,Personal Loan,1646908.03,13.38,24,Rejected
+3291,9691,Personal Loan,1539117.48,17.34,180,Approved
+3292,9694,Personal Loan,290992.88,8.36,48,Rejected
+3293,9697,Business Loan,635859.13,12.6,48,Rejected
+3294,9698,Mortgage,190027.71,11.89,48,Active
+3295,9699,Personal Loan,328600.63,16.43,60,Active
+3296,9705,Personal Loan,716142.65,16.97,48,Approved
+3297,9708,Car Loan,1277147.61,19.37,180,Active
+3298,9710,Mortgage,1718208.65,18.28,12,Closed
+3299,9711,Car Loan,755366.71,12.46,12,Closed
+3300,9712,Mortgage,1737946.35,18.07,24,Rejected
+3301,9713,Business Loan,240793.28,12.85,48,Rejected
+3302,9714,Business Loan,1388990.86,19.05,24,Active
+3303,9715,Personal Loan,628693.31,7.34,240,Active
+3304,9719,Car Loan,269797.02,5.81,12,Approved
+3305,9728,Car Loan,446756.23,9.64,60,Rejected
+3306,9730,Car Loan,804348.71,10.48,240,Closed
+3307,9731,Car Loan,591099.36,15.27,36,Rejected
+3308,9741,Personal Loan,1649347.41,17.15,240,Closed
+3309,9749,Business Loan,1167131.19,13.03,60,Rejected
+3310,9751,Business Loan,663194.74,7.34,180,Rejected
+3311,9755,Mortgage,1967309.89,9.24,24,Approved
+3312,9763,Car Loan,683029.59,6.28,36,Closed
+3313,9765,Personal Loan,75779.67,16.75,36,Active
+3314,9778,Personal Loan,94662.5,7.09,12,Approved
+3315,9779,Mortgage,666878.26,15.34,36,Closed
+3316,9780,Personal Loan,1765560.91,14.64,24,Approved
+3317,9783,Business Loan,780267.71,10.46,60,Closed
+3318,9784,Personal Loan,636366.65,12.89,24,Closed
+3319,9785,Car Loan,767939.72,15.71,84,Approved
+3320,9786,Mortgage,588307.4,15.16,180,Closed
+3321,9787,Personal Loan,507351.19,16.7,24,Closed
+3322,9788,Personal Loan,1414786.28,14.54,48,Closed
+3323,9789,Personal Loan,573868.28,15.23,180,Closed
+3324,9792,Business Loan,1238436.68,10.21,12,Active
+3325,9796,Personal Loan,1104720.21,8.22,60,Approved
+3326,9799,Car Loan,1310539.68,20.28,12,Approved
+3327,9800,Business Loan,282846.27,19.21,48,Approved
+3328,9804,Personal Loan,1220547.02,17.02,36,Closed
+3329,9806,Personal Loan,785155.61,5.14,240,Active
+3330,9807,Mortgage,819946.92,18.59,36,Active
+3331,9811,Mortgage,1758370.51,7.85,120,Closed
+3332,9812,Personal Loan,1579086.64,5.58,180,Closed
+3333,9813,Car Loan,1021651.81,9.23,120,Approved
+3334,9815,Business Loan,189320.16,20.96,48,Closed
+3335,9816,Mortgage,1921256.02,13.59,36,Approved
+3336,9820,Personal Loan,1722431.62,14.04,84,Closed
+3337,9822,Car Loan,375006.08,9.88,12,Rejected
+3338,9823,Business Loan,482198.61,6.68,84,Rejected
+3339,9826,Mortgage,1482573.04,18.21,12,Approved
+3340,9828,Business Loan,42424.88,12.77,120,Approved
+3341,9830,Mortgage,274297.9,18.78,48,Rejected
+3342,9831,Car Loan,34051.79,5.06,24,Closed
+3343,9836,Car Loan,1444556.14,21.09,84,Approved
+3344,9840,Personal Loan,1254725.05,21.09,240,Closed
+3345,9844,Business Loan,1632968.59,15.97,36,Active
+3346,9848,Car Loan,196195.98,20.34,24,Closed
+3347,9849,Business Loan,922410.34,11.84,180,Active
+3348,9850,Business Loan,904810.95,9.83,60,Approved
+3349,9854,Car Loan,698334.14,9.01,240,Approved
+3350,9865,Business Loan,1034884.16,20.24,60,Approved
+3351,9869,Car Loan,727773.67,5.03,180,Active
+3352,9877,Personal Loan,1918437.6,19.08,120,Rejected
+3353,9883,Personal Loan,220285.24,20.86,240,Closed
+3354,9889,Personal Loan,1656075.91,19.52,48,Approved
+3355,9891,Car Loan,1380495.25,10.92,180,Closed
+3356,9892,Business Loan,1833392.07,15.8,24,Rejected
+3357,9895,Car Loan,1916595.78,8.38,180,Rejected
+3358,9899,Car Loan,695431.82,17.82,36,Active
+3359,9901,Personal Loan,766832.98,16.21,48,Active
+3360,9903,Car Loan,642041.54,21.16,12,Active
+3361,9905,Car Loan,207133.88,19.58,240,Rejected
+3362,9908,Mortgage,1744905.34,14.07,120,Rejected
+3363,9910,Business Loan,1949554.39,17.64,120,Rejected
+3364,9912,Mortgage,1638147.69,21.08,48,Approved
+3365,9914,Mortgage,1915097.91,6.79,84,Active
+3366,9915,Car Loan,337634.99,5.92,180,Rejected
+3367,9916,Business Loan,1523313.09,16.52,24,Active
+3368,9921,Personal Loan,1101756.44,6.49,12,Approved
+3369,9922,Mortgage,1264918.28,10.01,36,Closed
+3370,9926,Business Loan,1361988.83,13.43,84,Closed
+3371,9930,Personal Loan,1809800.22,21.95,36,Active
+3372,9935,Mortgage,1237090.19,14.6,84,Approved
+3373,9936,Personal Loan,1216201.74,7.83,60,Active
+3374,9939,Mortgage,1860890.98,11.1,180,Closed
+3375,9944,Car Loan,599179.03,9.52,36,Active
+3376,9945,Personal Loan,1152267.9,18.64,180,Rejected
+3377,9949,Business Loan,1343271.19,19.88,60,Approved
+3378,9952,Mortgage,129080.64,15.2,48,Closed
+3379,9954,Business Loan,52722.12,21.82,120,Approved
+3380,9962,Business Loan,95632.81,8.25,12,Rejected
+3381,9963,Mortgage,1769521.75,7.83,120,Active
+3382,9964,Car Loan,87260.09,12.79,84,Rejected
+3383,9970,Mortgage,641037.12,21.99,240,Closed
+3384,9973,Business Loan,1505011.31,19.64,180,Closed
+3385,9975,Mortgage,152973.09,10.37,12,Closed
+3386,9979,Car Loan,654786.15,6.72,60,Approved
+3387,9980,Car Loan,1013196.05,14.85,84,Rejected
+3388,9981,Personal Loan,697993.8,7.89,240,Active
+3389,9982,Personal Loan,806449.31,10.09,84,Approved
+3390,9983,Mortgage,470481.51,17.82,36,Approved
+3391,9989,Business Loan,158750.17,8.4,240,Approved
+3392,9990,Mortgage,1267399.37,21.91,240,Closed
+3393,9991,Business Loan,1218021.73,10.07,180,Approved
+3394,9992,Personal Loan,1347490.71,13.51,240,Approved
+3395,9993,Mortgage,237822.27,6.75,60,Approved
+3396,9994,Business Loan,1904637.96,9.36,36,Approved
+3397,9999,Personal Loan,1748528.12,12.4,84,Rejected
